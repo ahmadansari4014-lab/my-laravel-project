@@ -15,14 +15,15 @@
             <div class="absolute inset-0 bg-gradient-to-b from-slate-900/90 via-slate-900/80 to-slate-900"></div>
         </div>
         
+        @include('partials.hero-glow', ['chips' => [['✓','US LLC, New Mexico'], ['★','Same assistant every day'], ['⌂','Office in Islamabad'], ['⏱','Your US business hours']]])
         <div class="relative z-10 w-full max-w-5xl mx-auto px-6 text-center">
             <span class="text-blue-400 font-bold tracking-widest uppercase text-sm mb-6 inline-block border border-blue-400/30 bg-blue-400/10 px-4 py-2 rounded-full backdrop-blur-sm">
                 About Cloud Dextra
             </span>
-            <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
+            <h1 class="reveal text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
                 A US Company With a <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Trained Team in Islamabad</span>
             </h1>
-            <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+            <p style="--reveal-delay:120ms" class="reveal text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
                 {{ config('company.legal_name') }} is registered in New Mexico. Our assistants work from our Islamabad office during US business hours, handling the CRM, follow-up, paperwork and marketing that take agents away from clients.
             </p>
         </div>
@@ -53,7 +54,7 @@
                 <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
                     <span class="w-6 h-0.5 bg-blue-600"></span> Our Origins
                 </h4>
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Why We Started</h2>
+                <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Why We Started</h2>
                 <p class="text-lg text-slate-600 leading-relaxed mb-6">
                     We started Cloud Dextra because good agents were spending their best hours on work that does not earn them money. 
                 </p>
@@ -71,13 +72,13 @@
     <div class="max-w-7xl mx-auto px-6 mb-32">
         <div class="bg-slate-50 rounded-3xl sm:rounded-[3rem] p-6 sm:p-12 md:p-20 shadow-inner border border-slate-200">
             <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">How We Work</h2>
+                <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">How We Work</h2>
                 <p class="text-slate-500 text-lg max-w-2xl mx-auto">The same four steps we follow with every new client.</p>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
                 <!-- Step 1 -->
-                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
+                <div class="reveal bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-blue-50/50 rounded-bl-full -z-0 group-hover:scale-150 transition-transform duration-700"></div>
                     <h1 class="text-7xl font-black text-slate-50 absolute -top-2 -right-2 z-0 group-hover:text-blue-50 transition-colors">01</h1>
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
@@ -88,7 +89,7 @@
                 </div>
 
                 <!-- Step 2 -->
-                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
+                <div class="reveal bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-blue-50/50 rounded-bl-full -z-0 group-hover:scale-150 transition-transform duration-700"></div>
                     <h1 class="text-7xl font-black text-slate-50 absolute -top-2 -right-2 z-0 group-hover:text-blue-50 transition-colors">02</h1>
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
@@ -99,7 +100,7 @@
                 </div>
 
                 <!-- Step 3 -->
-                <div class="bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
+                <div class="reveal bg-white p-10 rounded-3xl shadow-sm hover:shadow-2xl hover:shadow-blue-500/10 transition-all duration-500 border border-slate-100 hover:border-blue-300 relative overflow-hidden group cursor-default transform hover:-translate-y-2">
                     <div class="absolute top-0 right-0 w-32 h-32 bg-blue-50/50 rounded-bl-full -z-0 group-hover:scale-150 transition-transform duration-700"></div>
                     <h1 class="text-7xl font-black text-slate-50 absolute -top-2 -right-2 z-0 group-hover:text-blue-50 transition-colors">03</h1>
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
@@ -116,7 +117,7 @@
     <div class="max-w-7xl mx-auto px-6 mb-32">
         <div class="text-center mb-16">
             <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2">Our Team</h4>
-            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Who Works on Your Account</h2>
+            <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Who Works on Your Account</h2>
             <p class="text-slate-500 text-lg max-w-2xl mx-auto mt-4">Your dedicated assistant is backed by specialists you can call on as your business grows.</p>
         </div>
 
@@ -183,7 +184,7 @@
     <div class="max-w-7xl mx-auto px-6 mb-32">
         @if (count(config('site.team')))
             <div class="text-center mb-12">
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Meet the Team</h2>
+                <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Meet the Team</h2>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
                 @foreach (config('site.team') as $member)
@@ -214,7 +215,7 @@
     <div class="bg-slate-900 py-24 relative overflow-hidden">
         <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-[120px] opacity-20"></div>
         <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
+            <h2 class="reveal text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
             
             <div class="flex flex-wrap justify-center gap-4 md:gap-6 opacity-80">
                 <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">Google Workspace</span>
