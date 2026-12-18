@@ -107,12 +107,6 @@
                 <div class="text-left"><div class="text-xs text-slate-400">Calendar</div><div class="text-sm font-bold text-white">Showing booked for you</div></div>
             </div>
         </div>
-        <style>
-            @keyframes cdFloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
-            .cd-float { animation: cdFloat 6s ease-in-out infinite; }
-            .cd-float-alt { animation: cdFloat 5s ease-in-out infinite reverse; }
-            @media (prefers-reduced-motion: reduce) { .cd-float, .cd-float-alt { animation: none; } }
-        </style>
         </div>
     </div>
 

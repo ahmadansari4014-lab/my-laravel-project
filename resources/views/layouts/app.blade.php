@@ -27,6 +27,10 @@
            visible if JavaScript is off or the visitor prefers less motion. */
         .js .reveal { opacity: 0; transform: translateY(28px); transition: opacity .7s ease, transform .7s cubic-bezier(.2,.7,.2,1); transition-delay: var(--reveal-delay, 0ms); }
         .js .reveal.is-visible { opacity: 1; transform: none; }
+        @keyframes cdFloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+        .cd-float { animation: cdFloat 6s ease-in-out infinite; }
+        .cd-float-alt { animation: cdFloat 5s ease-in-out infinite reverse; }
+        @media (prefers-reduced-motion: reduce) { .cd-float, .cd-float-alt { animation: none; } }
         @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
     </style>
     <script>

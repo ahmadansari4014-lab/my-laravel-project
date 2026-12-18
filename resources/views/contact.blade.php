@@ -11,21 +11,24 @@
 <div class="relative pb-20">
 
     <!-- Cinematic Hero Section -->
-    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-24 group">
+    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-0 group">
         <div class="absolute inset-0">
             <img src="https://images.unsplash.com/photo-1596524430615-b4661858a36c?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110 grayscale" alt="">
             <div class="absolute inset-0 bg-gradient-to-br from-slate-900/95 via-blue-900/80 to-slate-900/95 mix-blend-multiply"></div>
         </div>
         
+        @include('partials.hero-glow', ['chips' => [['✉','Reply in 1 business day'], ['☎','Talk to a real person'], ['✓','No contract to talk'], ['⚡','Plan within 48 hours']]])
         <div class="relative z-10 w-full max-w-5xl mx-auto px-6 text-center">
-            <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
+            <h1 class="reveal text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
                 Book a Free <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Strategy Call</span>
             </h1>
-            <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
+            <p style="--reveal-delay:120ms" class="reveal text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
                 Tell us where your time goes. We will show you what to hand off first and how many hours you need.
             </p>
         </div>
     </div>
+
+    @include('partials.contact-next-steps')
 
     <!-- Contact Container -->
     <div class="max-w-6xl mx-auto px-6">
@@ -36,7 +39,7 @@
                 <!-- NEW: Updated Heading & Subtext -->
                 @if (config('site.booking_url'))
                     <div id="book" class="mb-12 rounded-2xl bg-slate-900 p-8 text-white">
-                        <h2 class="text-2xl font-extrabold mb-2">Pick a time that suits you</h2>
+                        <h2 class="reveal text-2xl font-extrabold mb-2">Pick a time that suits you</h2>
                         <p class="text-slate-300 mb-6">Choose a slot for a free 15-minute call. You will get a calendar invite right away.</p>
                         <a href="{{ config('site.booking_url') }}" target="_blank" rel="noopener" class="inline-block rounded-full bg-cyan-400 px-7 py-3 font-bold text-slate-950 hover:bg-cyan-300">See available times</a>
                     </div>
