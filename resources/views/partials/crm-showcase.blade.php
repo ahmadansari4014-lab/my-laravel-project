@@ -104,7 +104,7 @@
                         </div>
                         <div class="rounded-2xl bg-white overflow-hidden shadow-2xl">
                             <div class="bg-slate-900 text-center py-4"><div class="text-white font-extrabold tracking-[0.3em]">YOUR NAME</div><div class="text-cyan-300 text-[10px] tracking-[0.5em]">REAL ESTATE</div></div>
-                            <img src="{{ asset('Images/bg/grow.jpg') }}" alt="" class="w-full h-36 object-cover" loading="lazy">
+                            <img src="{{ asset('Images/bg/grow.jpg') }}?v=3" alt="" class="w-full h-36 object-cover" loading="lazy">
                             <div class="p-5">
                                 <div class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-1">This month in your market</div>
                                 <div class="text-lg font-extrabold text-slate-900 mb-2">3 Things Buyers Should Know Before Spring</div>
