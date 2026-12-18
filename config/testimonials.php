@@ -21,8 +21,8 @@ return [
         'quote' => 'Managing 12+ active property listings meant I was constantly dropping the ball on CRM follow-ups in BoldTrail. Cloud Dextra stepped in and organized our entire pipeline within a week. Lead response times dropped from 4 hours to under 15 minutes.',
     ],
     [
-        'name' => 'The Burtch Team',
-        'company' => 'Real estate team (USA)',
+        'name' => 'Jason Burtch',
+        'company' => 'The Burtch Team (USA)',
         'photo' => null,
         'result' => 'Real estate video editing',
         'quote' => 'Working with Cloud Dextra Solutions has been a great experience. Their real estate video editing skills are exceptional, transforming property footage into professional, engaging, and visually stunning content. From video editing and website management to digital marketing, their creativity, attention to detail, and reliability truly stand out. Highly recommended!',
