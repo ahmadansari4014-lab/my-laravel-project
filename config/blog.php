@@ -6,6 +6,60 @@
 
 return [
 
+    'google-business-profile-tips-for-realtors' => [
+        'title' => '7 Google Business Profile Tips That Bring Realtors More Local Calls',
+        'excerpt' => 'Your Google profile is often the first thing a seller sees. Here is how to make it work for you.',
+        'date' => '2026-12-19',
+        'image' => 'Images/bg/reviews.jpg',
+        'tag' => 'SEO & Google',
+        'body' => <<<'HTML'
+<p>When someone searches "real estate agent near me", Google shows a map with three profiles. Being one of them can bring calls every week without paying for ads.</p>
+<h2>1. Pick the right categories</h2><p>Use "Real estate agent" as your main category and add related ones that are true for you, such as "Real estate consultant".</p>
+<h2>2. Fill in every field</h2><p>Service areas, hours, phone, website and a clear description that names the cities you serve.</p>
+<h2>3. Post every week</h2><p>New listings, sold homes, open houses and market updates keep your profile active.</p>
+<h2>4. Add real photos</h2><p>You, your team, your listings and your local area. Fresh photos help people trust you.</p>
+<h2>5. Ask every happy client for a review</h2><p>Send a direct link right after closing, when they are happiest.</p>
+<h2>6. Reply to every review</h2><p>Thank people by name and keep replies short and friendly, even for a negative review.</p>
+<h2>7. Match your details everywhere</h2><p>Your name, address and phone should be the same on your website, Zillow, Realtor.com and directories.</p>
+<p>We handle all of this for our clients as part of our <a href="/services/google-business-profile">Google Business Profile service</a>.</p>
+HTML,
+    ],
+
+    'how-to-write-a-real-estate-newsletter' => [
+        'title' => 'How to Write a Real Estate Newsletter People Actually Open',
+        'excerpt' => 'A simple monthly format that keeps past clients and cold leads thinking of you first.',
+        'date' => '2026-12-19',
+        'image' => 'Images/bg/grow.jpg',
+        'tag' => 'Email marketing',
+        'body' => <<<'HTML'
+<p>A newsletter is the cheapest way to stay in touch with hundreds of people at once. The key is to make it useful, short and regular.</p>
+<h2>Use the same simple format every month</h2>
+<ul><li><strong>One market number:</strong> average price or days on market in your area, with one sentence on what it means.</li><li><strong>Three homes:</strong> new listings or recent sales.</li><li><strong>One tip:</strong> for buyers, sellers or homeowners.</li><li><strong>One local event:</strong> a market, festival or new restaurant.</li><li><strong>One question:</strong> "Thinking about a move this year? Just reply to this email."</li></ul>
+<h2>Write a subject line that promises value</h2><p>"What homes sold for on your street this month" beats "December Newsletter".</p>
+<h2>Send it on the same day each month</h2><p>Consistency builds habit. Readers start to expect you.</p>
+<h2>Track replies, not just opens</h2><p>Every reply is a conversation and often a lead. Move those people to your active follow-up list.</p>
+<p>Our assistants write, design and send weekly and monthly newsletters from your CRM. See our <a href="/services/email-marketing">email marketing service</a>.</p>
+HTML,
+    ],
+
+    'listing-video-tips-that-win-sellers' => [
+        'title' => 'Listing Videos That Win Sellers: 6 Tips for Realtors',
+        'excerpt' => 'Sellers choose the agent who markets their home best. Video is how you show it.',
+        'date' => '2026-12-19',
+        'image' => 'Images/samples/s2.jpg',
+        'tag' => 'Video',
+        'body' => <<<'HTML'
+<p>Homes with video get more attention online, and sellers notice which agents use it. You do not need a film crew to start.</p>
+<h2>1. Shoot horizontal and vertical</h2><p>Vertical for Reels, TikTok and Shorts. Horizontal for YouTube and your listing page.</p>
+<h2>2. Move slowly and steadily</h2><p>Use a gimbal or walk slowly. Smooth motion looks professional.</p>
+<h2>3. Start with the best shot</h2><p>The first two seconds decide whether people keep watching.</p>
+<h2>4. Use natural light</h2><p>Open every blind and turn on every light. Shoot during the day.</p>
+<h2>5. Add captions</h2><p>Most people watch without sound. Price, beds, baths and one standout feature on screen.</p>
+<h2>6. Let an editor finish it</h2><p>Music, color grading, transitions and your branding turn raw clips into a cinematic tour.</p>
+<p>Every new Cloud Dextra client gets <a href="/contact?offer=free-video">one cinematic listing video edited free</a>.</p>
+HTML,
+    ],
+
     'how-to-nurture-cold-real-estate-leads' => [
         'title' => 'How to Nurture 1,000 Cold Real Estate Leads Without Losing Your Evenings',
         'excerpt' => 'Most CRMs are full of leads nobody has called in months. Here is a simple, repeatable plan to wake them up.',

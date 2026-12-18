@@ -41,7 +41,13 @@
                     <div id="book" class="mb-12 rounded-2xl bg-slate-900 p-8 text-white">
                         <h2 class="reveal text-2xl font-extrabold mb-2">Pick a time that suits you</h2>
                         <p class="text-slate-300 mb-6">Choose a slot for a free 15-minute call. You will get a calendar invite right away.</p>
-                        <a href="{{ config('site.booking_url') }}" target="_blank" rel="noopener" class="inline-block rounded-full bg-cyan-400 px-7 py-3 font-bold text-slate-950 hover:bg-cyan-300">See available times</a>
+                        @if (str_contains(config('site.booking_url'), 'calendly.com'))
+                            <div class="calendly-inline-widget rounded-xl overflow-hidden bg-white" data-url="{{ config('site.booking_url') }}?hide_gdpr_banner=1&primary_color=22d3ee" style="min-width:280px;height:680px;"></div>
+                            <script async src="https://assets.calendly.com/assets/external/widget.js"></script>
+                            <a href="{{ config('site.booking_url') }}" target="_blank" rel="noopener" class="inline-block mt-4 text-sm font-bold text-cyan-300 underline">See available times in a new tab</a>
+                        @else
+                            <a href="{{ config('site.booking_url') }}" target="_blank" rel="noopener" class="inline-block rounded-full bg-cyan-400 px-7 py-3 font-bold text-slate-950 hover:bg-cyan-300">See available times</a>
+                        @endif
                     </div>
                 @endif
                 <h2 id="{{ config('site.booking_url') ? 'message' : 'book' }}" class="text-3xl font-extrabold text-slate-900 mb-2">{{ config('site.booking_url') ? 'Or Send Us a Message' : 'Request Your Free Strategy Call' }}</h2>

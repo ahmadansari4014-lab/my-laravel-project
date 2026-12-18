@@ -127,6 +127,18 @@
 
     
 
+    @if (config('site.intro_video'))
+        <div class="bg-slate-950 py-20">
+            <div class="max-w-4xl mx-auto px-6 text-center">
+                <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">Meet the team</p>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight mb-8">A Quick Hello From Cloud Dextra</h2>
+                <div class="reveal aspect-video rounded-3xl overflow-hidden border border-slate-700 shadow-2xl">
+                    @include('partials.video-player', ['video' => ['url' => config('site.intro_video'), 'title' => 'Cloud Dextra intro video']])
+                </div>
+            </div>
+        </div>
+    @endif
+
     @include('partials.home.who-we-help')
 
     <!-- 3. CORE SERVICES PILLARS -->
