@@ -37,7 +37,8 @@
             <div class="absolute inset-0 bg-gradient-to-b from-slate-900/95 via-slate-900/90 to-slate-900"></div>
         </div>
 
-        <div class="relative z-10 w-full max-w-5xl mx-auto px-6 text-center mt-4">
+        <div class="relative z-10 w-full max-w-7xl mx-auto px-6 mt-4 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
+        <div class="text-center lg:text-left">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-800/80 border border-slate-700/80 backdrop-blur-md mb-8">
                 <span class="flex h-2 w-2 rounded-full bg-cyan-400"></span>
                 <span class="text-xs font-semibold text-slate-300 tracking-wider uppercase">Virtual assistants for US real estate agents</span>
@@ -54,16 +55,16 @@
                 </div>
             @endif
 
-            <h1 class="text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 tracking-tight leading-[1.12]">
+            <h1 class="text-4xl sm:text-5xl xl:text-6xl font-extrabold text-white mb-6 tracking-tight leading-[1.12]">
                 Real Estate Virtual Assistants <br class="hidden sm:inline" />
                 <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 via-cyan-300 to-teal-200">Who Answer Every Lead Fast</span>
             </h1>
 
-            <p class="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto font-normal leading-relaxed mb-10">
+            <p class="text-base sm:text-lg md:text-xl text-slate-300 max-w-3xl mx-auto lg:mx-0 font-normal leading-relaxed mb-10">
                 A dedicated, trained assistant for your CRM, lead follow-up, transaction coordination, listings and back-office work. Month-to-month, with no long-term contract.
             </p>
 
-            <div class="flex flex-col sm:flex-row items-center justify-center gap-4 mb-6">
+            <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
                 <a href="{{ $bookUrl }}" @if ($bookExternal) target="_blank" rel="noopener" @endif class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-bold rounded-full text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition-all duration-200 shadow-lg shadow-cyan-500/20 transform hover:-translate-y-0.5">
                     Book a Free Strategy Call
                 </a>
@@ -76,7 +77,7 @@
                 <button type="button" @click="isModalOpen = true; resetModal();" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Answer 4 quick questions</button>
             </p>
 
-            <div class="flex flex-wrap items-center justify-center gap-y-3 gap-x-6 sm:gap-x-8 text-xs sm:text-sm font-medium text-slate-300">
+            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-y-3 gap-x-6 sm:gap-x-8 text-xs sm:text-sm font-medium text-slate-300">
                 @foreach (['Month-to-month, cancel with 14 days\' notice', 'Start in 3 to 5 business days', 'Dedicated account manager'] as $point)
                     <span class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg> {{ $point }}</span>
                 @endforeach
@@ -89,6 +90,29 @@
                 </div>
                 <a href="{{ route('case-studies') }}" class="text-sm font-bold text-cyan-300 hover:text-cyan-200">Read the case study →</a>
             </div>
+        </div>
+
+        {{-- Hero visual: live-looking workspace --}}
+        <div class="relative mx-auto w-full max-w-xl" aria-hidden="true">
+            <div class="absolute -inset-8 rounded-full bg-gradient-to-tr from-blue-600/40 via-cyan-400/30 to-transparent blur-3xl animate-pulse"></div>
+            <div class="relative rounded-3xl border border-slate-700 bg-slate-900/80 shadow-2xl shadow-blue-900/40 backdrop-blur cd-float">
+                @include('partials.re-mockups', ['type' => 'crm', 'size' => 'lg'])
+            </div>
+            <div class="absolute -top-6 -left-4 sm:-left-10 rounded-2xl bg-white px-4 py-3 shadow-2xl flex items-center gap-3 cd-float-alt">
+                <span class="w-9 h-9 rounded-full bg-cyan-400 text-slate-900 font-bold flex items-center justify-center">✓</span>
+                <div class="text-left"><div class="text-xs text-slate-500">New web lead</div><div class="text-sm font-bold text-slate-900">Replied and added to CRM</div></div>
+            </div>
+            <div class="absolute -bottom-6 -right-2 sm:-right-8 rounded-2xl bg-slate-800 border border-slate-600 px-4 py-3 shadow-2xl flex items-center gap-3 cd-float">
+                <span class="w-9 h-9 rounded-full bg-blue-600 text-white font-bold flex items-center justify-center">📅</span>
+                <div class="text-left"><div class="text-xs text-slate-400">Calendar</div><div class="text-sm font-bold text-white">Showing booked for you</div></div>
+            </div>
+        </div>
+        <style>
+            @keyframes cdFloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
+            .cd-float { animation: cdFloat 6s ease-in-out infinite; }
+            .cd-float-alt { animation: cdFloat 5s ease-in-out infinite reverse; }
+            @media (prefers-reduced-motion: reduce) { .cd-float, .cd-float-alt { animation: none; } }
+        </style>
         </div>
     </div>
 
@@ -138,7 +162,7 @@
 
         <div class="text-center mt-12 relative z-10">
             <a href="{{ route('services') }}" class="text-blue-600 font-bold hover:text-blue-800 transition-colors inline-flex items-center gap-2">
-                See all 13 services <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                See all {{ count(config('real-estate-services')) }} services <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
         </div>
     </div>
@@ -185,6 +209,8 @@
 
 
     @include('partials.home.video-preview')
+
+    @include('partials.home.growth')
 
     <!-- 3.5. TESTIMONIALS (each client shown once) -->
     <div class="bg-white py-24 border-t border-slate-100">
@@ -245,6 +271,8 @@
         </div>
     </div>
 </div>
+    @include('partials.home.how-we-work')
+
     @include('partials.home.team-trust')
 
     <!-- 4.5. PRICING -->

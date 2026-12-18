@@ -60,6 +60,23 @@
         </div>
     </section>
 
+    <!-- How it works -->
+    @if (! empty($service['process']))
+        <section class="relative max-w-7xl mx-auto px-6 mb-24">
+            <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-4 text-center">How It Works</h2>
+            <p class="reveal text-slate-400 text-center max-w-2xl mx-auto mb-12">Every step is agreed with you on your strategy call, and your account manager keeps you updated along the way.</p>
+            <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                @foreach ($service['process'] as [$stepTitle, $stepText])
+                    <li class="reveal rounded-2xl border border-slate-800 bg-slate-900/70 p-6" style="--reveal-delay:{{ $loop->index * 80 }}ms">
+                        <span class="w-10 h-10 rounded-full bg-gradient-to-br from-blue-600 to-cyan-500 text-white font-bold flex items-center justify-center mb-4">{{ $loop->iteration }}</span>
+                        <h3 class="text-lg font-bold text-white mb-2">{{ $stepTitle }}</h3>
+                        <p class="text-slate-400 leading-relaxed">{{ $stepText }}</p>
+                    </li>
+                @endforeach
+            </ol>
+        </section>
+    @endif
+
     <!-- Client videos (Video Editing page) -->
     @if (! empty($service['videos']))
         <section class="relative max-w-7xl mx-auto px-6 mb-24">
