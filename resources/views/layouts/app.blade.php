@@ -1,11 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="@yield('lang', 'en')">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>@yield('title', 'Real Estate Virtual Assistants & Back-Office Support') | {{ config('company.brand') }}</title>
     <meta name="description" content="@yield('meta_description', 'Cloud Dextra LLC provides trained virtual assistants, CRM support, website management and digital marketing for real estate professionals and growing US service businesses.')">
     <link rel="canonical" href="{{ url()->current() }}">
+    @if (request()->is('/') || request()->is('es'))
+        <link rel="alternate" hreflang="en" href="{{ url('/') }}">
+        <link rel="alternate" hreflang="es" href="{{ url('/es') }}">
+    @endif
     <meta property="og:type" content="website">
     <meta property="og:site_name" content="{{ config('company.brand') }}">
     <meta property="og:title" content="@yield('title', 'Real Estate Virtual Assistants & Back-Office Support') | {{ config('company.brand') }}">
@@ -18,6 +22,13 @@
     <link rel="icon" type="image/png" href="/favicon.png?v=21">
     <link rel="icon" href="/favicon.ico?v=21" sizes="any">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=21">
+    @if (config('site.search_console'))
+        <meta name="google-site-verification" content="{{ config('site.search_console') }}">
+    @endif
+    @if (config('site.ga4_id'))
+        <script async src="https://www.googletagmanager.com/gtag/js?id={{ config('site.ga4_id') }}"></script>
+        <script>window.dataLayer = window.dataLayer || []; function gtag(){dataLayer.push(arguments);} gtag('js', new Date()); gtag('config', '{{ config('site.ga4_id') }}');</script>
+    @endif
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <!-- Alpine.js -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
@@ -73,6 +84,7 @@
 
             <!-- Right Side: Navigation Links & Socials -->
             <div class="flex items-center">
+                <a href="{{ request()->is('es*') ? route('home') : route('es.home') }}" class="mr-4 xl:mr-5 inline-flex items-center gap-1 rounded-full border border-slate-600 px-3 py-1 text-xs font-bold text-slate-200 hover:border-cyan-400 hover:text-cyan-300" hreflang="{{ request()->is('es*') ? 'en' : 'es' }}">{{ request()->is('es*') ? 'EN' : 'ES' }}</a>
                 <div class="hidden xl:flex items-center whitespace-nowrap space-x-6 2xl:space-x-8 font-semibold text-sm tracking-wide mr-4">
                     <a href="{{ route('home') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Home</a>
                     <a href="{{ route('about') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">About Us</a>

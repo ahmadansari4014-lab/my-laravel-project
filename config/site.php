@@ -44,6 +44,19 @@ return [
     'team' => [],
 
     /*
+    | Tracking and verification. Leave null until you have them.
+    | ga4_id looks like 'G-XXXXXXXXXX'. search_console is the content of the
+    | google-site-verification meta tag Search Console gives you.
+    */
+    'ga4_id' => null,
+    'search_console' => null,
+
+    /*
+    | Homepage intro video (YouTube, Vimeo or Google Drive link). Hidden while null.
+    */
+    'intro_video' => null,
+
+    /*
     | Founder note on the About page. Hidden while 'name' is null.
     | 'photo' is a path under public/, e.g. 'Images/team/founder.jpg'.
     */

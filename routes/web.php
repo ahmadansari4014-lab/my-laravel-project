@@ -31,6 +31,8 @@ Route::get('/real-estate-virtual-assistants/{slug}', [App\Http\Controllers\RealE
 // XML sitemap for search engines
 Route::get('/sitemap.xml', [App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::view('/es', 'es.home')->name('es.home');
+Route::view('/es/contacto', 'es.contact')->name('es.contact');
 Route::get('/blog', [App\Http\Controllers\BlogController::class, 'index'])->name('blog');
 Route::get('/blog/{slug}', [App\Http\Controllers\BlogController::class, 'show'])->where('slug', '[a-z0-9-]+')->name('blog.show');
 Route::view('/free-30-day-social-media-plan', 'free-plan')->name('free-plan');

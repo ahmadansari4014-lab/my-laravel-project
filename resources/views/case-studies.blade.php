@@ -39,6 +39,24 @@
                 </div>
             </article>
 
+            @foreach (config('case-studies') as $cs)
+                <article class="reveal mt-12 rounded-3xl bg-white border border-slate-200 shadow-sm p-8 md:p-12">
+                    <div class="text-xs font-bold uppercase tracking-widest text-blue-600 mb-2">{{ $cs['label'] }}</div>
+                    <h2 class="text-2xl md:text-3xl font-extrabold text-slate-900 mb-2">{{ $cs['title'] }}</h2>
+                    @if (! empty($cs['client']))<div class="text-sm text-slate-500 mb-6">{{ $cs['client'] }}</div>@endif
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-8">
+                        @foreach ($cs['metrics'] as [$num, $what])
+                            <div class="rounded-2xl bg-slate-900 p-5"><div class="text-2xl font-extrabold text-white">{{ $num }}</div><div class="text-xs text-slate-400">{{ $what }}</div></div>
+                        @endforeach
+                    </div>
+                    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-slate-600">
+                        <div><h3 class="font-bold text-slate-900 mb-2">The problem</h3><p>{{ $cs['problem'] }}</p></div>
+                        <div><h3 class="font-bold text-slate-900 mb-2">What we did</h3><p>{{ $cs['did'] }}</p></div>
+                        <div><h3 class="font-bold text-slate-900 mb-2">The result</h3><p>{{ $cs['result'] }}</p></div>
+                    </div>
+                </article>
+            @endforeach
+
             <h2 class="text-2xl font-extrabold text-slate-900 mt-16 mb-6">More Client Results</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 @foreach (array_filter(config('testimonials'), fn ($t) => ! empty($t['result'])) as $t)
