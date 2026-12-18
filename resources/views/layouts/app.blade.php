@@ -12,9 +12,9 @@
     <meta property="og:description" content="@yield('meta_description', 'Virtual assistants for US real estate agents and service businesses.')">
     <meta property="og:url" content="{{ url()->current() }}">
 
-    <link rel="icon" type="image/jpeg" href="/favicon.jpg?v=20">
-    <link rel="shortcut icon" type="image/jpeg" href="/favicon.jpg?v=20">
-    <link rel="apple-touch-icon" href="/favicon.jpg?v=20">
+    <link rel="icon" type="image/png" href="/favicon.png?v=21">
+    <link rel="icon" href="/favicon.ico?v=21" sizes="any">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=21">
     @vite(['resources/css/app.css', 'resources/js/app.js'])
     <!-- Alpine.js -->
     <script defer src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"></script>
