@@ -22,8 +22,9 @@ return [
     ],
     [
         'name' => 'Jason Burtch',
-        'company' => 'The Burtch Team (USA)',
+        'company' => 'The Burtch Team, Century 21 Sunbelt Realty',
         'photo' => null,
+        'logo' => 'Images/burtch-team-logo.png',
         'result' => 'Real estate video editing',
         'quote' => 'Working with Cloud Dextra Solutions has been a great experience. Their real estate video editing skills are exceptional, transforming property footage into professional, engaging, and visually stunning content. From video editing and website management to digital marketing, their creativity, attention to detail, and reliability truly stand out. Highly recommended!',
     ],
