@@ -70,12 +70,13 @@
 
             <!-- Right Side: Navigation Links & Socials -->
             <div class="flex items-center">
-                <div class="hidden lg:flex items-center space-x-6 xl:space-x-8 font-semibold text-sm tracking-wide mr-4">
+                <div class="hidden xl:flex items-center whitespace-nowrap space-x-6 2xl:space-x-8 font-semibold text-sm tracking-wide mr-4">
                     <a href="{{ route('home') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Home</a>
                     <a href="{{ route('about') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">About Us</a>
                     <a href="{{ route('services') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Services</a>
                     <a href="{{ route('video-portfolio') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Video Portfolio</a>
                     <a href="{{ route('pricing') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Pricing</a>
+                    <a href="{{ route('how-we-grow') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">How We Grow</a>
                     <a href="{{ route('case-studies') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Case Studies</a>
                     <a href="{{ route('contact') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Contact Us</a>
                     
@@ -87,7 +88,7 @@
                     </div>
                 </div>
 
-                <div class="lg:hidden flex items-center relative z-20">
+                <div class="xl:hidden flex items-center relative z-20">
                     <button @click="mobileMenuOpen = !mobileMenuOpen" class="text-white hover:text-blue-400 focus:outline-none p-2 -mr-2 transition-colors">
                         <svg x-show="!mobileMenuOpen" class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
                         <svg x-show="mobileMenuOpen" x-cloak class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
@@ -97,13 +98,14 @@
         </div>
 
         <!-- Mobile Dropdown -->
-        <div x-show="mobileMenuOpen" x-cloak class="lg:hidden absolute top-full left-0 w-full bg-[#161b26] border-t border-[#2a3447] shadow-2xl z-10">
+        <div x-show="mobileMenuOpen" x-cloak class="xl:hidden absolute top-full left-0 w-full bg-[#161b26] border-t border-[#2a3447] shadow-2xl z-10">
             <div class="flex flex-col px-6 py-6 space-y-6 font-semibold text-lg text-right">
                 <a href="{{ route('home') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Home</a>
                 <a href="{{ route('about') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">About Us</a>
                 <a href="{{ route('services') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Services</a>
                 <a href="{{ route('video-portfolio') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Video Portfolio</a>
                 <a href="{{ route('pricing') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Pricing</a>
+                <a href="{{ route('how-we-grow') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">How We Grow</a>
                 <a href="{{ route('case-studies') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Case Studies</a>
                 <a href="{{ route('contact') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Contact Us</a>
                 
@@ -193,6 +195,7 @@
                     <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-2 text-xs font-bold tracking-widest text-slate-400 uppercase">
                         <a href="{{ route('services') }}" class="hover:text-cyan-400 transition-colors">SERVICES</a>
                         <a href="{{ route('pricing') }}" class="hover:text-cyan-400 transition-colors">PRICING</a>
+                        <a href="{{ route('how-we-grow') }}" class="hover:text-cyan-400 transition-colors">HOW WE GROW</a>
                         <a href="{{ route('case-studies') }}" class="hover:text-cyan-400 transition-colors">CASE STUDIES</a>
                         <a href="{{ route('video-portfolio') }}" class="hover:text-cyan-400 transition-colors">VIDEO PORTFOLIO</a>
                         <a href="{{ route('reviews') }}" class="hover:text-cyan-400 transition-colors">REVIEWS</a>
