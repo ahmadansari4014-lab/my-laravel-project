@@ -7,7 +7,7 @@
             <p class="text-base md:text-lg text-slate-600 leading-relaxed mb-8">Your assistant works your US business day, inside your own CRM, inbox and calendar. This is a typical day for an agent client. We build yours around the tasks you hand off.</p>
             <a href="{{ config('site.booking_url') ?: route('contact') }}" class="inline-flex items-center justify-center px-6 py-3 rounded-full bg-blue-600 text-white font-bold hover:bg-blue-700 transition-colors">Plan My Assistant's Day</a>
         </div>
-        <div class="rounded-3xl bg-slate-900 p-6 sm:p-8 shadow-2xl border border-slate-800">
+        <div style="--reveal-delay:{{ ($loop->index ?? 0) * 90 }}ms" class="reveal rounded-3xl bg-slate-900 p-6 sm:p-8 shadow-2xl border border-slate-800">
             <div class="flex items-center justify-between mb-6">
                 <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest">Today's task log</span>
                 <span class="text-xs text-slate-400">Your time zone</span>
