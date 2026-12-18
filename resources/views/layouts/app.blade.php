@@ -93,6 +93,7 @@
                     <a href="{{ route('pricing') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Pricing</a>
                     <a href="{{ route('how-we-grow') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">How We Grow</a>
                     <a href="{{ route('case-studies') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Case Studies</a>
+                    <a href="{{ route('blog') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Blog</a>
                     <a href="{{ route('contact') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Contact Us</a>
                     
                     <div class="h-5 w-px bg-slate-600 mx-1"></div>
@@ -122,6 +123,7 @@
                 <a href="{{ route('pricing') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Pricing</a>
                 <a href="{{ route('how-we-grow') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">How We Grow</a>
                 <a href="{{ route('case-studies') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Case Studies</a>
+                <a href="{{ route('blog') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Blog</a>
                 <a href="{{ route('contact') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Contact Us</a>
                 
                 <div class="flex justify-end gap-6 pt-4 border-t border-slate-700/50">
