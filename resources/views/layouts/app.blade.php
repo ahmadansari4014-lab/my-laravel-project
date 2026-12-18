@@ -46,6 +46,7 @@
     </script>
 </head>
 <body class="bg-slate-50 text-slate-800 font-sans flex flex-col min-h-screen overflow-x-hidden">
+    @include('partials.offer-banner')
 
     <!-- Top Navigation Bar -->
     <nav x-data="{ mobileMenuOpen: false }" class="bg-[#1d2431] text-white shadow-xl sticky top-0 z-50 border-b border-blue-500/30">
@@ -223,5 +224,6 @@
         </a>
     </footer>
 
+    @include('partials.offer-popup')
 </body>
 </html>

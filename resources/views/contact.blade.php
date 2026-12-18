@@ -3,7 +3,7 @@
 @section('title', 'Contact Us and Book a Free Strategy Call')
 
 @php
-    $serviceOptions = array_merge(array_column(config('real-estate-services'), 'title'), ['Bookkeeping & QuickBooks', 'Something else']);
+    $serviceOptions = array_merge(['1-week free trial', 'Free cinematic listing video'], array_column(config('real-estate-services'), 'title'), ['Bookkeeping & QuickBooks', 'Something else']);
     $hours = config('site.office_hours');
 @endphp
 
@@ -89,7 +89,7 @@
                         <label class="block text-sm font-bold text-slate-700 mb-2">Service Interest</label>
                         <select name="service" required class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition bg-white">
                             @foreach ($serviceOptions as $option)
-                                <option value="{{ $option }}" {{ old('service') == $option ? 'selected' : '' }}>{{ $option }}</option>
+                                <option value="{{ $option }}" {{ old('service', ['free-trial' => '1-week free trial', 'free-video' => 'Free cinematic listing video'][request('offer')] ?? null) == $option ? 'selected' : '' }}>{{ $option }}</option>
                             @endforeach
                         </select>
                         @error('service') <span class="text-red-500 text-xs font-bold mt-1 block">{{ $message }}</span> @enderror
