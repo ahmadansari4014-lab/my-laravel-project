@@ -109,6 +109,8 @@
 
     
 
+    @include('partials.home.who-we-help')
+
     <!-- 3. CORE SERVICES PILLARS -->
     <div class="bg-slate-50 py-24">
         <div class="max-w-6xl mx-auto px-6">
@@ -142,6 +144,48 @@
     </div>
 </div>
 
+    @include('partials.home.day-timeline')
+
+<!-- 5. CASE STUDY -->
+<div class="bg-slate-900 py-24 relative overflow-hidden">
+    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop')] opacity-10 bg-cover bg-center"></div>
+    <div class="max-w-6xl mx-auto px-6 relative z-10">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+            <div>
+                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Real Results. <br><span class="text-cyan-400">Measured in Time Saved.</span></h2>
+                <p class="text-slate-300 mb-8 leading-relaxed">
+                    We don't just complete tasks; we fix broken systems. Here is an example of what happens when a growing business delegates their CRM and lead routing to our team.
+                </p>
+                <a href="{{ route('case-studies') }}" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-bold rounded-full text-slate-900 bg-cyan-400 hover:bg-cyan-300 transition-colors shadow-lg shadow-cyan-500/30">
+                    Read the Full Case Study
+                </a>
+            </div>
+            
+            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20">
+                <div class="mb-6">
+                    <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest">Case Study Example</span>
+                </div>
+                <p class="text-white italic text-lg mb-8">
+                    "A local real estate team had 6,500 unorganized CRM contacts and an average lead-response time of five hours. Cloud Dextra cleaned the database, created routing rules, and implemented daily follow-up workflows."
+                </p>
+                <div class="grid grid-cols-2 gap-6 border-t border-white/20 pt-6">
+                    <div>
+                        <div class="text-3xl font-extrabold text-white mb-1">5 Hrs <span class="text-cyan-400">→</span> 18 Min</div>
+                        <div class="text-sm text-slate-400 font-medium">Lead Response Time</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-extrabold text-white mb-1">42</div>
+                        <div class="text-sm text-slate-400 font-medium">Dormant Leads Reactivated</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+    @include('partials.home.video-preview')
+
     <!-- 3.5. TESTIMONIALS (each client shown once) -->
     <div class="bg-white py-24 border-t border-slate-100">
         <div class="max-w-6xl mx-auto px-6">
@@ -164,6 +208,8 @@
             </div>
         </div>
     </div>
+
+    @include('partials.home.comparison')
 
     <!-- 4. HOW IT WORKS -->
 <div class="bg-white py-24 border-t border-slate-100">
@@ -199,6 +245,8 @@
         </div>
     </div>
 </div>
+    @include('partials.home.team-trust')
+
     <!-- 4.5. PRICING -->
     <div class="bg-slate-50 py-24 border-t border-slate-100">
         <div class="max-w-6xl mx-auto px-6">
@@ -449,43 +497,7 @@
 
 </div>
 
-<!-- 5. CASE STUDY -->
-<div class="bg-slate-900 py-24 relative overflow-hidden">
-    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop')] opacity-10 bg-cover bg-center"></div>
-    <div class="max-w-6xl mx-auto px-6 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Real Results. <br><span class="text-cyan-400">Measured in Time Saved.</span></h2>
-                <p class="text-slate-300 mb-8 leading-relaxed">
-                    We don't just complete tasks; we fix broken systems. Here is an example of what happens when a growing business delegates their CRM and lead routing to our team.
-                </p>
-                <a href="{{ route('case-studies') }}" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-bold rounded-full text-slate-900 bg-cyan-400 hover:bg-cyan-300 transition-colors shadow-lg shadow-cyan-500/30">
-                    Read the Full Case Study
-                </a>
-            </div>
-            
-            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20">
-                <div class="mb-6">
-                    <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest">Case Study Example</span>
-                </div>
-                <p class="text-white italic text-lg mb-8">
-                    "A local real estate team had 6,500 unorganized CRM contacts and an average lead-response time of five hours. Cloud Dextra cleaned the database, created routing rules, and implemented daily follow-up workflows."
-                </p>
-                <div class="grid grid-cols-2 gap-6 border-t border-white/20 pt-6">
-                    <div>
-                        <div class="text-3xl font-extrabold text-white mb-1">5 Hrs <span class="text-cyan-400">→</span> 18 Min</div>
-                        <div class="text-sm text-slate-400 font-medium">Lead Response Time</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-extrabold text-white mb-1">42</div>
-                        <div class="text-sm text-slate-400 font-medium">Dormant Leads Reactivated</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
+    @include('partials.cta-band', ['title' => 'Ready to Get Your Time Back?'])
 </div>
 <!-- /Global Alpine State Wrap -->
 
