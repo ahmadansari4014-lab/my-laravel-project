@@ -12,7 +12,9 @@
         @endif
     </div>
     <figcaption class="flex items-center gap-4 pt-6 border-t border-slate-200">
-        @if (! empty($t['photo']))
+        @if (! empty($t['logo']))
+            <img src="{{ asset($t['logo']) }}" class="shrink-0 object-contain" style="height:3.5rem;width:auto" alt="{{ $t['company'] ?? $t['name'] }} logo">
+        @elseif (! empty($t['photo']))
             <img src="{{ asset($t['photo']) }}" class="w-12 h-12 rounded-full object-cover ring-2 ring-slate-200" alt="{{ $t['name'] }}">
         @else
             <span class="w-12 h-12 rounded-full bg-slate-900 text-cyan-300 font-bold flex items-center justify-center" aria-hidden="true">{{ mb_substr($t['name'], 0, 1) }}</span>
