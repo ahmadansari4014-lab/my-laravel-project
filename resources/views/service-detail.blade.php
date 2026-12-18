@@ -60,6 +60,9 @@
         </div>
     </section>
 
+    @if ($slug === 'crm-management')
+        <div class="mb-24">@include('partials.crm-showcase')</div>
+    @endif
     <!-- How it works -->
     @if (! empty($service['process']))
         <section class="relative max-w-7xl mx-auto px-6 mb-24">
