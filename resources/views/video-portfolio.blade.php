@@ -49,9 +49,7 @@
                         @include('partials.video-player', ['video' => $showreel])
                     </div>
                 @else
-                    <div class="rounded-3xl overflow-hidden shadow-2xl shadow-blue-950/60 border border-slate-700">
-                        @include('partials.re-mockups', ['type' => 'video', 'size' => 'lg'])
-                    </div>
+                    @include('partials.video-editor-demo')
                 @endif
             </div>
         </div>
