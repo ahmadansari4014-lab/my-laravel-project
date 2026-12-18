@@ -37,6 +37,9 @@
     </div>
 
     <!-- Hero -->
+    <div class="relative overflow-hidden">
+        <img src="{{ asset('Images/bg/services.jpg') }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/70 to-slate-950"></div>
     <section class="relative max-w-5xl mx-auto px-6 pt-24 pb-20 md:pt-32 md:pb-28 text-center">
         <span class="reveal text-cyan-300 font-bold tracking-widest uppercase text-xs sm:text-sm mb-6 inline-block border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 rounded-full">
             Our Services
@@ -56,6 +59,7 @@
             </a>
         </div>
     </section>
+    </div>
 
     <!-- Core services -->
     <section class="relative max-w-7xl mx-auto px-6 pb-24">

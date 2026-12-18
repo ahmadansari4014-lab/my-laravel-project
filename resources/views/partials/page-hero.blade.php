@@ -1,5 +1,6 @@
 {{-- Shared dark hero for simple pages. Needs $eyebrow, $title, $text. --}}
 <section class="relative bg-slate-950 overflow-hidden">
+    @isset($image)<img src="{{ asset($image) }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-50"><div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 via-slate-950/60 to-slate-950"></div>@endisset
     <div aria-hidden="true" class="pointer-events-none absolute inset-0">
         <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full bg-blue-600/25 blur-[140px]"></div>
     </div>

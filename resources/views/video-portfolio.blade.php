@@ -23,6 +23,7 @@
 
     <!-- Hero + showreel -->
     <section class="relative overflow-hidden">
+        <img src="{{ asset('Images/bg/video.jpg') }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-25">
         <div aria-hidden="true" class="pointer-events-none absolute inset-0">
             <div class="absolute -top-40 right-0 w-[700px] h-[500px] rounded-full bg-blue-600/25 blur-[140px]"></div>
         </div>

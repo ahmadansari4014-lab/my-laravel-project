@@ -15,6 +15,7 @@
 
 @section('content')
     @include('partials.page-hero', [
+        'image' => 'Images/bg/pricing.jpg',
         'eyebrow' => 'Pricing',
         'title' => 'Simple Plans. No Long Contracts.',
         'text' => 'Choose the hours you need. Every plan includes a dedicated assistant and an account manager, and you can change or cancel with 14 days\' notice.',

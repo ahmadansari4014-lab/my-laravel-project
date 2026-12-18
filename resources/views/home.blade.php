@@ -33,7 +33,7 @@
     @php($bookExternal = (bool) config('site.booking_url'))
     <div class="relative w-full py-24 md:py-36 flex items-center justify-center overflow-hidden bg-slate-900 border-b border-slate-800">
         <div class="absolute inset-0 z-0">
-            <img src="{{ asset('Images/samples/hero-home.jpg') }}" class="w-full h-full object-cover opacity-70" alt="">
+            <img src="{{ asset('Images/bg/home.jpg') }}" class="w-full h-full object-cover opacity-70" alt="">
             <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/70 to-slate-900"></div>
         </div>
 

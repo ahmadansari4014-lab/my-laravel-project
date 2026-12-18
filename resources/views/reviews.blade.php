@@ -5,6 +5,7 @@
 
 @section('content')
     @include('partials.page-hero', [
+        'image' => 'Images/bg/reviews.jpg',
         'eyebrow' => 'Reviews',
         'title' => 'What Our Clients Say',
         'text' => 'Real estate agents and business owners on working with a Cloud Dextra assistant.',
