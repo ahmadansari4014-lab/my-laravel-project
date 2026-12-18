@@ -21,8 +21,8 @@ return [
     'office_hours' => [
         'days' => 'Monday to Friday',
         'time' => '9:00 AM to 6:00 PM',
-        // e.g. 'Eastern Time (ET)'. Shown next to the hours when set.
-        'timezone' => null,
+        // Shown after the hours. We work whichever US time zone the client is in.
+        'timezone' => 'in your US time zone (ET, CT, MT or PT)',
         'weekend' => 'Weekend support by email.',
     ],
 
