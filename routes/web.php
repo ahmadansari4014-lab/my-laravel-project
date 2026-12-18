@@ -31,6 +31,7 @@ Route::get('/real-estate-virtual-assistants/{slug}', [App\Http\Controllers\RealE
 // XML sitemap for search engines
 Route::get('/sitemap.xml', [App\Http\Controllers\SitemapController::class, 'index'])->name('sitemap');
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
+Route::view('/how-we-grow-clients', 'how-we-grow')->name('how-we-grow');
 Route::view('/pricing', 'pricing')->name('pricing');
 Route::view('/case-studies', 'case-studies')->name('case-studies');
 Route::view('/video-editing-portfolio', 'video-portfolio')->name('video-portfolio');
