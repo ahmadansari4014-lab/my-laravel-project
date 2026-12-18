@@ -19,10 +19,8 @@
 return [
 
     // Big video at the top of the page (16:9).
-    'showreel' => [
-        'title' => 'Listing Presentation Video',
-        'url' => 'https://drive.google.com/file/d/1z4RtfeX0_MtB5CeTePJbmVIRIG0bLyOb/view',
-    ],
+    // Hidden for now: the Listing Presentation video shows a client's branding.
+    'showreel' => null,
 
     // Gallery filter pills. A category only shows when it has videos.
     'categories' => [
