@@ -8,7 +8,9 @@
 | Paste normal share links: YouTube, Vimeo or Google Drive (the Drive file
 | must be shared as "Anyone with the link"). They are turned into players
 | automatically. An MP4 placed in public/videos can be used with
-| 'file' => 'videos/clip.mp4' instead of 'url'.
+| 'file' => 'videos/clip.mp4' instead of 'url' (add 'poster' => an image
+| path for its preview). The three files in public/videos/portfolio are
+| copies with the client's branding cut out.
 |
 | 'vertical' => true for 9:16 videos (Reels, TikTok, Shorts), false for
 | wide 16:9 videos. Anything left empty or null is hidden on the page.
@@ -40,9 +42,9 @@ return [
         ['title' => 'Virtual Motion Property Experience', 'category' => 'drone', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1sQVDgusn8FrKNaT1zxGrR7n0nrW2JlSj/view'],
         ['title' => 'Speed Ramp Listing Video', 'category' => 'effects', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1eYOG-eeVYLuw8AedcdLu32nNIPAnrT3v/view'],
         ['title' => 'Virtual Staging Video', 'category' => 'effects', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1ctPDE38-OkbkpOOkIqa_eKBspZeoRgk5/view'],
-        ['title' => 'Paid Ad Campaign', 'category' => 'marketing', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/12Q8l4xkJVXXVY1XM68Xk0V8ePm_jILZd/view'],
-        ['title' => 'Service Area Video', 'category' => 'marketing', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1W04rIsPDMusM6iN1Gv-ekwsb0y9Z40C6/view'],
-        ['title' => 'Talking Head Video', 'category' => 'marketing', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1KSO3pxyX0UGvnrNiJOnbfrSxqm9USbmL/view'],
+        ['title' => 'Paid Ad Campaign', 'category' => 'marketing', 'vertical' => true, 'file' => 'videos/portfolio/paid-ad-campaign.mp4', 'poster' => 'videos/portfolio/paid-ad-campaign.jpg'],
+        ['title' => 'Service Area Video', 'category' => 'marketing', 'vertical' => true, 'file' => 'videos/portfolio/service-area.mp4', 'poster' => 'videos/portfolio/service-area.jpg'],
+        ['title' => 'Talking Head Video', 'category' => 'marketing', 'vertical' => true, 'file' => 'videos/portfolio/talking-head.mp4', 'poster' => 'videos/portfolio/talking-head.jpg'],
     ],
 
     // Same clip before and after editing. Example:

@@ -7,5 +7,5 @@
         <iframe src="{{ $embed }}" title="{{ $video['title'] ?? 'Video' }}" class="w-full h-full" loading="lazy" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
     </div>
 @elseif (! empty($video['file']))
-    <video src="{{ asset($video['file']) }}" class="w-full h-full object-cover" controls preload="metadata" playsinline></video>
+    <video src="{{ asset($video['file']) }}" @if (! empty($video['poster'])) poster="{{ asset($video['poster']) }}" @endif class="w-full h-full object-cover" controls preload="none" playsinline></video>
 @endif

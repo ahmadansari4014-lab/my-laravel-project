@@ -34,9 +34,13 @@
                 <a href="tel:{{ config('company.phone.tel') }}" class="px-8 py-4 rounded-xl border border-slate-700 bg-slate-900/60 text-white font-bold hover:border-cyan-400 hover:text-cyan-300 transition text-center">Call {{ config('company.phone.display') }}</a>
             </div>
         </div>
-        <div class="reveal rounded-3xl overflow-hidden shadow-2xl shadow-blue-950/60 border border-slate-700" style="--reveal-delay:150ms">
-            @include('partials.re-mockups', ['type' => $service['mock'], 'size' => 'lg'])
-        </div>
+        @if ($service['mock'] === 'video')
+            <div class="reveal" style="--reveal-delay:150ms">@include('partials.video-editor-demo')</div>
+        @else
+            <div class="reveal rounded-3xl overflow-hidden shadow-2xl shadow-blue-950/60 border border-slate-700" style="--reveal-delay:150ms">
+                @include('partials.re-mockups', ['type' => $service['mock'], 'size' => 'lg'])
+            </div>
+        @endif
     </section>
 
     <!-- What's included -->

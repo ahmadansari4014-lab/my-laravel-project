@@ -40,6 +40,24 @@ class VideoPortfolioTest extends TestCase
             ->assertDontSee('Agent Branding');
     }
 
+    public function test_no_client_branded_videos_are_listed(): void
+    {
+        $html = $this->get('/video-editing-portfolio')->getContent();
+
+        // Original uploads that show client branding; trimmed copies are served instead.
+        foreach (['1z4RtfeX0_MtB5CeTePJbmVIRIG0bLyOb', '12Q8l4xkJVXXVY1XM68Xk0V8ePm_jILZd', '1W04rIsPDMusM6iN1Gv-ekwsb0y9Z40C6', '1KSO3pxyX0UGvnrNiJOnbfrSxqm9USbmL'] as $id) {
+            $this->assertStringNotContainsString($id, $html);
+        }
+        $this->assertStringContainsString('videos/portfolio/talking-head.mp4', $html);
+    }
+
+    public function test_editor_demo_shows_on_video_pages(): void
+    {
+        $this->get('/video-editing-portfolio')->assertSee('data-editor-demo', false)->assertSee('videos/editor/editor-preview.mp4', false);
+        $this->get('/services/video-editing')->assertSee('data-editor-demo', false);
+        $this->get('/services/crm-management')->assertDontSee('data-editor-demo', false);
+    }
+
     public function test_share_links_become_embed_urls(): void
     {
         $this->assertSame('https://www.youtube-nocookie.com/embed/abcdefghijk?rel=0', VideoEmbed::url('https://youtu.be/abcdefghijk'));
