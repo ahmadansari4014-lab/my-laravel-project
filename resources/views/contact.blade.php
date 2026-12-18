@@ -1,5 +1,12 @@
 @extends('layouts.app')
 
+@section('title', 'Contact Us and Book a Free Strategy Call')
+
+@php
+    $serviceOptions = array_merge(array_column(config('real-estate-services'), 'title'), ['Bookkeeping & QuickBooks', 'Something else']);
+    $hours = config('site.office_hours');
+@endphp
+
 @section('content')
 <div class="relative pb-20">
 
@@ -12,10 +19,10 @@
         
         <div class="relative z-10 w-full max-w-5xl mx-auto px-6 text-center">
             <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
-                Let's Build <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Something Great</span>
+                Book a Free <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Strategy Call</span>
             </h1>
             <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                Ready to delegate, optimize, and dominate? Reach out to our architecture team today.
+                Tell us where your time goes. We will show you what to hand off first and how many hours you need.
             </p>
         </div>
     </div>
@@ -27,8 +34,15 @@
             <!-- Form Section -->
             <div class="w-full lg:w-3/5 p-10 md:p-16">
                 <!-- NEW: Updated Heading & Subtext -->
-                <h2 class="text-3xl font-extrabold text-slate-900 mb-2">Book Your Free Operations Audit</h2>
-                <p class="text-slate-600 mb-10">Tell us about your biggest operational challenges. An account manager will reach out within 24 hours to schedule your 30-minute review.</p>
+                @if (config('site.booking_url'))
+                    <div id="book" class="mb-12 rounded-2xl bg-slate-900 p-8 text-white">
+                        <h2 class="text-2xl font-extrabold mb-2">Pick a time that suits you</h2>
+                        <p class="text-slate-300 mb-6">Choose a slot for a free 15-minute call. You will get a calendar invite right away.</p>
+                        <a href="{{ config('site.booking_url') }}" target="_blank" rel="noopener" class="inline-block rounded-full bg-cyan-400 px-7 py-3 font-bold text-slate-950 hover:bg-cyan-300">See available times</a>
+                    </div>
+                @endif
+                <h2 id="{{ config('site.booking_url') ? 'message' : 'book' }}" class="text-3xl font-extrabold text-slate-900 mb-2">{{ config('site.booking_url') ? 'Or Send Us a Message' : 'Request Your Free Strategy Call' }}</h2>
+                <p class="text-slate-600 mb-10">Tell us about your business and the tasks you want off your plate. An account manager will reply within one business day to set up your call.</p>
                 
                 <form action="{{ route('contact.send') }}" method="POST" class="space-y-6">
                     @csrf
@@ -71,10 +85,9 @@
                     <div>
                         <label class="block text-sm font-bold text-slate-700 mb-2">Service Interest</label>
                         <select name="service" required class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition bg-white">
-                            <option value="Virtual Assistance" {{ old('service') == 'Virtual Assistance' ? 'selected' : '' }}>Virtual Assistance</option>
-                            <option value="Digital Growth & SEO" {{ old('service') == 'Digital Growth & SEO' ? 'selected' : '' }}>Digital Growth & SEO</option>
-                            <option value="Financial Bookkeeping" {{ old('service') == 'Financial Bookkeeping' ? 'selected' : '' }}>Financial Bookkeeping</option>
-                            <option value="Web Architecture" {{ old('service') == 'Web Architecture' ? 'selected' : '' }}>Web Architecture</option>
+                            @foreach ($serviceOptions as $option)
+                                <option value="{{ $option }}" {{ old('service') == $option ? 'selected' : '' }}>{{ $option }}</option>
+                            @endforeach
                         </select>
                         @error('service') <span class="text-red-500 text-xs font-bold mt-1 block">{{ $message }}</span> @enderror
                     </div>
@@ -86,7 +99,7 @@
                     
                     <!-- NEW: Updated Button Text -->
                     <button type="submit" class="w-full bg-slate-900 text-white font-bold py-5 rounded-xl hover:bg-blue-600 transition shadow-lg hover:shadow-blue-500/30 transform hover:-translate-y-1">
-                        Request Free Audit
+                        Send My Request
                     </button>
                 </form>
             </div>
@@ -96,7 +109,7 @@
                 <div class="space-y-10">
                     <div>
                         <h3 class="text-2xl font-bold text-slate-900 mb-6">Let's Talk</h3>
-                        <p class="text-slate-600 mb-8">Whether you have a question about our services or are ready to get started, our team is standing by.</p>
+                        <p class="text-slate-600 mb-8">Prefer to talk now? Call our US number or message our Islamabad team on WhatsApp.</p>
                         
                         <!-- Direct Gmail Link -->
                         <a href="https://mail.google.com/mail/?view=cm&fs=1&to=info@clouddextra.com" target="_blank" class="flex items-center gap-4 text-blue-600 hover:text-blue-800 transition-colors font-bold text-lg mb-6 group">
@@ -114,12 +127,12 @@
                             {{ config('company.phone.display') }}
                         </a>
 
-                        <!-- Clickable Website -->
-                        <a href="https://clouddextra.com" target="_blank" class="flex items-center gap-4 text-blue-600 hover:text-blue-800 transition-colors font-bold text-lg group">
+                        <!-- WhatsApp -->
+                        <a href="{{ config('company.whatsapp.link') }}" target="_blank" rel="noopener" class="flex items-center gap-4 text-blue-600 hover:text-blue-800 transition-colors font-bold text-lg group">
                             <div class="w-12 h-12 bg-white rounded-full flex items-center justify-center shadow-md group-hover:bg-blue-600 group-hover:text-white transition">
-                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z"></path></svg>
                             </div>
-                            clouddextra.com
+                            <span>{{ config('company.whatsapp.display') }}<span class="block text-sm font-medium text-slate-500">WhatsApp, our Islamabad team</span></span>
                         </a>
                     </div>
 
@@ -134,8 +147,8 @@
 
                     <div class="border-t border-slate-200 pt-10">
                         <h4 class="font-bold text-slate-900 mb-4">Office Hours</h4>
-                        <p class="text-slate-600">Monday – Friday: 9:00 AM – 6:00 PM</p>
-                        <p class="text-slate-600">Weekend support available via email.</p>
+                        <p class="text-slate-600">{{ $hours['days'] }}: {{ $hours['time'] }}@if ($hours['timezone']) {{ $hours['timezone'] }}@endif</p>
+                        <p class="text-slate-600">{{ $hours['weekend'] }}</p>
                     </div>
                 </div>
             </div>
