@@ -33,8 +33,8 @@
     @php($bookExternal = (bool) config('site.booking_url'))
     <div class="relative w-full py-24 md:py-36 flex items-center justify-center overflow-hidden bg-slate-900 border-b border-slate-800">
         <div class="absolute inset-0 z-0">
-            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover opacity-25 mix-blend-overlay grayscale" alt="">
-            <div class="absolute inset-0 bg-gradient-to-b from-slate-900/95 via-slate-900/90 to-slate-900"></div>
+            <img src="{{ asset('Images/samples/hero-home.jpg') }}" class="w-full h-full object-cover opacity-70" alt="">
+            <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-900/70 to-slate-900"></div>
         </div>
 
         <div class="relative z-10 w-full max-w-7xl mx-auto px-6 mt-4 grid grid-cols-1 lg:grid-cols-2 gap-14 items-center">
@@ -66,7 +66,7 @@
 
             <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4 mb-6">
                 <a href="{{ $bookUrl }}" @if ($bookExternal) target="_blank" rel="noopener" @endif class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-bold rounded-full text-slate-950 bg-cyan-400 hover:bg-cyan-300 transition-all duration-200 shadow-lg shadow-cyan-500/20 transform hover:-translate-y-0.5">
-                    Book a Free Strategy Call
+                    Start Your 1-Week Free Trial
                 </a>
                 <a href="{{ route('pricing') }}" class="w-full sm:w-auto inline-flex items-center justify-center px-7 py-3.5 text-base font-bold rounded-full text-white border border-slate-600 hover:border-cyan-400 hover:text-cyan-300 transition-all duration-200">
                     See Pricing
@@ -78,7 +78,7 @@
             </p>
 
             <div class="flex flex-wrap items-center justify-center lg:justify-start gap-y-3 gap-x-6 sm:gap-x-8 text-xs sm:text-sm font-medium text-slate-300">
-                @foreach (['Month-to-month, cancel with 14 days\' notice', 'Start in 3 to 5 business days', 'Dedicated account manager'] as $point)
+                @foreach (['1-week free trial', 'Free cinematic listing video', 'Month-to-month, no contract'] as $point)
                     <span class="flex items-center gap-2"><svg class="w-4 h-4 text-cyan-400 shrink-0" fill="currentColor" viewBox="0 0 20 20" aria-hidden="true"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"></path></svg> {{ $point }}</span>
                 @endforeach
             </div>
@@ -203,6 +203,8 @@
 
 
     @include('partials.home.video-preview')
+
+    @include('partials.home.free-video-offer')
 
     @include('partials.home.growth')
 
