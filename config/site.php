@@ -36,7 +36,7 @@ return [
         ['value' => '2018', 'label' => 'Year established'],
         ['value' => '150+', 'label' => 'Active clients'],
         ['value' => 'US LLC', 'label' => 'Registered in New Mexico'],
-        ['value' => 'Month-to-month', 'label' => 'No long-term contracts'],
+        ['value' => 'No lock-in', 'label' => 'Month-to-month plans'],
     ],
 
     // Team members for the About page. Photos go in public/Images/team/.

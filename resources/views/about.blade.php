@@ -5,10 +5,10 @@
 
 @section('content')
 <!-- Setup Alpine Data if needed for future interactions -->
-<div x-data="{}" class="relative pb-20">
+<div x-data="{}" class="relative">
 
     <!-- 1. Cinematic Hero Section -->
-    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center rounded-3xl sm:rounded-[3rem] overflow-hidden mb-20 shadow-2xl mx-0 sm:mx-6 group">
+    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-20 group">
         <div class="absolute inset-0">
             <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110" alt="Corporate Headquarters">
             <!-- Sleek Dark Gradient Overlay -->
@@ -30,10 +30,10 @@
 
     <!-- 2. By The Numbers (Data Ribbon) -->
     <div class="max-w-7xl mx-auto px-6 mb-32 relative z-20 -mt-32">
-        <div class="bg-slate-900 border border-slate-700 rounded-3xl p-10 shadow-2xl grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+        <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 sm:p-10 shadow-2xl grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
             @foreach (config('site.stats') as $stat)
                 <div>
-                    <div class="text-3xl md:text-4xl font-black text-white mb-2">{{ $stat['value'] }}</div>
+                    <div class="text-2xl sm:text-3xl md:text-4xl font-black text-white mb-2 leading-tight">{{ $stat['value'] }}</div>
                     <p class="text-slate-300 text-sm font-semibold">{{ $stat['label'] }}</p>
                 </div>
             @endforeach
@@ -211,7 +211,7 @@
     </div>
 
     <!-- 6. Technical Arsenal (Dark Mode Stack Showcase) -->
-    <div class="bg-slate-900 py-24 mb-10 rounded-[3rem] mx-6 relative overflow-hidden">
+    <div class="bg-slate-900 py-24 relative overflow-hidden">
         <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-[120px] opacity-20"></div>
         <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
             <h2 class="text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
