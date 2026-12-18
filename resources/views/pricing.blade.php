@@ -76,5 +76,7 @@
         </div>
     </section>
 
+    @include('partials.savings-calculator')
+
     @include('partials.cta-band')
 @endsection

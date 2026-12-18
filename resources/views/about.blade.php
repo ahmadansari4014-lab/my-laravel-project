@@ -182,6 +182,19 @@
 
     <!-- 5.5. Team and location -->
     <div class="max-w-7xl mx-auto px-6 mb-32">
+        @if (config('site.founder.name'))
+            <div class="reveal max-w-4xl mx-auto mb-16 rounded-3xl bg-slate-900 border border-slate-800 p-8 sm:p-12 flex flex-col md:flex-row gap-8 items-center">
+                @if (config('site.founder.photo'))
+                    <img src="{{ asset(config('site.founder.photo')) }}" alt="{{ config('site.founder.name') }}" class="w-40 h-40 rounded-full object-cover ring-4 ring-cyan-400/40 shrink-0">
+                @endif
+                <div>
+                    <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">A note from our founder</p>
+                    <blockquote class="text-lg text-slate-200 leading-relaxed mb-4">"{{ config('site.founder.note') }}"</blockquote>
+                    <div class="font-bold text-white">{{ config('site.founder.name') }}</div>
+                    <div class="text-sm text-slate-400">{{ config('site.founder.role') }}, {{ config('company.legal_name') }}</div>
+                </div>
+            </div>
+        @endif
         @if (count(config('site.team')))
             <div class="text-center mb-12">
                 <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Meet the Team</h2>

@@ -44,6 +44,17 @@ return [
     'team' => [],
 
     /*
+    | Founder note on the About page. Hidden while 'name' is null.
+    | 'photo' is a path under public/, e.g. 'Images/team/founder.jpg'.
+    */
+    'founder' => [
+        'name' => null,
+        'role' => 'Founder & CEO',
+        'photo' => null,
+        'note' => null,
+    ],
+
+    /*
     | Pricing. Leave 'price' as null to show "Custom quote" instead of a number.
     | 'unit' is shown after the price, e.g. '/month' or '/file'.
     */

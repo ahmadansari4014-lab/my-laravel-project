@@ -12,6 +12,9 @@
     <meta property="og:description" content="@yield('meta_description', 'Virtual assistants for US real estate agents and service businesses.')">
     <meta property="og:url" content="{{ url()->current() }}">
 
+    <script type="application/ld+json">{!! json_encode(['@context' => 'https://schema.org', '@type' => 'ProfessionalService', 'name' => config('company.legal_name'), 'url' => url('/'), 'logo' => asset('favicon.png'), 'image' => asset('Images/bg/home.jpg'), 'telephone' => config('company.phone.tel'), 'email' => 'info@clouddextra.com', 'priceRange' => '$$', 'areaServed' => 'United States', 'address' => ['@type' => 'PostalAddress', 'streetAddress' => config('company.address.street') . ' ' . config('company.address.suite'), 'addressLocality' => config('company.address.city'), 'addressRegion' => config('company.address.state'), 'postalCode' => config('company.address.zip'), 'addressCountry' => 'US'], 'description' => 'Virtual assistants for US real estate agents: CRM management, lead follow-up, social media, SEO, listings and video editing.'], JSON_UNESCAPED_SLASHES) !!}</script>
+    <meta property="og:image" content="{{ asset('Images/bg/home.jpg') }}">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" type="image/png" href="/favicon.png?v=21">
     <link rel="icon" href="/favicon.ico?v=21" sizes="any">
     <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=21">
@@ -198,6 +201,8 @@
                         <a href="{{ route('how-we-grow') }}" class="hover:text-cyan-400 transition-colors">HOW WE GROW</a>
                         <a href="{{ route('case-studies') }}" class="hover:text-cyan-400 transition-colors">CASE STUDIES</a>
                         <a href="{{ route('video-portfolio') }}" class="hover:text-cyan-400 transition-colors">VIDEO PORTFOLIO</a>
+                        <a href="{{ route('blog') }}" class="hover:text-cyan-400 transition-colors">BLOG</a>
+                        <a href="{{ route('free-plan') }}" class="hover:text-cyan-400 transition-colors">FREE 30-DAY PLAN</a>
                         <a href="{{ route('reviews') }}" class="hover:text-cyan-400 transition-colors">REVIEWS</a>
                         <a href="{{ route('security') }}" class="hover:text-cyan-400 transition-colors">TRUST &amp; SECURITY</a>
                         <a href="{{ route('privacy') }}" class="hover:text-cyan-400 transition-colors">PRIVACY POLICY</a>
@@ -222,6 +227,9 @@
 
         </div>
 
+        <a href="{{ config('company.whatsapp.link') }}?text={{ rawurlencode('Hi Cloud Dextra, I would like to know more about your virtual assistant services.') }}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" class="fixed bottom-20 right-6 w-12 h-12 rounded-full bg-[#25D366] hover:scale-110 transition-transform shadow-lg flex items-center justify-center z-50">
+            <svg class="w-7 h-7" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+        </a>
         <a href="tel:{{ config('company.phone.tel') }}" aria-label="Call {{ config('company.legal_name') }}" class="fixed bottom-6 right-6 w-12 h-12 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-full shadow-lg shadow-cyan-500/20 flex items-center justify-center transition-all hover:scale-110 z-50">
             <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
         </a>
