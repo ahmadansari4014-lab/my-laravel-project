@@ -235,6 +235,8 @@
 
     @include('partials.home.comparison')
 
+    @include('partials.savings-calculator')
+
     <!-- 4. HOW IT WORKS -->
 <div class="bg-white py-24 border-t border-slate-100">
     <div class="max-w-6xl mx-auto px-6">
