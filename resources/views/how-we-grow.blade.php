@@ -101,6 +101,8 @@
         </section>
     @endforeach
 
+    @include('partials.crm-showcase')
+
     {{-- How it all connects --}}
     <section class="bg-white py-20">
         <div class="max-w-5xl mx-auto px-6 text-center">
