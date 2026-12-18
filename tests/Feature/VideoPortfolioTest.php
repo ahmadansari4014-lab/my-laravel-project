@@ -48,7 +48,8 @@ class VideoPortfolioTest extends TestCase
         foreach (['1z4RtfeX0_MtB5CeTePJbmVIRIG0bLyOb', '12Q8l4xkJVXXVY1XM68Xk0V8ePm_jILZd', '1W04rIsPDMusM6iN1Gv-ekwsb0y9Z40C6', '1KSO3pxyX0UGvnrNiJOnbfrSxqm9USbmL'] as $id) {
             $this->assertStringNotContainsString($id, $html);
         }
-        $this->assertStringContainsString('videos/portfolio/talking-head.mp4', $html);
+        $this->assertStringNotContainsString('talking-head', $html);
+        $this->assertStringContainsString('videos/portfolio/service-area.mp4', $html);
     }
 
     public function test_editor_demo_shows_on_video_pages(): void
