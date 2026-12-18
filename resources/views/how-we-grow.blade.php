@@ -31,7 +31,7 @@
 
     {{-- Hero --}}
     <section class="relative bg-slate-950 overflow-hidden">
-        <img src="{{ asset('Images/bg/grow.jpg') }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-50">
+        <img src="{{ asset('Images/bg/grow.jpg') }}?v=3" alt="" class="absolute inset-0 w-full h-full object-cover opacity-50">
         <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/80 to-slate-950"></div>
         @include('partials.hero-glow', ['chips' => [['🎨', 'Brand kit'], ['🔍', 'Get found'], ['📣', 'Attract'], ['💬', 'Convert']]])
         <div class="relative z-10 max-w-4xl mx-auto px-6 py-24 md:py-32 text-center">
