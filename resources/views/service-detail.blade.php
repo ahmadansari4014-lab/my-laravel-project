@@ -77,6 +77,12 @@
         </section>
     @endif
 
+    @if ($slug === 'video-editing')
+        <div class="relative text-center mb-24 px-6">
+            <a href="{{ route('video-portfolio') }}" class="inline-block px-8 py-4 rounded-xl border border-cyan-400/60 text-cyan-300 font-bold hover:bg-cyan-400 hover:text-slate-950 transition">See Our Video Editing Portfolio</a>
+        </div>
+    @endif
+
     <!-- How it works -->
     <section class="relative max-w-7xl mx-auto px-6 mb-24">
         <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">How It Works</h2>

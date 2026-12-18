@@ -69,6 +69,7 @@
                     <a href="{{ route('home') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Home</a>
                     <a href="{{ route('about') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">About Us</a>
                     <a href="{{ route('services') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Services</a>
+                    <a href="{{ route('video-portfolio') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Video Portfolio</a>
                     <a href="{{ route('pricing') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Pricing</a>
                     <a href="{{ route('case-studies') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Case Studies</a>
                     <a href="{{ route('contact') }}" class="hover:text-blue-400 transition pb-1 border-b-2 border-transparent hover:border-blue-400">Contact Us</a>
@@ -96,6 +97,7 @@
                 <a href="{{ route('home') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Home</a>
                 <a href="{{ route('about') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">About Us</a>
                 <a href="{{ route('services') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Services</a>
+                <a href="{{ route('video-portfolio') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Video Portfolio</a>
                 <a href="{{ route('pricing') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Pricing</a>
                 <a href="{{ route('case-studies') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Case Studies</a>
                 <a href="{{ route('contact') }}" class="block text-white hover:text-blue-400 transition" @click="mobileMenuOpen = false">Contact Us</a>

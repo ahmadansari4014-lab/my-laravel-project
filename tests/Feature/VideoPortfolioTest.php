@@ -1,0 +1,52 @@
+<?php
+
+namespace Tests\Feature;
+
+use App\Support\VideoEmbed;
+use Tests\TestCase;
+
+class VideoPortfolioTest extends TestCase
+{
+    public function test_page_loads_and_is_linked_in_nav(): void
+    {
+        $this->get('/video-editing-portfolio')->assertOk()
+            ->assertSee('Cinematic Listing Videos')
+            ->assertSee('https://drive.google.com/file/d/163tI4WmVCLc-fhbJK9U3lm9MwBYcdTcY/preview', false);
+        $this->get('/')->assertSee('/video-editing-portfolio', false);
+        $this->get('/sitemap.xml')->assertSee('/video-editing-portfolio', false);
+    }
+
+    public function test_empty_portfolio_hides_gallery(): void
+    {
+        config(['video-portfolio.videos' => []]);
+
+        $this->get('/video-editing-portfolio')->assertDontSee('id="work"', false)->assertSee('Want to See Samples?');
+    }
+
+    public function test_videos_render_as_players_with_filters(): void
+    {
+        config([
+            'video-portfolio.videos' => [
+                ['title' => 'Lake House Tour', 'category' => 'listing', 'url' => 'https://www.youtube.com/watch?v=abcdefghijk'],
+                ['title' => 'Aerial Lot', 'category' => 'drone', 'url' => 'https://drive.google.com/file/d/FILE123/view?usp=sharing'],
+            ],
+        ]);
+
+        $this->get('/video-editing-portfolio')
+            ->assertSee('Lake House Tour')
+            ->assertSee('https://www.youtube-nocookie.com/embed/abcdefghijk', false)
+            ->assertSee('https://drive.google.com/file/d/FILE123/preview', false)
+            ->assertSee('Drone &amp; Aerial', false)
+            ->assertDontSee('Agent Branding');
+    }
+
+    public function test_share_links_become_embed_urls(): void
+    {
+        $this->assertSame('https://www.youtube-nocookie.com/embed/abcdefghijk?rel=0', VideoEmbed::url('https://youtu.be/abcdefghijk'));
+        $this->assertSame('https://www.youtube-nocookie.com/embed/abcdefghijk?rel=0', VideoEmbed::url('https://www.youtube.com/shorts/abcdefghijk'));
+        $this->assertSame('https://player.vimeo.com/video/123456', VideoEmbed::url('https://vimeo.com/123456'));
+        $this->assertSame('https://drive.google.com/file/d/AbC_1-2/preview', VideoEmbed::url('https://drive.google.com/file/d/AbC_1-2/view'));
+        $this->assertNull(VideoEmbed::url('https://example.com/video'));
+        $this->assertSame('https://drive.google.com/thumbnail?id=AbC_1-2&sz=w800', VideoEmbed::thumbnail('https://drive.google.com/file/d/AbC_1-2/view'));
+    }
+}
