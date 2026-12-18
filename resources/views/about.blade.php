@@ -1,5 +1,8 @@
 @extends('layouts.app')
 
+@section('title', 'About Us: US Company, Team in Islamabad')
+@section('meta_description', 'Cloud Dextra LLC is a New Mexico company with a trained team of real estate virtual assistants working from our Islamabad office during US business hours.')
+
 @section('content')
 <!-- Setup Alpine Data if needed for future interactions -->
 <div x-data="{}" class="relative pb-20">
@@ -17,33 +20,23 @@
                 About Cloud Dextra
             </span>
             <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
-                The Engine Behind <br> Your <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Growth</span>
+                A US Company With a <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Trained Team in Islamabad</span>
             </h1>
             <p class="text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                We don't just complete tasks; we architect scalable workflows, build high-performance web platforms, and manage the daily operations that give industry leaders their time back.
+                {{ config('company.legal_name') }} is registered in New Mexico. Our assistants work from our Islamabad office during US business hours, handling the CRM, follow-up, paperwork and marketing that take agents away from clients.
             </p>
         </div>
     </div>
 
     <!-- 2. By The Numbers (Data Ribbon) -->
     <div class="max-w-7xl mx-auto px-6 mb-32 relative z-20 -mt-32">
-        <div class="bg-white/10 backdrop-blur-xl border border-white/20 rounded-3xl p-10 shadow-2xl grid grid-cols-1 md:grid-cols-4 gap-8 text-center divide-y md:divide-y-0 md:divide-x divide-slate-700/50">
-            <div class="pt-4 md:pt-0">
-                <h3 class="text-4xl font-black text-white mb-2">2018</h3>
-                <p class="text-slate-400 text-sm uppercase tracking-wider font-semibold">Year Established</p>
-            </div>
-            <div class="pt-4 md:pt-0">
-                <h3 class="text-4xl font-black text-white mb-2">99.9%</h3>
-                <p class="text-slate-400 text-sm uppercase tracking-wider font-semibold">Server Uptime</p>
-            </div>
-            <div class="pt-4 md:pt-0">
-                <h3 class="text-4xl font-black text-white mb-2">150+</h3>
-                <p class="text-slate-400 text-sm uppercase tracking-wider font-semibold">Active Clients</p>
-            </div>
-            <div class="pt-4 md:pt-0">
-                <h3 class="text-4xl font-black text-white mb-2">24/7</h3>
-                <p class="text-slate-400 text-sm uppercase tracking-wider font-semibold">Global Monitoring</p>
-            </div>
+        <div class="bg-slate-900 border border-slate-700 rounded-3xl p-10 shadow-2xl grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            @foreach (config('site.stats') as $stat)
+                <div>
+                    <div class="text-3xl md:text-4xl font-black text-white mb-2">{{ $stat['value'] }}</div>
+                    <p class="text-slate-300 text-sm font-semibold">{{ $stat['label'] }}</p>
+                </div>
+            @endforeach
         </div>
     </div>
 
@@ -65,7 +58,7 @@
                     Cloud Dextra was founded on a simple, irrefutable premise: highly capable professionals are spending entirely too much time on tasks that do not generate revenue. 
                 </p>
                 <p class="text-lg text-slate-600 leading-relaxed mb-8">
-                    Whether it is real estate agents bogged down by BoldTrail CRM updates, consultants buried in email logistics, or startups struggling to maintain their technical digital presence—we step in. By providing a comprehensive suite of IT and Virtual Assistance services under one roof, we become the unseen gears turning your daily operations.
+                    Real estate agents lose hours every week to BoldTrail updates, transaction paperwork, listing input and slow lead follow-up. We give each client one dedicated, trained assistant who takes that work over, with an account manager checking quality and covering when needed.
                 </p>
                 <div class="flex gap-4 border-l-4 border-blue-600 pl-6 py-2 bg-slate-50 rounded-r-xl">
                     <p class="text-slate-800 font-medium italic">"We handle the friction so you can handle the growth."</p>
@@ -113,7 +106,7 @@
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
                     </div>
                     <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">Automate & Scale</h3>
-                    <p class="text-slate-600 relative z-10 leading-relaxed">With the administration handled, we execute technical web deployments and SEO campaigns designed specifically to multiply your inbound leads.</p>
+                    <p class="text-slate-600 relative z-10 leading-relaxed">With the daily work handled, we report what was done each week and add marketing, website and SEO support when you are ready to grow your inbound leads.</p>
                 </div>
             </div>
         </div>
@@ -122,9 +115,9 @@
     <!-- 5. Elite Operator Structure (Now with Photo Backgrounds) -->
     <div class="max-w-7xl mx-auto px-6 mb-32">
         <div class="text-center mb-16">
-            <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2">Our Personnel</h4>
-            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">The Elite Operator Structure</h2>
-            <p class="text-slate-500 text-lg max-w-2xl mx-auto mt-4">You aren't just hiring an assistant; you are unlocking an entire department of vetted specialists.</p>
+            <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2">Our Team</h4>
+            <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Who Works on Your Account</h2>
+            <p class="text-slate-500 text-lg max-w-2xl mx-auto mt-4">Your dedicated assistant is backed by specialists you can call on as your business grows.</p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
@@ -137,8 +130,8 @@
                 </div>
                 <div class="relative z-10 flex flex-col h-full p-8">
                     <div class="h-2 w-12 bg-blue-500 rounded-full mb-6 group-hover:w-full transition-all duration-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
-                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Technical Developers</h4>
-                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Full-stack engineers managing your Laravel, WordPress, and custom server architecture. Responsible for maintaining 99.9% uptime.</p>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Website Specialists</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Build and update your agent website, listing pages and lead capture forms, and keep your site fast and secure.</p>
                 </div>
             </div>
             
@@ -165,8 +158,8 @@
                 </div>
                 <div class="relative z-10 flex flex-col h-full p-8">
                     <div class="h-2 w-12 bg-blue-500 rounded-full mb-6 group-hover:w-full transition-all duration-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
-                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Marketing Analysts</h4>
-                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">SEO and data specialists focused entirely on optimizing your Meta Ad spend and pushing your domain to the top of Google search rankings.</p>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Marketing Specialists</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Run your social media, email newsletters, Google Business Profile and local SEO so buyers and sellers keep finding you.</p>
                 </div>
             </div>
 
@@ -179,9 +172,40 @@
                 </div>
                 <div class="relative z-10 flex flex-col h-full p-8">
                     <div class="h-2 w-12 bg-blue-500 rounded-full mb-6 group-hover:w-full transition-all duration-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
-                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Certified Bookkeepers</h4>
-                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Financial experts executing daily Profit & Loss updates, secure invoicing, and complex account reconciliation inside QuickBooks.</p>
+                    <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Bookkeepers</h4>
+                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Keep your QuickBooks up to date with categorization, invoicing, monthly reconciliation and reports.</p>
                 </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- 5.5. Team and location -->
+    <div class="max-w-7xl mx-auto px-6 mb-32">
+        @if (count(config('site.team')))
+            <div class="text-center mb-12">
+                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Meet the Team</h2>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
+                @foreach (config('site.team') as $member)
+                    <div class="text-center">
+                        <img src="{{ asset($member['photo']) }}" alt="{{ $member['name'] }}" class="w-full aspect-square object-cover rounded-3xl mb-4 shadow-lg">
+                        <div class="font-bold text-slate-900 text-lg">{{ $member['name'] }}</div>
+                        <div class="text-slate-500">{{ $member['role'] }}</div>
+                    </div>
+                @endforeach
+            </div>
+        @endif
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div class="rounded-3xl border border-slate-200 bg-white p-10">
+                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-3">Our US company</h3>
+                <p class="text-2xl font-extrabold text-slate-900 mb-3">{{ config('company.legal_name') }}</p>
+                <p class="text-slate-600 leading-relaxed">Registered in New Mexico. {{ config('company.address.street') }}, {{ config('company.address.suite') }}, {{ config('company.address.city') }}, {{ config('company.address.state') }} {{ config('company.address.zip') }}. Contracts, billing and support are handled by our US company.</p>
+            </div>
+            <div class="rounded-3xl border border-slate-200 bg-white p-10">
+                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-3">Where your assistant works</h3>
+                <p class="text-2xl font-extrabold text-slate-900 mb-3">Our office in Islamabad, Pakistan</p>
+                <p class="text-slate-600 leading-relaxed">Our assistants work together from one office, not from scattered home desks, which lets us control quality and data security. Shifts are set to cover US business hours.</p>
             </div>
         </div>
     </div>
@@ -190,16 +214,15 @@
     <div class="bg-slate-900 py-24 mb-10 rounded-[3rem] mx-6 relative overflow-hidden">
         <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-[120px] opacity-20"></div>
         <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
-            <h2 class="text-3xl font-bold text-white mb-12 tracking-tight">Our Technical Arsenal</h2>
+            <h2 class="text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
             
             <div class="flex flex-wrap justify-center gap-4 md:gap-6 opacity-80">
-                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">Laravel Framework</span>
-                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">Tailwind CSS</span>
+                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">Google Workspace</span>
+                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">WordPress</span>
                 <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">BoldTrail CRM</span>
                 <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">SkySlope</span>
-                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">QuickBooks Enterprise</span>
+                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">QuickBooks</span>
                 <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">HubSpot</span>
-                <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">AWS Cloud Services</span>
             </div>
         </div>
     </div>

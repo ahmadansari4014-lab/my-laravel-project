@@ -1,0 +1,72 @@
+<?php
+
+namespace Tests\Feature;
+
+use Tests\TestCase;
+
+class SitePagesTest extends TestCase
+{
+    public function test_new_pages_load_and_are_linked(): void
+    {
+        $this->get('/pricing')->assertOk()->assertSee('Simple Plans. No Long Contracts.');
+        $this->get('/case-studies')->assertOk()->assertSee('5 Hours to 18 Minutes');
+        $this->get('/reviews')->assertOk()->assertSee('Shane Paiz');
+        $this->get('/trust-and-security')->assertOk()->assertSee('No shared passwords');
+
+        $this->get('/')
+            ->assertSee('/pricing', false)
+            ->assertSee('/case-studies', false)
+            ->assertSee('/reviews', false)
+            ->assertSee('/trust-and-security', false);
+    }
+
+    public function test_homepage_shows_each_testimonial_once(): void
+    {
+        $html = $this->get('/')->assertOk()->getContent();
+
+        foreach (config('testimonials') as $t) {
+            $this->assertSame(1, substr_count($html, $t['quote']), $t['name'] . ' should appear once');
+        }
+    }
+
+    public function test_unpriced_plans_show_custom_quote(): void
+    {
+        config(['site.pricing.plans.0.price' => null]);
+        $this->get('/pricing')->assertSee('Custom quote');
+
+        config(['site.pricing.plans.0.price' => '$999']);
+        $this->get('/pricing')->assertSee('$999');
+    }
+
+    public function test_booking_link_is_used_when_set(): void
+    {
+        $this->get('/contact')->assertDontSee('See available times');
+
+        config(['site.booking_url' => 'https://calendly.com/example/15min']);
+        $this->get('/contact')->assertSee('See available times')->assertSee('https://calendly.com/example/15min', false);
+        $this->get('/')->assertSee('https://calendly.com/example/15min', false);
+    }
+
+    public function test_office_hours_show_time_zone_when_set(): void
+    {
+        config(['site.office_hours.timezone' => 'Eastern Time (ET)']);
+        $this->get('/contact')->assertSee('9:00 AM to 6:00 PM Eastern Time (ET)');
+    }
+
+    public function test_about_page_drops_hosting_claims(): void
+    {
+        $this->get('/about')->assertOk()
+            ->assertDontSee('Server Uptime')
+            ->assertDontSee('99.9%')
+            ->assertSee('Who Works on Your Account');
+    }
+
+    public function test_sitemap_lists_new_pages(): void
+    {
+        $this->get('/sitemap.xml')
+            ->assertSee('/pricing', false)
+            ->assertSee('/case-studies', false)
+            ->assertSee('/reviews', false)
+            ->assertSee('/trust-and-security', false);
+    }
+}

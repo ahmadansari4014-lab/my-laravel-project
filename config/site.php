@@ -1,0 +1,96 @@
+<?php
+
+/*
+|--------------------------------------------------------------------------
+| Website content you can fill in later
+|--------------------------------------------------------------------------
+|
+| Anything left as null (or an empty list) is simply hidden on the site, so
+| nothing fake or half-finished ever shows. Fill a value in, deploy, and the
+| matching section appears.
+|
+*/
+
+return [
+
+    // Online booking page (Calendly, Google Calendar appointment page, etc.).
+    // When set, "Book a call" buttons open it and the Contact page shows it.
+    // When null, those buttons go to the Contact page form instead.
+    'booking_url' => null,
+
+    'office_hours' => [
+        'days' => 'Monday to Friday',
+        'time' => '9:00 AM to 6:00 PM',
+        // e.g. 'Eastern Time (ET)'. Shown next to the hours when set.
+        'timezone' => null,
+        'weekend' => 'Weekend support by email.',
+    ],
+
+    // Public review profiles. Each one shows as a badge that links out, so
+    // visitors can check the reviews themselves. Only add real profiles.
+    // Example: ['name' => 'Google', 'url' => 'https://g.page/r/...', 'rating' => '4.9', 'count' => 37]
+    'review_profiles' => [],
+
+    // Short facts shown on the About page. Keep them true and checkable.
+    'stats' => [
+        ['value' => '2018', 'label' => 'Year established'],
+        ['value' => '150+', 'label' => 'Active clients'],
+        ['value' => 'US LLC', 'label' => 'Registered in New Mexico'],
+        ['value' => 'Month-to-month', 'label' => 'No long-term contracts'],
+    ],
+
+    // Team members for the About page. Photos go in public/Images/team/.
+    // Example: ['name' => 'Ahmad Ansari', 'role' => 'Founder and CEO', 'photo' => 'Images/team/ahmad.jpg']
+    'team' => [],
+
+    /*
+    | Pricing. Leave 'price' as null to show "Custom quote" instead of a number.
+    | 'unit' is shown after the price, e.g. '/month' or '/file'.
+    */
+    'pricing' => [
+        'plans' => [
+            [
+                'name' => 'Part-time assistant',
+                'hours' => 'About 80 hours a month',
+                'price' => null,
+                'unit' => '/month',
+                'featured' => false,
+                'includes' => [
+                    'One dedicated assistant',
+                    'Account manager oversight',
+                    'Works inside your CRM and tools',
+                    'Weekly progress update',
+                ],
+            ],
+            [
+                'name' => 'Full-time assistant',
+                'hours' => 'About 160 hours a month',
+                'price' => null,
+                'unit' => '/month',
+                'featured' => true,
+                'includes' => [
+                    'Everything in part-time',
+                    'Covers your full US business day',
+                    'Lead follow-up and CRM every day',
+                    'Weekly report on time and results',
+                ],
+            ],
+            [
+                'name' => 'Transaction coordination',
+                'hours' => 'Per file, contract to close',
+                'price' => null,
+                'unit' => '/file',
+                'featured' => false,
+                'includes' => [
+                    'Timeline and deadline tracking',
+                    'Lender, title and agent follow-up',
+                    'Signatures and document collection',
+                    'No monthly commitment',
+                ],
+            ],
+        ],
+        // Optional yearly comparison, e.g. ['in_house' => '$45,000', 'clouddextra' => '$18,000'].
+        'comparison' => null,
+    ],
+
+];
