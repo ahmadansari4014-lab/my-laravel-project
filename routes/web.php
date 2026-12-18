@@ -33,6 +33,7 @@ Route::get('/sitemap.xml', [App\Http\Controllers\SitemapController::class, 'inde
 Route::get('/contact', [PageController::class, 'contact'])->name('contact');
 Route::view('/pricing', 'pricing')->name('pricing');
 Route::view('/case-studies', 'case-studies')->name('case-studies');
+Route::view('/video-editing-portfolio', 'video-portfolio')->name('video-portfolio');
 Route::view('/reviews', 'reviews')->name('reviews');
 Route::view('/trust-and-security', 'security')->name('security');
 

@@ -12,6 +12,7 @@ class SitemapController extends Controller
             ['loc' => route('services'), 'priority' => '0.9'],
             ['loc' => route('pricing'), 'priority' => '0.8'],
             ['loc' => route('case-studies'), 'priority' => '0.7'],
+            ['loc' => route('video-portfolio'), 'priority' => '0.8'],
         ];
 
         foreach (array_keys(config('real-estate-services')) as $slug) {
