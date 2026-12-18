@@ -73,7 +73,7 @@
             </div>
             <p class="text-sm text-slate-400 mb-12">
                 Not sure what to hand off?
-                <button type="button" @click="isModalOpen = true; resetModal();" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Get a free operations audit</button>
+                <button type="button" @click="isModalOpen = true; resetModal();" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Answer 4 quick questions</button>
             </p>
 
             <div class="flex flex-wrap items-center justify-center gap-y-3 gap-x-6 sm:gap-x-8 text-xs sm:text-sm font-medium text-slate-300">
@@ -96,12 +96,12 @@
     <div class="bg-white py-12 border-b border-slate-100">
         <div class="max-w-6xl mx-auto px-6 text-center">
             <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-8">Experienced with the tools your business already uses</p>
-            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-75">
-                <span class="text-lg font-bold text-slate-700">WordPress</span>
-                <span class="text-lg font-bold text-slate-700">QuickBooks</span>
-                <span class="text-lg font-bold text-slate-700">HubSpot</span>
-                <span class="text-lg font-bold text-slate-700">BoldTrail</span>
+            <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-75">                <span class="text-lg font-bold text-slate-700">BoldTrail</span>
                 <span class="text-lg font-bold text-slate-700">SkySlope</span>
+                <span class="text-lg font-bold text-slate-700">HubSpot</span>
+                <span class="text-lg font-bold text-slate-700">QuickBooks</span>
+
+                <span class="text-lg font-bold text-slate-700">WordPress</span>
                 <span class="text-lg font-bold text-slate-700">Google Workspace</span>
             </div>
         </div>
@@ -117,79 +117,26 @@
                 <p class="text-base md:text-lg text-slate-600 font-normal">Cloud Dextra builds a support system around your business so essential work gets completed consistently, allowing you to focus on growth.</p>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Pillar 1: Virtual Operations -->
-            <div class="relative rounded-3xl p-10 shadow-xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group border border-slate-200">
-                <!-- Background Image & Overlay -->
-                <div class="absolute inset-0 z-0">
-                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" alt="Virtual Operations Desk">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/90 to-slate-800/70 mix-blend-multiply"></div>
-                </div>
-
-                <!-- Content -->
-                <div class="relative z-10">
-                    <div class="w-14 h-14 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl flex items-center justify-center mb-6 text-blue-400">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Virtual Operations</h3>
-                    <p class="text-slate-300 mb-6 leading-relaxed">Delegate your CRM management, inbox organization, daily scheduling, transaction coordination, and routine administrative workflows.</p>
-                    <ul class="space-y-3 mb-8">
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> CRM Database Cleanup</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Lead Routing & Follow-up</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Inbox & Calendar Management</li>
-                    </ul>
-                </div>
-            </div>
-                <!-- Pillar 2 -->
-                <!-- Pillar 2: Digital Growth -->
-            <div class="relative rounded-3xl p-10 shadow-xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group border border-slate-200">
-                <!-- Background Image & Overlay -->
-                <div class="absolute inset-0 z-0">
-                    <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" alt="Digital Growth Charts">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/90 to-slate-800/70 mix-blend-multiply"></div>
-                </div>
-
-                <!-- Content -->
-                <div class="relative z-10">
-                    <div class="w-14 h-14 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl flex items-center justify-center mb-6 text-cyan-400">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 12a9 9 0 01-9 9m9-9a9 9 0 00-9-9m9 9H3m9 9a9 9 0 01-9-9m9 9c1.657 0 3-4.03 3-9s-1.343-9-3-9m0 18c-1.657 0-3-4.03-3-9s1.343-9 3-9m-9 9a9 9 0 019-9"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Digital Growth</h3>
-                    <p class="text-slate-300 mb-6 leading-relaxed">Strengthen your online presence and attract qualified leads through managed web design, local SEO, and content support.</p>
-                    <ul class="space-y-3 mb-8">
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Custom Web Architecture</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Local SEO Optimization</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Content & Social Media</li>
-                    </ul>
-                </div>
-            </div>
-                <!-- Pillar 3: Business Administration -->
-            <div class="relative rounded-3xl p-10 shadow-xl overflow-hidden hover:-translate-y-2 hover:shadow-2xl transition-all duration-300 group border border-slate-200">
-                <!-- Background Image & Overlay -->
-                <div class="absolute inset-0 z-0">
-                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?q=80&w=800&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110 grayscale" alt="Business Admin Accounting">
-                    <div class="absolute inset-0 bg-gradient-to-t from-slate-900 via-slate-900/90 to-slate-800/70 mix-blend-multiply"></div>
-                </div>
-
-                <!-- Content -->
-                <div class="relative z-10">
-                    <div class="w-14 h-14 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl flex items-center justify-center mb-6 text-indigo-400">
-                        <svg class="w-7 h-7" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 7h6m0 10v-3m-3 3h.01M9 17h.01M9 14h.01M12 14h.01M15 11h.01M12 11h.01M9 11h.01M7 21h10a2 2 0 002-2V5a2 2 0 00-2-2H7a2 2 0 00-2 2v14a2 2 0 002 2z"></path></svg>
-                    </div>
-                    <h3 class="text-2xl font-bold text-white mb-4">Business Admin</h3>
-                    <p class="text-slate-300 mb-6 leading-relaxed">Keep your financials organized and your operations compliant with dedicated, experienced QuickBooks and bookkeeping support.</p>
-                    <ul class="space-y-3 mb-8">
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> QuickBooks Data Entry</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Monthly Reconciliation</li>
-                        <li class="flex items-center text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> Invoicing & Reporting</li>
-                    </ul>
-                </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                @php($homeServices = array_intersect_key(config('real-estate-services'), array_flip(['crm-management','transaction-coordination','mls-listing-management','cold-calling','social-media-management','video-editing'])))
+                @foreach ($homeServices as $slug => $service)
+                    <a href="{{ route('services.show', $slug) }}" class="group block bg-slate-900 rounded-3xl p-8 border border-slate-800 shadow-xl hover:-translate-y-1 hover:border-cyan-400 transition-all duration-300">
+                        <h3 class="text-xl font-bold text-white mb-3 group-hover:text-cyan-300">{{ $service['title'] }}</h3>
+                        <p class="text-slate-300 mb-5 leading-relaxed">{{ $service['short'] }}</p>
+                        <ul class="space-y-2 mb-6">
+                            @foreach (array_slice($service['includes'], 0, 3) as $item)
+                                <li class="flex items-start text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> {{ $item }}</li>
+                            @endforeach
+                        </ul>
+                        <span class="text-sm font-bold text-cyan-400">See what's included &rarr;</span>
+                    </a>
+                @endforeach
             </div>
         </div>
-        
+
         <div class="text-center mt-12 relative z-10">
             <a href="{{ route('services') }}" class="text-blue-600 font-bold hover:text-blue-800 transition-colors inline-flex items-center gap-2">
-                View full service details <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
+                See all 13 services <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
         </div>
     </div>
@@ -337,7 +284,7 @@
                 </button>
                 <div x-show="active === 5" x-collapse x-cloak>
                     <div class="p-6 pt-0 text-slate-600 leading-relaxed border-t border-slate-50 mt-2">
-                        After your initial Free Operations Audit, we will present a customized operating plan within 48 hours. Once approved, we typically complete onboarding, system access, and begin actively managing tasks within 3 to 5 business days.
+                        After your free strategy call, we will send a customized operating plan within 48 hours. Once approved, we typically complete onboarding, system access, and begin actively managing tasks within 3 to 5 business days.
                     </div>
                 </div>
             </div>
@@ -373,7 +320,7 @@
 
             <div class="mb-8">
                 <div class="flex justify-between items-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">
-                    <span>Operations Audit</span>
+                    <span>Free Strategy Call</span>
                     <span x-text="'Step ' + currentStep + ' of 4'"></span>
                 </div>
                 <div class="w-full bg-slate-800 h-2 rounded-full overflow-hidden">
@@ -481,7 +428,7 @@
                     @include('partials.sms-consent', ['theme' => 'dark', 'id' => 'sms_consent_audit'])
 
                     <button type="submit" class="w-full py-4 rounded-full font-bold text-slate-950 bg-gradient-to-r from-cyan-400 to-teal-300 hover:from-cyan-300 hover:to-teal-200 transition-all duration-200 shadow-lg shadow-cyan-500/20 text-base mt-2">
-                        Get Free 48-Hour Operations Audit Plan
+                        Request My Free Strategy Call
                     </button>
                 </form>
 

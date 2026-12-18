@@ -17,7 +17,7 @@ return [
         'name' => 'Shane Paiz',
         'company' => 'eXp Realty (USA)',
         'photo' => 'Images/shane-paiz.png',
-        'result' => 'Lead response under 15 minutes',
+        'result' => 'Pipeline organized within a week',
         'quote' => 'Managing 12+ active property listings meant I was constantly dropping the ball on CRM follow-ups in BoldTrail. Cloud Dextra stepped in and organized our entire pipeline within a week. Lead response times dropped from 4 hours to under 15 minutes.',
     ],
     [

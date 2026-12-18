@@ -186,6 +186,10 @@
             <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div class="flex flex-col items-center sm:items-start gap-3">
                     <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-2 text-xs font-bold tracking-widest text-slate-400 uppercase">
+                        <a href="{{ route('services') }}" class="hover:text-cyan-400 transition-colors">SERVICES</a>
+                        <a href="{{ route('pricing') }}" class="hover:text-cyan-400 transition-colors">PRICING</a>
+                        <a href="{{ route('case-studies') }}" class="hover:text-cyan-400 transition-colors">CASE STUDIES</a>
+                        <a href="{{ route('video-portfolio') }}" class="hover:text-cyan-400 transition-colors">VIDEO PORTFOLIO</a>
                         <a href="{{ route('reviews') }}" class="hover:text-cyan-400 transition-colors">REVIEWS</a>
                         <a href="{{ route('security') }}" class="hover:text-cyan-400 transition-colors">TRUST &amp; SECURITY</a>
                         <a href="{{ route('privacy') }}" class="hover:text-cyan-400 transition-colors">PRIVACY POLICY</a>

@@ -53,26 +53,26 @@
                 <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
                     <span class="w-6 h-0.5 bg-blue-600"></span> Our Origins
                 </h4>
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Bridging Strategy and Execution</h2>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 mb-6 tracking-tight">Why We Started</h2>
                 <p class="text-lg text-slate-600 leading-relaxed mb-6">
-                    Cloud Dextra was founded on a simple, irrefutable premise: highly capable professionals are spending entirely too much time on tasks that do not generate revenue. 
+                    We started Cloud Dextra because good agents were spending their best hours on work that does not earn them money. 
                 </p>
                 <p class="text-lg text-slate-600 leading-relaxed mb-8">
                     Real estate agents lose hours every week to BoldTrail updates, transaction paperwork, listing input and slow lead follow-up. We give each client one dedicated, trained assistant who takes that work over, with an account manager checking quality and covering when needed.
                 </p>
                 <div class="flex gap-4 border-l-4 border-blue-600 pl-6 py-2 bg-slate-50 rounded-r-xl">
-                    <p class="text-slate-800 font-medium italic">"We handle the friction so you can handle the growth."</p>
+                    <p class="text-slate-800 font-medium italic">"You handle your clients. We handle everything behind them."</p>
                 </div>
             </div>
         </div>
     </div>
 
-    <!-- 4. The Dextra Framework (Interactive Cards) -->
+    <!-- 4. How We Work (Interactive Cards) -->
     <div class="max-w-7xl mx-auto px-6 mb-32">
         <div class="bg-slate-50 rounded-3xl sm:rounded-[3rem] p-6 sm:p-12 md:p-20 shadow-inner border border-slate-200">
             <div class="text-center mb-16">
-                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">The Dextra Framework</h2>
-                <p class="text-slate-500 text-lg max-w-2xl mx-auto">A proven, three-step methodology to eliminate operational drag and scale your infrastructure.</p>
+                <h2 class="text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">How We Work</h2>
+                <p class="text-slate-500 text-lg max-w-2xl mx-auto">The same four steps we follow with every new client.</p>
             </div>
             
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -83,8 +83,8 @@
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"></path></svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">Audit & Analyze</h3>
-                    <p class="text-slate-600 relative z-10 leading-relaxed">We begin by mapping out your current operational bottlenecks, identifying exactly where your time and money are leaking in your daily workflow.</p>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">1. Audit</h3>
+                    <p class="text-slate-600 relative z-10 leading-relaxed">On your free strategy call, we look at your week and find the repetitive tasks costing you the most time.</p>
                 </div>
 
                 <!-- Step 2 -->
@@ -94,8 +94,8 @@
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4"></path></svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">System Integration</h3>
-                    <p class="text-slate-600 relative z-10 leading-relaxed">We integrate our top-tier personnel into your existing ecosystem—syncing perfectly with your custom databases, HubSpot, or SkySlope software.</p>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">2. Build Plan &amp; Assign Team</h3>
+                    <p class="text-slate-600 relative z-10 leading-relaxed">We send a written task plan within 48 hours, then assign your dedicated assistant and account manager, who work inside your own CRM and tools.</p>
                 </div>
 
                 <!-- Step 3 -->
@@ -105,8 +105,8 @@
                     <div class="w-12 h-12 bg-blue-100 text-blue-600 rounded-xl flex items-center justify-center mb-6 relative z-10 group-hover:bg-blue-600 group-hover:text-white transition-colors">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6"></path></svg>
                     </div>
-                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">Automate & Scale</h3>
-                    <p class="text-slate-600 relative z-10 leading-relaxed">With the daily work handled, we report what was done each week and add marketing, website and SEO support when you are ready to grow your inbound leads.</p>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4 relative z-10 group-hover:text-blue-700">3. Measure</h3>
+                    <p class="text-slate-600 relative z-10 leading-relaxed">Every week you get a report on what was done and the time saved, and you can add marketing, website or video help whenever you are ready.</p>
                 </div>
             </div>
         </div>
@@ -145,7 +145,7 @@
                 <div class="relative z-10 flex flex-col h-full p-8">
                     <div class="h-2 w-12 bg-blue-500 rounded-full mb-6 group-hover:w-full transition-all duration-500 shadow-[0_0_10px_rgba(59,130,246,0.5)]"></div>
                     <h4 class="text-xl font-bold text-white mb-2 group-hover:text-blue-300 transition-colors">Account Managers</h4>
-                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Your dedicated point of contact. They route priority emails, manage CRM pipelines, and handle daily operational logistics seamlessly.</p>
+                    <p class="text-slate-300 text-sm leading-relaxed flex-grow group-hover:text-white transition-colors">Your dedicated point of contact. They route priority emails, manage CRM pipelines, and handle your daily task list.</p>
                 </div>
             </div>
 
