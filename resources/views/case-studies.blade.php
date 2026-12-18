@@ -5,6 +5,7 @@
 
 @section('content')
     @include('partials.page-hero', [
+        'image' => 'Images/bg/case-studies.jpg',
         'eyebrow' => 'Case Studies',
         'title' => 'Real Results, Measured in Time Saved',
         'text' => 'What changed when real estate teams and business owners handed their back-office work to a Cloud Dextra assistant.',

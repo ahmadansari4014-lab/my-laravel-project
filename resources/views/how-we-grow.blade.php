@@ -31,9 +31,9 @@
 
     {{-- Hero --}}
     <section class="relative bg-slate-950 overflow-hidden">
-        <img src="{{ asset('Images/samples/hero-home.jpg') }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-30">
+        <img src="{{ asset('Images/bg/grow.jpg') }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-50">
         <div class="absolute inset-0 bg-gradient-to-b from-slate-950/80 via-slate-950/80 to-slate-950"></div>
-        @include('partials.hero-glow', ['chips' => [['🎨', 'Brand kit'], ['🔍', 'Get found'], ['📣', 'Attract'], ['💬', 'Convert'], ['🏡', 'Close']]])
+        @include('partials.hero-glow', ['chips' => [['🎨', 'Brand kit'], ['🔍', 'Get found'], ['📣', 'Attract'], ['💬', 'Convert']]])
         <div class="relative z-10 max-w-4xl mx-auto px-6 py-24 md:py-32 text-center">
             <span class="reveal text-cyan-300 font-bold tracking-widest uppercase text-xs sm:text-sm mb-6 inline-block border border-cyan-400/30 bg-cyan-400/10 px-4 py-2 rounded-full">Our growth system</span>
             <h1 class="reveal text-4xl sm:text-5xl md:text-6xl font-extrabold text-white mb-6 tracking-tight">How We Grow <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Our Clients</span></h1>

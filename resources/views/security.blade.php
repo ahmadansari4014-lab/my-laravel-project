@@ -5,6 +5,7 @@
 
 @section('content')
     @include('partials.page-hero', [
+        'image' => 'Images/bg/security.jpg',
         'eyebrow' => 'Trust and Security',
         'title' => 'Your Logins and Client Data, Kept Safe',
         'text' => 'Handing over your CRM and inbox is a big step. Here is exactly how we protect your business.',

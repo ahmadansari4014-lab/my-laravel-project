@@ -13,8 +13,8 @@
     <!-- Cinematic Hero Section -->
     <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-0 group">
         <div class="absolute inset-0">
-            <img src="https://images.unsplash.com/photo-1596524430615-b4661858a36c?q=80&w=2000&auto=format&fit=crop" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110 grayscale" alt="">
-            <div class="absolute inset-0 bg-gradient-to-br from-slate-900/95 via-blue-900/80 to-slate-900/95 mix-blend-multiply"></div>
+            <img src="{{ asset('Images/bg/contact.jpg') }}" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110" alt="">
+            <div class="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-blue-950/60 to-slate-950/90"></div>
         </div>
         
         @include('partials.hero-glow', ['chips' => [['✉','Reply in 1 business day'], ['☎','Talk to a real person'], ['✓','No contract to talk'], ['⚡','Plan within 48 hours']]])
