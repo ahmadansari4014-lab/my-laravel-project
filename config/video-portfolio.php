@@ -10,7 +10,8 @@
 | automatically. An MP4 placed in public/videos can be used with
 | 'file' => 'videos/clip.mp4' instead of 'url' (add 'poster' => an image
 | path for its preview). The files in public/videos/portfolio are
-| copies with the client's branding cut out.
+| copies with the client's logo, team name, contact details and end-screen
+| calls to action (CTA) cut out.
 |
 | 'vertical' => true for 9:16 videos (Reels, TikTok, Shorts), false for
 | wide 16:9 videos. Anything left empty or null is hidden on the page.
@@ -34,14 +35,14 @@ return [
     ],
 
     'videos' => [
-        ['title' => 'Cinematic Listing Spotlight', 'category' => 'cinematic', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/163tI4WmVCLc-fhbJK9U3lm9MwBYcdTcY/view'],
-        ['title' => 'Cinematic Home Transformation', 'category' => 'cinematic', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1fSo3bKXld2efdiEoac6dACpd8ZwWiCme/view'],
-        ['title' => 'Luxury Estate Cinematic Experience', 'category' => 'cinematic', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1bE82yCIo5x2qouAysgK4_BPihcNxWYKB/view'],
+        ['title' => 'Cinematic Listing Spotlight', 'category' => 'cinematic', 'vertical' => true, 'file' => 'videos/portfolio/cinematic-listing-spotlight.mp4', 'poster' => 'videos/portfolio/cinematic-listing-spotlight.jpg'],
+        ['title' => 'Cinematic Home Transformation', 'category' => 'cinematic', 'vertical' => true, 'file' => 'videos/portfolio/cinematic-home-transformation.mp4', 'poster' => 'videos/portfolio/cinematic-home-transformation.jpg'],
+        ['title' => 'Luxury Estate Cinematic Experience', 'category' => 'cinematic', 'vertical' => true, 'file' => 'videos/portfolio/luxury-estate-cinematic-experience.mp4', 'poster' => 'videos/portfolio/luxury-estate-cinematic-experience.jpg'],
         ['title' => 'Modern Home Cinematic Walkthrough', 'category' => 'walkthrough', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1MJsP3yfcb9B2Y7G4UUoZW6bJM6LtEhWC/view'],
-        ['title' => 'Immersive Real Estate Visual Tour', 'category' => 'walkthrough', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1sLP0tiLmx39qPCQsJfoKpBnc0-QB2AH3/view'],
-        ['title' => 'Virtual Motion Property Experience', 'category' => 'drone', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1sQVDgusn8FrKNaT1zxGrR7n0nrW2JlSj/view'],
+        ['title' => 'Immersive Real Estate Visual Tour', 'category' => 'walkthrough', 'vertical' => true, 'file' => 'videos/portfolio/immersive-real-estate-visual-tour.mp4', 'poster' => 'videos/portfolio/immersive-real-estate-visual-tour.jpg'],
+        ['title' => 'Virtual Motion Property Experience', 'category' => 'drone', 'vertical' => true, 'file' => 'videos/portfolio/virtual-motion-property-experience.mp4', 'poster' => 'videos/portfolio/virtual-motion-property-experience.jpg'],
         ['title' => 'Speed Ramp Listing Video', 'category' => 'effects', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1eYOG-eeVYLuw8AedcdLu32nNIPAnrT3v/view'],
-        ['title' => 'Virtual Staging Video', 'category' => 'effects', 'vertical' => true, 'url' => 'https://drive.google.com/file/d/1ctPDE38-OkbkpOOkIqa_eKBspZeoRgk5/view'],
+        ['title' => 'Virtual Staging Video', 'category' => 'effects', 'vertical' => true, 'file' => 'videos/portfolio/virtual-staging-video.mp4', 'poster' => 'videos/portfolio/virtual-staging-video.jpg'],
         ['title' => 'Paid Ad Campaign', 'category' => 'marketing', 'vertical' => true, 'file' => 'videos/portfolio/paid-ad-campaign.mp4', 'poster' => 'videos/portfolio/paid-ad-campaign.jpg'],
         ['title' => 'Service Area Video', 'category' => 'marketing', 'vertical' => true, 'file' => 'videos/portfolio/service-area.mp4', 'poster' => 'videos/portfolio/service-area.jpg'],
     ],

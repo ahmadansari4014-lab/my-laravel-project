@@ -11,7 +11,7 @@ class VideoPortfolioTest extends TestCase
     {
         $this->get('/video-editing-portfolio')->assertOk()
             ->assertSee('Cinematic Listing Videos')
-            ->assertSee('https://drive.google.com/file/d/163tI4WmVCLc-fhbJK9U3lm9MwBYcdTcY/preview', false);
+            ->assertSee('videos/portfolio/cinematic-listing-spotlight.mp4', false);
         $this->get('/')->assertSee('/video-editing-portfolio', false);
         $this->get('/sitemap.xml')->assertSee('/video-editing-portfolio', false);
     }
@@ -45,7 +45,7 @@ class VideoPortfolioTest extends TestCase
         $html = $this->get('/video-editing-portfolio')->getContent();
 
         // Original uploads that show client branding; trimmed copies are served instead.
-        foreach (['1z4RtfeX0_MtB5CeTePJbmVIRIG0bLyOb', '12Q8l4xkJVXXVY1XM68Xk0V8ePm_jILZd', '1W04rIsPDMusM6iN1Gv-ekwsb0y9Z40C6', '1KSO3pxyX0UGvnrNiJOnbfrSxqm9USbmL'] as $id) {
+        foreach (['1z4RtfeX0_MtB5CeTePJbmVIRIG0bLyOb', '12Q8l4xkJVXXVY1XM68Xk0V8ePm_jILZd', '1W04rIsPDMusM6iN1Gv-ekwsb0y9Z40C6', '1KSO3pxyX0UGvnrNiJOnbfrSxqm9USbmL', '163tI4WmVCLc-fhbJK9U3lm9MwBYcdTcY', '1fSo3bKXld2efdiEoac6dACpd8ZwWiCme', '1bE82yCIo5x2qouAysgK4_BPihcNxWYKB', '1sLP0tiLmx39qPCQsJfoKpBnc0-QB2AH3', '1sQVDgusn8FrKNaT1zxGrR7n0nrW2JlSj', '1ctPDE38-OkbkpOOkIqa_eKBspZeoRgk5'] as $id) {
             $this->assertStringNotContainsString($id, $html);
         }
         $this->assertStringNotContainsString('talking-head', $html);
