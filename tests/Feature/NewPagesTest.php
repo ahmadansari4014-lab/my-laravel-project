@@ -22,7 +22,7 @@ class NewPagesTest extends TestCase
             $home->assertSee("/for/$slug", false);
         }
 
-        foreach (config('cities') as $slug => $city) {
+        foreach (config('states') + config('cities') as $slug => $city) {
             // City pages must stay clear that there is no local office.
             $this->get("/real-estate-virtual-assistant/$slug")->assertOk()
                 ->assertSee($city['mls'])
@@ -32,6 +32,21 @@ class NewPagesTest extends TestCase
 
         $this->get('/for/nobody')->assertNotFound();
         $this->get('/real-estate-virtual-assistant/nowhere')->assertNotFound();
+    }
+
+    public function test_state_pages_show_the_state_rules(): void
+    {
+        foreach (config('states') as $slug => $state) {
+            $this->get("/real-estate-virtual-assistant/$slug")->assertOk()
+                ->assertSee('What an assistant can do in ' . $state['city'])
+                ->assertSee($state['rules']['source'][1], false);
+            $this->get('/')->assertSee("/real-estate-virtual-assistant/$slug", false);
+        }
+
+        // Prospecting calls need a license in Texas, so they are not offered there.
+        foreach (['texas', 'dallas'] as $slug) {
+            $this->get("/real-estate-virtual-assistant/$slug")->assertDontSee('/services/cold-calling', false);
+        }
     }
 
     public function test_sample_work_is_labelled_as_made_up(): void

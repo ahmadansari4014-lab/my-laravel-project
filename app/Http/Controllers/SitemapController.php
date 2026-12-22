@@ -29,6 +29,10 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route('for', $slug), 'priority' => '0.8'];
         }
 
+        foreach (array_keys(config('states')) as $slug) {
+            $urls[] = ['loc' => route('city', $slug), 'priority' => '0.8'];
+        }
+
         foreach (array_keys(config('cities')) as $slug) {
             $urls[] = ['loc' => route('city', $slug), 'priority' => '0.7'];
         }
@@ -37,8 +41,8 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route($name), 'priority' => '0.7'];
         }
 
-        foreach (array_keys(config('blog')) as $slug) {
-            $urls[] = ['loc' => route('blog.show', $slug), 'priority' => '0.6'];
+        foreach (config('blog') as $slug => $post) {
+            $urls[] = ['loc' => route('blog.show', $slug), 'priority' => '0.6', 'lastmod' => $post['date']];
         }
 
         foreach (['about', 'contact', 'reviews', 'security'] as $name) {
@@ -52,7 +56,8 @@ class SitemapController extends Controller
         $xml = '<?xml version="1.0" encoding="UTF-8"?>' . "\n"
             . '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">' . "\n";
         foreach ($urls as $url) {
-            $xml .= '  <url><loc>' . e($url['loc']) . '</loc><priority>' . $url['priority'] . '</priority></url>' . "\n";
+            $xml .= '  <url><loc>' . e($url['loc']) . '</loc>'
+                . (isset($url['lastmod']) ? '<lastmod>' . $url['lastmod'] . '</lastmod>' : '') . '<priority>' . $url['priority'] . '</priority></url>' . "\n";
         }
         $xml .= '</urlset>' . "\n";
 

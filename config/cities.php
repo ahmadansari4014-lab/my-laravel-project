@@ -19,6 +19,8 @@ return [
         'area' => 'Dallas and North Texas',
         'zone' => 'Central Time',
         'mls' => 'NTREIS',
+        // Texas: calls to find out who wants to buy or sell need a license (see config/states.php)
+        'hide_services' => ['cold-calling'],
         'photo' => 'Images/bg/cities/dallas.webp',
         'intro' => 'Remote support for agents in Dallas and North Texas, built around NTREIS listings, Texas contract dates and your Central Time day.',
         'dates_title' => 'Texas contract dates your assistant tracks',

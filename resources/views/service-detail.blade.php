@@ -15,7 +15,7 @@
     ][$slug] ?? 'desk';
 @endphp
 
-@section('title', $seoName . ' Services for Agents')
+@section('title', $service['seo_title'] ?? $seoName . ' Services for Agents')
 @section('meta_description', $service['short'] . ' ' . config('company.legal_name') . ' provides virtual assistants for US real estate agents.')
 
 @section('content')

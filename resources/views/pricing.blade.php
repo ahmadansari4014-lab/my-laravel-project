@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Pricing for Real Estate Virtual Assistants')
+@section('title', 'Real Estate Virtual Assistant Cost and Pricing')
 @section('meta_description', 'Simple monthly plans for real estate virtual assistants: part-time, full-time and per-file transaction coordination. Month-to-month, cancel with 14 days notice. Cloud Dextra LLC.')
 
 @php

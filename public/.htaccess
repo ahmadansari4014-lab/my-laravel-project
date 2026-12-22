@@ -13,9 +13,17 @@
     RewriteCond %{HTTP:x-xsrf-token} .
     RewriteRule .* - [E=HTTP_X_XSRF_TOKEN:%{HTTP:X-XSRF-Token}]
 
+    # One address per page: send /public/... and /index.php/... to the clean URL.
+    # THE_REQUEST is what the visitor asked for, so internal rewrites never loop.
+    RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s/+public(?:/+index\.php)?(?:/+([^\s?]*))?[\s?]
+    RewriteRule ^ /%1 [L,R=301,NE]
+    RewriteCond %{THE_REQUEST} ^(?:GET|HEAD)\s/+index\.php(?:/+([^\s?]*))?[\s?]
+    RewriteRule ^ /%1 [L,R=301,NE]
+
     # Redirect Trailing Slashes If Not A Folder...
+    # (the site root forwards into /public, so drop that prefix here)
     RewriteCond %{REQUEST_FILENAME} !-d
-    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteCond %{REQUEST_URI} ^(?:/public)?(/.+)/$
     RewriteRule ^ %1 [L,R=301]
 
     # Send Requests To Front Controller...

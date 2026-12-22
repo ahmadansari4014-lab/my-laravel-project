@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'How We Grow Our Clients | Cloud Dextra')
+@section('title', 'How We Grow Real Estate Agents Online')
 @section('meta_description', 'The step-by-step system Cloud Dextra uses to grow real estate agents: lead follow-up, social media, SEO, Google Business Profile, listings and video editing.')
 
 @section('content')
