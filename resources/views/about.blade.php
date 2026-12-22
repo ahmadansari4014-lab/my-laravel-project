@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
-@section('title', 'About Us: US Company, Team in Islamabad')
-@section('meta_description', 'Cloud Dextra LLC is a New Mexico company with a trained team of real estate virtual assistants working from our Islamabad office during US business hours.')
+@section('title', 'About Us: Real Estate Virtual Assistants')
+@section('meta_description', 'Cloud Dextra LLC is a New Mexico company with a trained team of real estate virtual assistants working remotely during your US business hours.')
 
 @section('content')
 <!-- Setup Alpine Data if needed for future interactions -->
@@ -15,16 +15,16 @@
             <div class="absolute inset-0 bg-gradient-to-b from-slate-900/80 via-slate-900/60 to-slate-900"></div>
         </div>
         
-        @include('partials.hero-glow', ['chips' => [['✓','US LLC, New Mexico'], ['★','Same assistant every day'], ['⌂','Office in Islamabad'], ['⏱','Your US business hours']]])
+        @include('partials.hero-glow', ['chips' => [['✓','US LLC, New Mexico'], ['★','Same assistant every day'], ['⌂','Works in your own CRM'], ['⏱','Your US business hours']]])
         <div class="relative z-10 w-full max-w-5xl mx-auto px-6 text-center">
             <span class="text-blue-400 font-bold tracking-widest uppercase text-sm mb-6 inline-block border border-blue-400/30 bg-blue-400/10 px-4 py-2 rounded-full backdrop-blur-sm">
                 About Cloud Dextra
             </span>
             <h1 class="reveal text-4xl sm:text-5xl md:text-7xl font-extrabold text-white mb-6 tracking-tight drop-shadow-lg">
-                A US Company With a <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Trained Team in Islamabad</span>
+                A US Company With a <br> <span class="text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-cyan-300">Dedicated, Trained Team</span>
             </h1>
             <p style="--reveal-delay:120ms" class="reveal text-base sm:text-xl text-slate-300 max-w-3xl mx-auto font-light leading-relaxed">
-                {{ config('company.legal_name') }} is registered in New Mexico. Our assistants work from our Islamabad office during US business hours, handling the CRM, follow-up, paperwork and marketing that take agents away from clients.
+                {{ config('company.legal_name') }} is registered in New Mexico. Our assistants work remotely during your US business hours, handling the CRM, follow-up, paperwork and marketing that take agents away from clients.
             </p>
         </div>
     </div>
@@ -224,9 +224,9 @@
                 <p class="text-slate-600 leading-relaxed">Registered in New Mexico. {{ config('company.address.street') }}, {{ config('company.address.suite') }}, {{ config('company.address.city') }}, {{ config('company.address.state') }} {{ config('company.address.zip') }}. Contracts, billing and support are handled by our US company.</p>
             </div>
             <div class="rounded-3xl border border-slate-200 bg-white p-10">
-                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-3">Where your assistant works</h3>
-                <p class="text-2xl font-extrabold text-slate-900 mb-3">Our office in Islamabad, Pakistan</p>
-                <p class="text-slate-600 leading-relaxed">Our assistants work together from one office, not from scattered home desks, which lets us control quality and data security. Shifts are set to cover US business hours.</p>
+                <h3 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-3">How your assistant works</h3>
+                <p class="text-2xl font-extrabold text-slate-900 mb-3">Remotely, on your US hours</p>
+                <p class="text-slate-600 leading-relaxed">Your assistant is a remote member of your team, working inside your own CRM, inbox and calendar. Shifts are set to cover US business hours, and an account manager checks quality.</p>
                 <a href="{{ route('inside') }}" class="inline-block mt-5 font-bold text-blue-600 hover:text-blue-800">See inside Cloud Dextra &rarr;</a>
             </div>
         </div>
