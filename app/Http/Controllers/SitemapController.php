@@ -25,6 +25,18 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route('services.show', $slug), 'priority' => '0.8'];
         }
 
+        foreach (array_keys(config('client-types')) as $slug) {
+            $urls[] = ['loc' => route('for', $slug), 'priority' => '0.8'];
+        }
+
+        foreach (array_keys(config('cities')) as $slug) {
+            $urls[] = ['loc' => route('city', $slug), 'priority' => '0.7'];
+        }
+
+        foreach (array_filter(['sample-work', 'join', config('site.referral.reward') ? 'referral' : null]) as $name) {
+            $urls[] = ['loc' => route($name), 'priority' => '0.7'];
+        }
+
         foreach (array_keys(config('blog')) as $slug) {
             $urls[] = ['loc' => route('blog.show', $slug), 'priority' => '0.6'];
         }

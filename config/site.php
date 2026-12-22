@@ -18,6 +18,13 @@ return [
     // When null, those buttons go to the Contact page form instead.
     'booking_url' => null,
 
+    // Referral offer (/refer-an-agent). The page and its links stay hidden while
+    // 'reward' is null. 'reward' completes "Refer an agent, get ...".
+    'referral' => [
+        'reward' => null,
+        'when' => 'We send it once the agent you referred becomes a paying client.',
+    ],
+
     'office_hours' => [
         'days' => 'Monday to Friday',
         'time' => '9:00 AM to 6:00 PM',

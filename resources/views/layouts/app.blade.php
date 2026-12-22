@@ -207,6 +207,23 @@
                 </address>
             </div>
 
+            @php($footerLinks = [
+                'Who we help' => collect(config('client-types'))->mapWithKeys(fn ($t, $slug) => [$t['name'] => route('for', $slug)]),
+                'Cities we support remotely' => collect(config('cities'))->mapWithKeys(fn ($c, $slug) => [$c['city'] => route('city', $slug)]),
+                'More' => collect(['Sample work' => route('sample-work'), 'Join our team' => route('join')])
+                    ->when(config('site.referral.reward'), fn ($links) => $links->put('Refer an agent', route('referral'))),
+            ])
+            <nav aria-label="More pages" class="grid grid-cols-1 sm:grid-cols-3 gap-8 pb-10 border-b border-slate-700/60 mb-10">
+                @foreach ($footerLinks as $heading => $links)
+                    <div>
+                        <h4 class="font-bold text-white mb-3">{{ $heading }}</h4>
+                        <ul class="space-y-2 text-sm text-slate-300">
+                            @foreach ($links as $label => $url)<li><a href="{{ $url }}" class="hover:text-cyan-400">{{ $label }}</a></li>@endforeach
+                        </ul>
+                    </div>
+                @endforeach
+            </nav>
+
             <div class="flex flex-col sm:flex-row items-center justify-between gap-6">
                 <div class="flex flex-col items-center sm:items-start gap-3">
                     <div class="flex flex-wrap justify-center items-center gap-x-8 gap-y-2 text-xs font-bold tracking-widest text-slate-400 uppercase">

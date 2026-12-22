@@ -45,6 +45,30 @@ Route::view('/reviews', 'reviews')->name('reviews');
 Route::view('/trust-and-security', 'security')->name('security');
 
 
+// Pages by client type, city and sample work (content in config/client-types.php and config/cities.php)
+Route::get('/for/{slug}', function (string $slug) {
+    $type = config("client-types.$slug");
+    abort_unless(is_array($type), 404);
+
+    return view('client-type', ['type' => $type, 'slugName' => $slug]);
+})->where('slug', '[a-z-]+')->name('for');
+Route::get('/real-estate-virtual-assistant/{slug}', function (string $slug) {
+    $city = config("cities.$slug");
+    abort_unless(is_array($city), 404);
+
+    return view('city', ['city' => $city, 'slugName' => $slug]);
+})->where('slug', '[a-z-]+')->name('city');
+Route::view('/sample-work', 'sample-work')->name('sample-work');
+Route::get('/join-our-team', [App\Http\Controllers\JobApplicationController::class, 'show'])->name('join');
+Route::post('/join-our-team', [App\Http\Controllers\JobApplicationController::class, 'send'])->middleware('throttle:5,1')->name('join.send');
+// Hidden until a reward is set in config/site.php
+Route::get('/refer-an-agent', function () {
+    $referral = config('site.referral');
+    abort_unless($referral['reward'], 404);
+
+    return view('referral', compact('referral'));
+})->name('referral');
+
 Route::post('/contact-send', [App\Http\Controllers\ContactController::class, 'send'])->name('contact.send');
 
 Route::view('/privacy-policy', 'privacy')->name('privacy');
