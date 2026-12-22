@@ -20,6 +20,25 @@ class SitePagesTest extends TestCase
             ->assertSee('/trust-and-security', false);
     }
 
+    public function test_inside_page_covers_every_service_and_is_linked(): void
+    {
+        $page = $this->get('/inside-clouddextra')->assertOk()->assertSee('A day in the life of your VA');
+        foreach (config('real-estate-services') as $slug => $service) {
+            $page->assertSee(route('services.show', $slug), false)->assertSee($service['title']);
+        }
+
+        $this->get('/about')->assertSee('/inside-clouddextra', false);
+        $this->get('/sitemap.xml')->assertSee('/inside-clouddextra', false);
+    }
+
+    public function test_inside_page_gallery_only_shows_real_photos(): void
+    {
+        $this->get('/inside-clouddextra')->assertDontSee('One office, one team');
+
+        config(['site.office.gallery' => [['photo' => 'Images/office/team.jpg', 'caption' => 'The team together']]]);
+        $this->get('/inside-clouddextra')->assertSee('One office, one team')->assertSee('Images/office/team.jpg', false);
+    }
+
     public function test_homepage_shows_each_testimonial_once(): void
     {
         $html = $this->get('/')->assertOk()->getContent();
