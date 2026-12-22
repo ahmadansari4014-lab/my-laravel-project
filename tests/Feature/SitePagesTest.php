@@ -80,6 +80,15 @@ class SitePagesTest extends TestCase
             ->assertSee('Who Works on Your Account');
     }
 
+    public function test_about_page_does_not_name_the_team_location(): void
+    {
+        $this->get('/about')->assertOk()
+            ->assertDontSee('Islamabad')
+            ->assertDontSee('Pakistan')
+            ->assertSee('Our Story')
+            ->assertSee('Our assistants work remotely');
+    }
+
     public function test_sitemap_lists_new_pages(): void
     {
         $this->get('/sitemap.xml')
