@@ -6,6 +6,164 @@
 
 return [
 
+    'tasks-realtors-should-stop-doing-in-2027' => [
+        'title' => 'New Year, Lighter Plate: 12 Tasks Realtors Should Stop Doing in 2027',
+        'excerpt' => 'You did not get your license to rename PDFs at 10 PM. Here is your official permission to stop.',
+        'date' => '2026-12-22',
+        'image' => 'Images/blog/stop-doing.jpg',
+        'tag' => 'Productivity',
+        'body' => <<<'HTML'
+<p class="post-lead">Most agents make a goal list in January. This year, try a stop list. It is shorter, more honest, and it gives you hours back in the first week.</p>
+<h2>The quick test</h2>
+<p>Look at any task and ask two questions. Does it need my license? Does it need my relationship with this client? If both answers are no, it does not need to be you.</p>
+<h2>In your inbox and calendar</h2>
+<ul><li><strong>1. Sorting email.</strong> You should open your inbox to five messages that matter, not ninety that don't.</li><li><strong>2. The "does 3 PM work?" ping-pong.</strong> Let someone else book, confirm and remind.</li><li><strong>3. Chasing showing feedback.</strong> It matters to sellers, and it takes forever.</li></ul>
+<h2>In your CRM</h2>
+<ul><li><strong>4. Typing in new leads.</strong> Copy and paste is not a business strategy.</li><li><strong>5. Cleaning up duplicates.</strong> You know "John S.", "John Smith" and "John buyer??" are the same person.</li><li><strong>6. Remembering who to call today.</strong> Your CRM should hand you a list each morning.</li></ul>
+<h2>On your listings</h2>
+<ul><li><strong>7. Entering MLS data.</strong> Check it and approve it, but don't type it.</li><li><strong>8. Booking photographers.</strong> One message from you, and the rest is handled.</li><li><strong>9. Tracking contract deadlines from memory.</strong> Your memory is busy enough.</li></ul>
+<h2>In your marketing</h2>
+<ul><li><strong>10. Designing Just Listed graphics at midnight.</strong> A template and a helper do it better.</li><li><strong>11. Editing your own videos.</strong> Film it, send it, move on.</li><li><strong>12. Deciding what to post, every single day.</strong> Plan once a month and get your mornings back.</li></ul>
+<div class="post-tip"><strong>Start small</strong>Circle the three tasks you dread most. Hand off only those in January. Add more once they run without you.</div>
+<h2>What stays on your plate</h2>
+<p>Pricing, negotiation, showings, advice and the phone calls that make people trust you. Rules on what an unlicensed assistant can do vary by state, so check with your broker before you hand off anything close to that line.</p>
+<p>Want to see how it feels? Pick your three tasks and <a href="/contact?offer=free-trial">try an assistant free for one week</a>.</p>
+HTML,
+    ],
+
+    'five-minute-rule-real-estate-leads' => [
+        'title' => 'The 5-Minute Rule: Why the Fastest Agent Often Wins the Lead',
+        'excerpt' => 'Your next client is messaging three agents right now. Here is how to be the one who answers first.',
+        'date' => '2026-12-22',
+        'image' => 'Images/blog/five-minute-rule.jpg',
+        'tag' => 'Lead follow-up',
+        'body' => <<<'HTML'
+<p class="post-lead">Someone sees a home they love, fills in a form and waits. For the next few minutes they are excited, phone in hand. An hour later they are making dinner.</p>
+<p>The 5-minute rule is simple: reply to every new lead within five minutes, while they are still thinking about the house.</p>
+<h2>Why speed beats a perfect reply</h2>
+<p>People rarely contact only one agent. The first helpful reply starts the conversation, and everyone after that has to interrupt it. A short, friendly message now does more than a polished one tonight.</p>
+<h2>What to say in the first five minutes</h2>
+<p>Answer their question, then ask one easy question back.</p>
+<div class="post-msg">Hi Maria, this is Sam. Yes, the home on Oak Street is still available! Would you like to see it this week, or do you want a few more details first?</div>
+<p>There is no pitch and no life story. It gives them one clear next step.</p>
+<h2>"But I'm at a showing"</h2>
+<p>Exactly. You can't be fast and fully present with a client at the same time, so build a system that answers for you:</p>
+<ul><li><strong>Put every lead in one place.</strong> Website, portal and social leads should all land in your CRM.</li><li><strong>Turn on an instant first reply.</strong> A short automatic message confirms you got their request.</li><li><strong>Have a real person follow up.</strong> Automation says hello. A person has the conversation.</li><li><strong>Book straight to your calendar.</strong> You finish the showing and the next one is already set.</li></ul>
+<div class="post-tip"><strong>Try this today</strong>Send a test lead through your own website and time the reply. The number may surprise you.</div>
+<h2>Fast once is not enough</h2>
+<p>Many people won't answer the first message. Plan a call, a text and an email over the next several days, and keep every message useful.</p>
+<p>Our assistants watch your leads during your business hours, reply quickly and book appointments for you. See how our <a href="/services/lead-capture">lead capture and follow-up service</a> works.</p>
+HTML,
+    ],
+
+    'real-estate-follow-up-text-templates' => [
+        'title' => '9 Follow-Up Texts You Can Copy, Paste and Send Today',
+        'excerpt' => 'Say goodbye to "just checking in". Nine short messages for new leads, quiet leads and past clients.',
+        'date' => '2026-12-22',
+        'image' => 'Images/blog/follow-up-texts.jpg',
+        'tag' => 'Templates',
+        'body' => <<<'HTML'
+<p class="post-lead">"Just checking in" is the beige paint of follow-up. Nobody hates it, and nobody replies to it either. Try these instead.</p>
+<h2>For brand new leads</h2>
+<p><strong>1. The quick answer</strong></p>
+<div class="post-msg">Hi [Name], it's [Agent]. Yes, [address] is still available. Want to see it this week?</div>
+<p><strong>2. The easy choice</strong></p>
+<div class="post-msg">I can show you [address] Thursday at 5 or Saturday at 11. Which is better for you?</div>
+<p><strong>3. The helpful extra</strong></p>
+<div class="post-msg">I found two similar homes near [address] at about the same price. Want me to send them over?</div>
+<h2>For leads who went quiet</h2>
+<p><strong>4. The honest question</strong></p>
+<div class="post-msg">Hi [Name], are you still thinking about moving this year, or has the plan changed? Either answer is fine!</div>
+<p><strong>5. The price drop</strong></p>
+<div class="post-msg">Remember [address]? The price just changed. Want the new numbers?</div>
+<p><strong>6. The polite goodbye</strong></p>
+<div class="post-msg">I don't want to crowd your phone, so I'll stop here. If you'd like help later, just text me "home" and I'll jump back in.</div>
+<h2>For past clients</h2>
+<p><strong>7. The home anniversary</strong></p>
+<div class="post-msg">Happy home anniversary, [Name]! One year already. How are you liking the place?</div>
+<p><strong>8. The value update</strong></p>
+<div class="post-msg">A home near yours just sold. Curious what that could mean for your place? I can send you a quick update.</div>
+<p><strong>9. The friendly referral</strong></p>
+<div class="post-msg">Hi [Name], if a friend is thinking about buying or selling, I'd love to help them the way I helped you.</div>
+<div class="post-tip"><strong>Before you hit send</strong>Only text people who agreed to hear from you, text at reasonable hours, and stop as soon as someone asks. Only mention a price change or a nearby sale when it is real.</div>
+<h2>Make them sound like you</h2>
+<p>Read each one out loud and change any word you would never say. Then save them in your CRM so the right message is always two taps away.</p>
+<p>No time to send them? Our team can load these into your CRM and handle the follow-up. See our <a href="/services/crm-management">CRM management service</a>.</p>
+HTML,
+    ],
+
+    'open-house-follow-up-plan' => [
+        'title' => 'The Open House Is Over. Now the Real Work Starts: A 48-Hour Plan',
+        'excerpt' => 'The cookies are gone and the sign-in sheet is full. Here is how to turn those names into clients.',
+        'date' => '2026-12-21',
+        'image' => 'Images/blog/open-house.jpg',
+        'tag' => 'Open houses',
+        'body' => <<<'HTML'
+<p class="post-lead">You baked the cookies, set out the signs and smiled for three hours. Then the sign-in sheet went into a folder, and nobody ever saw it again. Let's fix that.</p>
+<h2>Before you lock the door</h2>
+<p>Spend five minutes writing one note next to each name. "Loved the kitchen, lease ends in May" is worth more than a phone number on its own.</p>
+<h2>Same evening: say thank you</h2>
+<p>Send a short message while they still remember your face.</p>
+<div class="post-msg">Hi Alex, thanks for stopping by Maple Avenue today! You mentioned you wanted a bigger yard. Want me to send two homes that have one?</div>
+<h2>Next morning: sort the list</h2>
+<ul><li><strong>Ready now:</strong> asked about price, offers or timing. Call them first.</li><li><strong>Looking around:</strong> set up listing alerts that match what they told you.</li><li><strong>Neighbors:</strong> they may be future sellers. Offer to tell them what the home sells for.</li><li><strong>Already have an agent:</strong> thank them and leave it there.</li></ul>
+<h2>Within 48 hours: make the second touch</h2>
+<p>Call the ready group, send the alerts and add everyone to your CRM with a tag for this open house. Set the next task for each person before you close the screen.</p>
+<div class="post-tip"><strong>Don't forget the seller</strong>Send them a short report as well: how many visitors came, what people liked and what they asked about. Sellers remember agents who keep them informed.</div>
+<h2>Weeks two to four: stay useful</h2>
+<p>Share the final sale price once it is public, a similar new listing or one local market number. Each is a good reason to get in touch.</p>
+<p>This is easy to plan and easy to skip when Monday gets busy. Our assistants can enter the sign-in sheet, send the messages and book the calls. <a href="/contact?offer=free-trial">Try it on your next open house, free for one week</a>.</p>
+HTML,
+    ],
+
+    'contract-to-close-checklist-for-realtors' => [
+        'title' => 'Contract to Close Without the Chaos: A Simple Checklist for Agents',
+        'excerpt' => 'One missed deadline can cost a deal. Keep every file calm, clear and on time.',
+        'date' => '2026-12-21',
+        'image' => 'Images/blog/contract-to-close.jpg',
+        'tag' => 'Transactions',
+        'body' => <<<'HTML'
+<p class="post-lead">Getting the offer accepted feels like the finish line. It is really the start of a relay race with a lender, a title company, an inspector and two nervous families.</p>
+<h2>Day one: set up the file</h2>
+<ul><li>Save the signed contract and every addendum in one folder</li><li>Write down every deadline in the contract and put each one on a shared calendar</li><li>Send introductions to the lender, title or escrow company and the other agent</li><li>Confirm how and when the earnest money must be delivered</li></ul>
+<h2>The first stretch: inspections and disclosures</h2>
+<ul><li>Book the inspection early, leaving time for a second specialist</li><li>Track which disclosures are signed and which are missing</li><li>Put repair requests and agreements in writing before the deadline</li></ul>
+<h2>The middle: loan, appraisal and title</h2>
+<ul><li>Confirm that the appraisal is ordered and scheduled</li><li>Ask the lender for an update every week</li><li>Review the title work early, while there is time to fix a surprise</li></ul>
+<h2>The final week</h2>
+<ul><li>Confirm the closing time, place and what to bring</li><li>Schedule the final walk-through</li><li>Remind clients about utilities, insurance and keys</li><li>Check that the file has every signature your broker needs</li></ul>
+<div class="post-tip"><strong>Protect the money</strong>Wire fraud is a real risk at closing. Tell clients to confirm wire instructions by calling a phone number they already trust, never one from an email.</div>
+<h2>The habit that keeps clients calm</h2>
+<p>Send one update every week, even when nothing has changed. "Everything is on track, and the appraisal is next Tuesday" stops the worried 9 PM phone call before it happens.</p>
+<p>Steps and deadlines vary by state and contract, so follow your own contract and your broker's rules first. If you'd rather not track it all yourself, see our <a href="/services/transaction-coordination">transaction coordination service</a>.</p>
+HTML,
+    ],
+
+    'first-week-with-a-virtual-assistant' => [
+        'title' => 'Your First Week With a Virtual Assistant: A Day-by-Day Plan',
+        'excerpt' => 'Worried that training someone will take longer than doing it yourself? Follow this five-day plan.',
+        'date' => '2026-12-20',
+        'image' => 'Images/blog/first-week.jpg',
+        'tag' => 'Virtual assistants',
+        'body' => <<<'HTML'
+<p class="post-lead">"It's faster if I just do it myself." That is true today. It is not true for the next fifty times you do it.</p>
+<h2>Monday: share the big picture</h2>
+<p>Take 30 minutes to explain who you serve, which areas you cover and how you like to talk to clients. Give access only to the tools needed this week. Use separate logins where you can, and never send passwords in a text.</p>
+<h2>Tuesday: record, don't write</h2>
+<p>Pick two tasks you repeat all the time. Record your screen while you do them and talk through each step. Your assistant can turn the video into a written checklist, so you only explain it once.</p>
+<h2>Wednesday: let them drive</h2>
+<p>Your assistant does both tasks and you review them. Expect questions, because they are a good sign. Answer each one in the checklist so it never comes up twice.</p>
+<h2>Thursday: add one task that touches clients</h2>
+<p>Try appointment reminders or showing feedback requests. Approve the wording first, then let them send it.</p>
+<h2>Friday: talk for 15 minutes</h2>
+<ul><li>What went well?</li><li>What was unclear?</li><li>What should move off your plate next week?</li></ul>
+<div class="post-tip"><strong>The three mistakes to avoid</strong>Handing over ten tasks on day one, saying "you'll figure it out", and going silent until something breaks.</div>
+<h2>How to know it's working</h2>
+<p>By Friday, at least one job should be getting done without you thinking about it. Notice how that feels, then choose the next one.</p>
+<p>You can run this exact plan with us at no cost. Every new client gets a <a href="/contact?offer=free-trial">1-week free trial</a>.</p>
+HTML,
+    ],
+
     'google-business-profile-tips-for-realtors' => [
         'title' => '7 Google Business Profile Tips That Bring Realtors More Local Calls',
         'excerpt' => 'Your Google profile is often the first thing a seller sees. Here is how to make it work for you.',
