@@ -5,6 +5,13 @@
 
 @section('content')
     <script type="application/ld+json">{!! json_encode(['@@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['title'], 'description' => $post['excerpt'], 'datePublished' => $post['date'], 'image' => asset($post['image']), 'author' => ['@type' => 'Organization', 'name' => config('company.legal_name')], 'publisher' => ['@type' => 'Organization', 'name' => config('company.legal_name')]], JSON_UNESCAPED_SLASHES) !!}</script>
+    <style>
+        /* Building blocks for post bodies in config/blog.php */
+        .post-lead { font-size: 1.3rem; line-height: 1.6; font-weight: 600; color: #0f172a; }
+        .post-tip { padding: 1.1rem 1.4rem; border-left: 5px solid #06b6d4; border-radius: 1rem; background: #ecfeff; color: #0f172a; }
+        .post-tip strong { display: block; color: #1d4ed8; }
+        .post-msg { width: fit-content; max-width: 34rem; padding: .9rem 1.25rem; border-radius: 1.4rem 1.4rem 1.4rem .35rem; background: #2563eb; color: #fff; }
+    </style>
     <section class="relative bg-slate-950 overflow-hidden">
         <img src="{{ asset($post['image']) }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-40">
         <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 to-slate-950"></div>
