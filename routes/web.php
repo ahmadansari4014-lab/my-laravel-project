@@ -45,7 +45,7 @@ Route::view('/reviews', 'reviews')->name('reviews');
 Route::view('/trust-and-security', 'security')->name('security');
 
 
-// Pages by client type, city and sample work (content in config/client-types.php and config/cities.php)
+// Pages by client type, city and sample work (content in config/client-types.php, config/states.php and config/cities.php)
 Route::get('/for/{slug}', function (string $slug) {
     $type = config("client-types.$slug");
     abort_unless(is_array($type), 404);
@@ -53,7 +53,7 @@ Route::get('/for/{slug}', function (string $slug) {
     return view('client-type', ['type' => $type, 'slugName' => $slug]);
 })->where('slug', '[a-z-]+')->name('for');
 Route::get('/real-estate-virtual-assistant/{slug}', function (string $slug) {
-    $city = config("cities.$slug");
+    $city = config("states.$slug") ?? config("cities.$slug");
     abort_unless(is_array($city), 404);
 
     return view('city', ['city' => $city, 'slugName' => $slug]);

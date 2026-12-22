@@ -209,11 +209,12 @@
 
             @php($footerLinks = [
                 'Who we help' => collect(config('client-types'))->mapWithKeys(fn ($t, $slug) => [$t['name'] => route('for', $slug)]),
+                'States we support remotely' => collect(config('states'))->mapWithKeys(fn ($s, $slug) => [$s['city'] => route('city', $slug)]),
                 'Cities we support remotely' => collect(config('cities'))->mapWithKeys(fn ($c, $slug) => [$c['city'] => route('city', $slug)]),
                 'More' => collect(['Sample work' => route('sample-work'), 'Join our team' => route('join')])
                     ->when(config('site.referral.reward'), fn ($links) => $links->put('Refer an agent', route('referral'))),
             ])
-            <nav aria-label="More pages" class="grid grid-cols-1 sm:grid-cols-3 gap-8 pb-10 border-b border-slate-700/60 mb-10">
+            <nav aria-label="More pages" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 pb-10 border-b border-slate-700/60 mb-10">
                 @foreach ($footerLinks as $heading => $links)
                     <div>
                         <h4 class="font-bold text-white mb-3">{{ $heading }}</h4>

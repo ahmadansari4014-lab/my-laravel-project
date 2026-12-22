@@ -6,6 +6,56 @@
 
 return [
 
+    'how-much-does-a-real-estate-virtual-assistant-cost' => [
+        'title' => 'How Much Does a Real Estate Virtual Assistant Cost?',
+        'excerpt' => 'What agents pay in 2026, the fees that hide in the small print, and how to work out if an assistant pays for itself.',
+        'date' => '2026-12-22',
+        'image' => 'Images/bg/pricing.jpg',
+        'tag' => 'Hiring',
+        'body' => <<<'HTML'
+<p class="post-lead">The honest answer is "it depends", but you can still plan with real numbers. Here is what is published today, and what moves the price up or down.</p>
+<h2>What agents pay in 2026</h2>
+<ul><li><strong>Freelancers:</strong> the real estate assistants shown on <a href="https://www.upwork.com/hire/real-estate-virtual-assistants/" target="_blank" rel="noopener">Upwork's hiring page</a> ask from about $10 to $65 an hour.</li><li><strong>Assistant companies:</strong> a <a href="https://theclose.com/best-real-estate-virtual-assistant-companies/" target="_blank" rel="noopener">June 2026 comparison by The Close</a> lists overseas assistants from about $7.50 to $13.30 an hour, and full-time monthly plans from about $1,750.</li><li><strong>Per file:</strong> the same comparison shows transaction coordination from $339 per transaction.</li></ul>
+<p>These are other companies' published prices, and they change. Always ask for a current quote.</p>
+<h2>What changes the price</h2>
+<ul><li><strong>Hours.</strong> Full-time usually costs less per hour than part-time.</li><li><strong>Skills.</strong> Someone who already knows your CRM costs more than someone who is learning it, and saves you weeks.</li><li><strong>Who manages the work.</strong> A freelancer reports to you. A company should train, check and replace people for you.</li><li><strong>Location.</strong> US-based assistants usually cost more than remote assistants abroad.</li></ul>
+<h2>Fees to ask about before you sign</h2>
+<ul><li>Is there a setup or onboarding fee?</li><li>How long is the contract, and how much notice do I give?</li><li>Do I pay for hours I don't use?</li><li>What happens when my assistant is sick or leaves?</li></ul>
+<div class="post-tip"><strong>Does it pay for itself?</strong>Count the admin hours you would hand off in a month. Multiply by what an hour with clients is worth to you. If that is more than the monthly cost, the math works.</div>
+<h2>How we price it</h2>
+<p>We work month to month and quote each agent for the hours and tasks they need. Your first week is free, so you can judge the work before you pay for it. See <a href="/pricing">how our plans work</a>, or <a href="/contact?offer=free-trial">start your free week</a>.</p>
+HTML,
+    ],
+
+    'what-can-an-unlicensed-real-estate-assistant-do' => [
+        'title' => 'What Can an Unlicensed Real Estate Assistant Do? Texas, Florida, California',
+        'excerpt' => 'Three states, three sets of rules. See what you can hand to an assistant in Texas, Florida and California, and what stays with you.',
+        'date' => '2026-12-22',
+        'image' => 'Images/blog/state-rules.jpg',
+        'tag' => 'State rules',
+        'body' => <<<'HTML'
+<p class="post-lead">Most of your admin work can go to an assistant without a license. A few tasks cannot, and the line moves when you cross a state border.</p>
+<p>Here is what the regulators in three big states say, in plain English. This is general information, not legal advice. Your broker always has the final word.</p>
+<h2>Texas: no calls to find buyers or sellers</h2>
+<p>The Texas Real Estate Commission is strict about the phone. An unlicensed assistant cannot call people to find out if they want to buy, sell or lease, even just to book a follow-up with you.</p>
+<ul><li><strong>Fine to hand off:</strong> arranging showing appointments, confirming details you already advertised, office admin, and typing contract details exactly as you direct.</li><li><strong>Keep with a license holder:</strong> prospecting calls, opening a property for a buyer, hosting an open house and reviewing a contract.</li></ul>
+<p>Source: <a href="https://trec.texas.gov/article/can-you-use-unlicensed-individuals-help-your-texas-real-estate-transactions-it-depends" target="_blank" rel="noopener">Texas Real Estate Commission</a>.</p>
+<h2>Florida: a helpful list of what is allowed</h2>
+<p>Florida's licensing department has published a list of permitted tasks. It is long, and most of it is the work that fills your evenings.</p>
+<ul><li><strong>Fine to hand off:</strong> answering and forwarding calls, filling out MLS listings, scheduling showings, following up on loan status, ordering inspections you approved, and preparing ads and flyers for your approval.</li><li><strong>Limits to know:</strong> contract forms can be typed only for approval by you and your broker. At an open house, the role is security or handing out brochures.</li></ul>
+<p>Prospecting calls are not on the published list, so ask your broker before you hand those off.</p>
+<p>Source: <a href="https://www.jaxdailyrecord.com/news/2013/jul/12/guidelines-unlicensed-assistants" target="_blank" rel="noopener">state list, published by the Jacksonville Daily Record</a>.</p>
+<h2>California: more room, with supervision</h2>
+<p>California lets an assistant do more, as long as a licensee supervises and approves the work.</p>
+<ul><li><strong>Fine to hand off:</strong> preparing documents for your review, ordering reports, booking appointments, collecting signatures, and first-contact calls that only check for general interest.</li><li><strong>Keep with a licensee:</strong> persuading anyone to use your broker's services, showing the property, discussing sale terms, and explaining what a document means.</li></ul>
+<p>Source: <a href="https://www.dre.ca.gov/files/pdf/faqs/guide_unlic_asst.pdf" target="_blank" rel="noopener">California Department of Real Estate guidelines</a>.</p>
+<div class="post-tip"><strong>A simple test for any state</strong>Scheduling, typing, filing and reminding can usually be handed off. Advising, persuading, negotiating and showing should stay with you.</div>
+<h2>Set it up in ten minutes</h2>
+<ul><li>Write two lists with your broker: tasks your assistant does, and tasks they pass to you.</li><li>Give your assistant one sentence for tricky questions: "Let me have your agent call you about that."</li><li>Check the lists again once a year, because rules change.</li></ul>
+<p>See how this works where you are: <a href="/real-estate-virtual-assistant/texas">Texas</a>, <a href="/real-estate-virtual-assistant/florida">Florida</a> or <a href="/real-estate-virtual-assistant/california">California</a>. Or <a href="/contact?offer=free-trial">try an assistant free for one week</a>.</p>
+HTML,
+    ],
+
     'tasks-realtors-should-stop-doing-in-2027' => [
         'title' => 'New Year, Lighter Plate: 12 Tasks Realtors Should Stop Doing in 2027',
         'excerpt' => 'You did not get your license to rename PDFs at 10 PM. Here is your official permission to stop.',

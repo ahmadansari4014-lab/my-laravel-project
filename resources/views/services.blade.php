@@ -1,7 +1,7 @@
 @extends('layouts.app')
 
 @section('title', 'Real Estate Virtual Assistant Services for US Agents')
-@section('meta_description', 'Real estate virtual assistant services for US agents and teams: social media management, CRM management, cold calling, MLS listing input, transaction coordination, video editing and email marketing. Month-to-month support from Cloud Dextra LLC.')
+@section('meta_description', 'Virtual assistant services for realtors and teams across the US: CRM, lead follow-up, listings, transaction coordination, social media and video. Month to month.')
 
 @php
     $services = config('real-estate-services');
