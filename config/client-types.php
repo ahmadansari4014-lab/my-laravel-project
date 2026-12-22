@@ -90,29 +90,30 @@ return [
         ],
     ],
 
+    // Only describe services we already list. Repair handling and owner reports are not confirmed.
     'property-managers' => [
         'name' => 'Property managers',
         'title' => 'Virtual Assistants for Property Managers',
-        'meta' => 'Virtual assistant support for property managers: maintenance requests logged, vendors scheduled, rental listings updated and owner updates prepared.',
+        'meta' => 'Virtual assistant support for property managers: inbox and calendar, rental inquiries, contact records, website updates and email newsletters in your US business hours.',
         'photo' => 'Images/bg/security.jpg',
-        'intro' => 'Tenants, owners and vendors all need an answer today. Your assistant keeps requests moving, so you can deal with the ones that need you.',
-        'problem_title' => 'A normal day in property management',
+        'intro' => 'Your phone and inbox never stop. Hand off the daily admin, so you can deal with the calls that need you.',
+        'problem_title' => 'Admin you can hand off',
         'handoffs' => [
-            ['Repair requests arrive by email, text and voicemail', 'Each one is logged in your system, marked by urgency under your rules and sent to the right vendor.'],
-            ['Vendors do not confirm', 'Your assistant schedules the visit, confirms access with the tenant and follows up until the job is closed.'],
-            ['Vacant units have old listings', 'Photos, rent and availability are kept current, and showing requests go straight to your calendar.'],
-            ['Owners ask what is happening', 'Monthly updates are drafted from your records for you to check and send.'],
+            ['The inbox fills up faster than you can answer', 'Messages are sorted by your rules, routine ones answered from your templates and the rest passed to you.'],
+            ['Rental inquiries wait for a reply', 'Your assistant replies, asks your first questions and books a time on your calendar.'],
+            ['Contact details are spread everywhere', 'Names, notes and follow-up tasks are kept current in one system.'],
+            ['Your website shows old information', 'Pages, photos and contact details are updated when you send the changes.'],
         ],
         'plan_title' => 'What to hand off first',
         'plan' => [
-            ['Week 1', 'The shared inbox', 'Every message is sorted, answered from your templates or passed to you.'],
-            ['Week 2', 'Maintenance tracking', 'One list of open jobs, with the vendor, date and status.'],
-            ['Weeks 3 and 4', 'Lease dates and owner updates', 'Renewals are flagged early and owner reports are drafted on schedule.'],
+            ['Week 1', 'Inbox and calendar', 'The tasks that interrupt you most go first.'],
+            ['Week 2', 'New inquiries', 'Replies and bookings follow a script you approve.'],
+            ['Weeks 3 and 4', 'Records and website', 'Contacts are cleaned up and your pages brought up to date.'],
         ],
         'services' => ['backend-operations', 'lead-capture', 'crm-management', 'website-management', 'email-marketing', 'google-business-profile'],
         'faqs' => [
-            ['Can the assistant approve tenants or repairs?', 'No. Your assistant gathers the information and prepares it. Approvals, tenant decisions and anything that needs a license stay with you.'],
-            ['What about emergencies at night?', 'Your assistant works your US business hours. Keep your emergency line for nights and weekends, and your assistant will pick up the follow-up the next business day.'],
+            ['Can the assistant make decisions about tenants?', 'No. Your assistant gathers information and prepares it. Tenant decisions, approvals and anything that needs a license stay with you.'],
+            ['What hours are covered?', 'Your assistant works your US business hours, Monday to Friday. Keep your emergency line for nights and weekends.'],
         ],
     ],
 
