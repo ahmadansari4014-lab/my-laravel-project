@@ -69,7 +69,7 @@ return [
     | google-site-verification meta tag Search Console gives you.
     */
     'ga4_id' => null,
-    'search_console' => null,
+    'search_console' => '53VW7JGJuPZBK4qz8wIwqDy7gXQat1Xfq-u-kJETUiU',
 
     /*
     | Homepage intro video (YouTube, Vimeo or Google Drive link). Hidden while null.
