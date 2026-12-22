@@ -97,4 +97,38 @@ class SitePagesTest extends TestCase
             ->assertSee('/reviews', false)
             ->assertSee('/trust-and-security', false);
     }
+
+    public function test_structured_data_is_valid_on_every_page(): void
+    {
+        preg_match_all('#<loc>(.*?)</loc>#', $this->get('/sitemap.xml')->assertOk()->getContent(), $urls);
+        $this->assertNotEmpty($urls[1]);
+
+        foreach ($urls[1] as $url) {
+            preg_match_all('#<script type="application/ld\+json">(.*?)</script>#s', $this->get($url)->assertOk()->getContent(), $blocks);
+            $this->assertNotEmpty($blocks[1], $url);
+
+            foreach ($blocks[1] as $block) {
+                $data = json_decode($block, true);
+                $this->assertSame('https://schema.org', $data['@context'] ?? null, $url . ' has broken structured data');
+                $this->assertArrayHasKey('@type', $data, $url);
+            }
+        }
+    }
+
+    public function test_homepage_quiz_button_and_modal_share_one_alpine_scope(): void
+    {
+        $doc = new \DOMDocument();
+        @$doc->loadHTML($this->get('/')->assertOk()->getContent());
+        $xpath = new \DOMXPath($doc);
+        $scope = '//div[contains(@x-data, "isModalOpen")]';
+
+        $this->assertSame(1, $xpath->query($scope . '//button[contains(., "Answer 4 quick questions")]')->length);
+        $this->assertSame(1, $xpath->query($scope . '//div[@x-show="isModalOpen"]')->length);
+    }
+
+    public function test_homepage_quiz_shows_a_confirmation_after_sending(): void
+    {
+        $this->get('/')->assertDontSee('We got your answers.');
+        $this->withSession(['success' => 'Sent'])->get('/')->assertSee('We got your answers.');
+    }
 }

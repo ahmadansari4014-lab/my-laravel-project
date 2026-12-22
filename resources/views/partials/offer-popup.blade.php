@@ -1,6 +1,6 @@
 {{-- Offer popup: shows once per visitor, 8 seconds after landing --}}
 <div x-data="{ open: false }"
-     x-init="if (localStorage.getItem('cdOfferSeen') !== '1') { setTimeout(() => { open = true; localStorage.setItem('cdOfferSeen', '1') }, 8000) }"
+     x-init="if (localStorage.getItem('cdOfferSeen') !== '1') { setTimeout(() => { if (document.body.hasAttribute('data-quiz-open')) return; open = true; localStorage.setItem('cdOfferSeen', '1') }, 8000) }"
      x-show="open" x-transition.opacity style="display:none"
      class="fixed inset-0 z-[100] flex items-center justify-center p-4 bg-slate-950/80 backdrop-blur-sm" @keydown.escape.window="open = false" @click.self="open = false">
     <div class="relative w-full max-w-3xl rounded-3xl overflow-hidden bg-slate-900 border border-slate-700 shadow-2xl grid grid-cols-1 md:grid-cols-2" x-show="open" x-transition.scale.90>

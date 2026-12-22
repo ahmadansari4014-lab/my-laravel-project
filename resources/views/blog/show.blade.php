@@ -4,7 +4,7 @@
 @section('meta_description', $post['excerpt'])
 
 @section('content')
-    <script type="application/ld+json">{!! json_encode(['@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['title'], 'description' => $post['excerpt'], 'datePublished' => $post['date'], 'image' => asset($post['image']), 'author' => ['@type' => 'Organization', 'name' => config('company.legal_name')], 'publisher' => ['@type' => 'Organization', 'name' => config('company.legal_name')]], JSON_UNESCAPED_SLASHES) !!}</script>
+    <script type="application/ld+json">{!! json_encode(['@@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['title'], 'description' => $post['excerpt'], 'datePublished' => $post['date'], 'image' => asset($post['image']), 'author' => ['@type' => 'Organization', 'name' => config('company.legal_name')], 'publisher' => ['@type' => 'Organization', 'name' => config('company.legal_name')]], JSON_UNESCAPED_SLASHES) !!}</script>
     <style>
         /* Building blocks for post bodies in config/blog.php */
         .post-lead { font-size: 1.3rem; line-height: 1.6; font-weight: 600; color: #0f172a; }
