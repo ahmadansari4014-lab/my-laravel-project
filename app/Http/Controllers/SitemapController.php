@@ -25,6 +25,10 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route('services.show', $slug), 'priority' => '0.8'];
         }
 
+        foreach (array_keys(config('blog')) as $slug) {
+            $urls[] = ['loc' => route('blog.show', $slug), 'priority' => '0.6'];
+        }
+
         foreach (['about', 'contact', 'reviews', 'security'] as $name) {
             $urls[] = ['loc' => route($name), 'priority' => '0.6'];
         }
