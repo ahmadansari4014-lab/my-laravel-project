@@ -104,7 +104,7 @@
                     </div>
                     <div>
                         <label class="block text-sm font-bold text-slate-700 mb-2">Project Details</label>
-                        <textarea name="message" rows="4" required class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition">{{ old('message') }}</textarea>
+                        <textarea name="message" rows="4" required class="w-full px-5 py-4 rounded-xl border border-slate-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition">{{ old('message', request('offer') === 'referral' ? 'I was referred by: ' : '') }}</textarea>
                         @error('message') <span class="text-red-500 text-xs font-bold mt-1 block">{{ $message }}</span> @enderror
                     </div>
                     
