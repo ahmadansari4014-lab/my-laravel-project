@@ -1,5 +1,6 @@
 {{-- Free cinematic video for every new client --}}
-<div class="relative bg-slate-900 py-24 overflow-hidden">
+<div class="cd-photo relative bg-slate-900 py-24" style="overflow: clip">
+    @include('partials.home.section-bg', ['photo' => 'free-video', 'tone' => 'dark'])
     <div class="absolute -top-32 right-0 w-[28rem] h-[28rem] rounded-full bg-cyan-400/20 blur-3xl animate-pulse" aria-hidden="true"></div>
     <div class="relative max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div class="reveal">

@@ -111,7 +111,8 @@
     </div>
 
     <!-- 2. TRUST BAR: Software Logos -->
-    <div class="bg-white py-12 border-b border-slate-100">
+    <div class="cd-photo bg-white py-12 border-b border-slate-100">
+        @include('partials.home.section-bg', ['photo' => 'tools'])
         <div class="max-w-6xl mx-auto px-6 text-center">
             <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-8">Experienced with the tools your business already uses</p>
             <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-75">                <span class="text-lg font-bold text-slate-700">BoldTrail</span>
@@ -142,7 +143,8 @@
     @include('partials.home.who-we-help')
 
     <!-- 3. CORE SERVICES PILLARS -->
-    <div class="bg-slate-50 py-24">
+    <div class="cd-photo bg-slate-50 py-24">
+        @include('partials.home.section-bg', ['photo' => 'services'])
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Your Best Hours Should Not Be Spent on Repetitive Tasks</h2>
@@ -174,13 +176,13 @@
     </div>
 </div>
 
-    @include('partials.crm-showcase')
+    @include('partials.crm-showcase', ['photo' => 'crm'])
 
     @include('partials.home.day-timeline')
 
 <!-- 5. CASE STUDY -->
-<div class="bg-slate-900 py-24 relative overflow-hidden">
-    <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=2000&auto=format&fit=crop')] opacity-10 bg-cover bg-center"></div>
+<div class="cd-photo bg-slate-900 py-24">
+    @include('partials.home.section-bg', ['photo' => 'results', 'tone' => 'dark'])
     <div class="max-w-6xl mx-auto px-6 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             <div>
@@ -223,7 +225,8 @@
     @include('partials.home.growth')
 
     <!-- 3.5. TESTIMONIALS (each client shown once) -->
-    <div class="bg-white py-24 border-t border-slate-100">
+    <div class="cd-photo bg-white py-24 border-t border-slate-100">
+        @include('partials.home.section-bg', ['photo' => 'reviews'])
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center mb-14">
                 <span class="text-xs font-bold text-cyan-700 uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-100/80">Client Success Stories</span>
@@ -247,10 +250,11 @@
 
     @include('partials.home.comparison')
 
-    @include('partials.savings-calculator')
+    @include('partials.savings-calculator', ['photo' => 'savings'])
 
     <!-- 4. HOW IT WORKS -->
-<div class="bg-white py-24 border-t border-slate-100">
+<div class="cd-photo bg-white py-24 border-t border-slate-100">
+    @include('partials.home.section-bg', ['photo' => 'process'])
     <div class="max-w-6xl mx-auto px-6">
         <h2 class="text-3xl font-extrabold text-slate-900 mb-16 text-center">A Simple Process to Reclaim Your Time</h2>
         
@@ -288,7 +292,8 @@
     @include('partials.home.team-trust')
 
     <!-- 4.5. PRICING -->
-    <div class="bg-slate-50 py-24 border-t border-slate-100">
+    <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
+        @include('partials.home.section-bg', ['photo' => 'plans'])
         <div class="max-w-6xl mx-auto px-6">
             <div class="text-center max-w-3xl mx-auto mb-14">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Simple Monthly Plans. No Long Contracts.</h2>
@@ -303,7 +308,8 @@
 
 <div x-data="{ active: null }" class="flex flex-col gap-4">
     <!-- 4. FREQUENTLY ASKED QUESTIONS -->
-    <div class="bg-slate-50 py-24 border-t border-slate-100">
+    <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
+        @include('partials.home.section-bg', ['photo' => 'faq'])
         <div class="max-w-4xl mx-auto px-6">
             <div class="text-center mb-16">
                 <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-100/80">Got Questions?</span>
@@ -537,7 +543,7 @@
 
 </div>
 
-    @include('partials.cta-band', ['title' => 'Ready to Get Your Time Back?'])
+    @include('partials.cta-band', ['title' => 'Ready to Get Your Time Back?', 'photo' => 'start'])
 </div>
 <!-- /Global Alpine State Wrap -->
 

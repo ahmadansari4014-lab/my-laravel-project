@@ -1,5 +1,6 @@
 {{-- Who works on your account + data safety --}}
-<div class="bg-white py-24 border-t border-slate-100">
+<div class="cd-photo bg-white py-24 border-t border-slate-100">
+    @include('partials.home.section-bg', ['photo' => 'team'])
     <div class="max-w-6xl mx-auto px-6">
         <div class="reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Our team</p>

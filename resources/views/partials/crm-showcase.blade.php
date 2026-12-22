@@ -1,5 +1,6 @@
 {{-- Interactive CRM showcase. Sample data only. --}}
-<section class="relative bg-slate-950 py-24 overflow-hidden">
+<section class="{{ isset($photo) ? 'cd-photo ' : '' }}relative bg-slate-950 py-24 overflow-hidden"@isset($photo) style="overflow: clip"@endisset>
+    @isset($photo)@include('partials.home.section-bg', ['tone' => 'dark'])@endisset
     <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full bg-blue-600/20 blur-[140px]" aria-hidden="true"></div>
     <div class="relative max-w-6xl mx-auto px-6">
         <div class="reveal text-center max-w-3xl mx-auto mb-10">

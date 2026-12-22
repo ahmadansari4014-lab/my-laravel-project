@@ -1,5 +1,6 @@
 {{-- How we grow social media and rank websites --}}
-<div class="bg-white py-24 border-t border-slate-100">
+<div class="cd-photo bg-white py-24 border-t border-slate-100">
+    @include('partials.home.section-bg', ['photo' => 'growth'])
     <div class="max-w-6xl mx-auto px-6">
         <div class="reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Digital growth</p>

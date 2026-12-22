@@ -1,5 +1,6 @@
 {{-- Time and cost calculator. All figures are estimates. --}}
-<section class="bg-slate-950 py-24">
+<section class="{{ isset($photo) ? 'cd-photo ' : '' }}bg-slate-950 py-24">
+    @isset($photo)@include('partials.home.section-bg', ['tone' => 'dark'])@endisset
     <div class="max-w-5xl mx-auto px-6" x-data="{ hours: 15, rate: 100, wage: 20 }">
         <div class="reveal text-center max-w-3xl mx-auto mb-10">
             <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">Savings calculator</p>

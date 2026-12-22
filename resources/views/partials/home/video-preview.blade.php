@@ -1,7 +1,8 @@
 {{-- Video portfolio preview --}}
 @php($previewVideos = array_slice(config('video-portfolio.videos', []), 0, 3))
 @if ($previewVideos)
-<div class="bg-slate-950 py-24">
+<div class="cd-photo bg-slate-950 py-24">
+    @include('partials.home.section-bg', ['photo' => 'video', 'tone' => 'dark'])
     <div class="max-w-6xl mx-auto px-6">
         <div class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-12">
             <div class="max-w-2xl">

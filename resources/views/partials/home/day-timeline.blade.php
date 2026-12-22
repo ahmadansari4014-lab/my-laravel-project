@@ -1,5 +1,6 @@
 {{-- A day with your assistant --}}
-<div class="bg-white py-24 border-t border-slate-100">
+<div class="cd-photo bg-white py-24 border-t border-slate-100">
+    @include('partials.home.section-bg', ['photo' => 'day'])
     <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
         <div>
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">A day with your assistant</p>
