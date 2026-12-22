@@ -8,7 +8,7 @@
 <div x-data="{}" class="relative">
 
     <!-- 1. Cinematic Hero Section -->
-    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-20 group">
+    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden group">
         <div class="absolute inset-0">
             <img src="{{ asset('Images/bg/about.jpg') }}" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110" alt="Corporate Headquarters">
             <!-- Sleek Dark Gradient Overlay -->
@@ -30,7 +30,9 @@
     </div>
 
     <!-- 2. By The Numbers (Data Ribbon) -->
-    <div class="max-w-7xl mx-auto px-6 mb-32 relative z-20 -mt-32">
+    <div class="cd-photo pb-24" style="display: flow-root">
+    @include('partials.section-bg', ['photo' => 'office'])
+    <div class="max-w-7xl mx-auto px-6 mb-20 relative z-20 -mt-12">
         <div class="bg-slate-900 border border-slate-700 rounded-3xl p-6 sm:p-10 shadow-2xl grid grid-cols-2 md:grid-cols-4 gap-6 sm:gap-8 text-center">
             @foreach (config('site.stats') as $stat)
                 <div>
@@ -42,7 +44,7 @@
     </div>
 
     <!-- 3. Our Origins (Image & Text) -->
-    <div class="max-w-7xl mx-auto px-6 mb-32">
+    <div class="max-w-7xl mx-auto px-6">
         <div class="flex flex-col lg:flex-row items-center gap-16">
             <div class="w-full lg:w-1/2 relative group">
                 <!-- Sleek shadow offset -->
@@ -50,7 +52,7 @@
                 <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?q=80&w=1000&auto=format&fit=crop" alt="Team Collaboration" class="relative z-10 rounded-3xl shadow-2xl w-full h-[600px] object-cover transition-transform duration-700 group-hover:scale-[1.02] grayscale hover:grayscale-0">
             </div>
 
-            <div class="w-full lg:w-1/2">
+            <div class="cd-panel w-full lg:w-1/2">
                 <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2 flex items-center gap-2">
                     <span class="w-6 h-0.5 bg-blue-600"></span> Our Origins
                 </h4>
@@ -68,8 +70,11 @@
         </div>
     </div>
 
+    </div>
+
     <!-- 4. How We Work (Interactive Cards) -->
-    <div class="max-w-7xl mx-auto px-6 mb-32">
+    <div class="cd-photo cd-wide max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'process'])
         <div class="bg-slate-50 rounded-3xl sm:rounded-[3rem] p-6 sm:p-12 md:p-20 shadow-inner border border-slate-200">
             <div class="text-center mb-16">
                 <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight mb-4">How We Work</h2>
@@ -114,8 +119,9 @@
     </div>
 
     <!-- 5. Elite Operator Structure (Now with Photo Backgrounds) -->
-    <div class="max-w-7xl mx-auto px-6 mb-32">
-        <div class="text-center mb-16">
+    <div class="cd-photo cd-wide max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'team'])
+        <div class="cd-panel max-w-3xl mx-auto text-center mb-16">
             <h4 class="text-blue-600 font-bold uppercase tracking-wider mb-2">Our Team</h4>
             <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Who Works on Your Account</h2>
             <p class="text-slate-500 text-lg max-w-2xl mx-auto mt-4">Your dedicated assistant is backed by specialists you can call on as your business grows.</p>
@@ -181,7 +187,8 @@
     </div>
 
     <!-- 5.5. Team and location -->
-    <div class="max-w-7xl mx-auto px-6 mb-32">
+    <div class="cd-photo cd-wide max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'floor'])
         @if (config('site.founder.name'))
             <div class="reveal max-w-4xl mx-auto mb-16 rounded-3xl bg-slate-900 border border-slate-800 p-8 sm:p-12 flex flex-col md:flex-row gap-8 items-center">
                 @if (config('site.founder.photo'))
@@ -196,7 +203,7 @@
             </div>
         @endif
         @if (count(config('site.team')))
-            <div class="text-center mb-12">
+            <div class="cd-panel cd-fit text-center mb-12">
                 <h2 class="reveal text-4xl md:text-5xl font-extrabold text-slate-900 tracking-tight">Meet the Team</h2>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 mb-16">
@@ -226,10 +233,10 @@
     </div>
 
     <!-- 6. Technical Arsenal (Dark Mode Stack Showcase) -->
-    <div class="bg-slate-900 py-24 relative overflow-hidden">
-        <div class="absolute top-0 right-0 w-96 h-96 bg-blue-600 rounded-full mix-blend-multiply filter blur-[120px] opacity-20"></div>
+    <div class="cd-photo bg-slate-900 py-24 relative">
+        @include('partials.section-bg', ['photo' => 'tools', 'tone' => 'dark'])
         <div class="relative z-10 max-w-7xl mx-auto px-6 text-center">
-            <h2 class="reveal text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
+            <h2 class="cd-panel cd-fit reveal text-3xl font-bold text-white mb-12 tracking-tight">Tools Our Assistants Work In</h2>
             
             <div class="flex flex-wrap justify-center gap-4 md:gap-6 opacity-80">
                 <span class="px-6 py-3 bg-slate-800 border border-slate-700 text-slate-300 rounded-full font-semibold hover:border-blue-400 hover:text-white transition-colors cursor-default">Google Workspace</span>

@@ -1,7 +1,8 @@
 {{-- How we work with you: discussions, onboarding, communication --}}
-<div class="bg-slate-50 py-24 border-t border-slate-100">
+<div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
+    @include('partials.section-bg', ['photo' => 'meetings'])
     <div class="max-w-6xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-12">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Working together</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">How We Talk, Plan and Report</h2>
             <p class="text-slate-600 leading-relaxed">From the first call to the weekly report, you always know who is working on your business and what got done.</p>

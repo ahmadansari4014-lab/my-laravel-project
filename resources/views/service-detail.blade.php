@@ -5,11 +5,21 @@
     $seoName = str_contains($service['title'], 'Real Estate') ? $service['title'] : 'Real Estate ' . $service['title'];
 @endphp
 
+@php
+    // Background picture for each service, from public/Images/bg/sections
+    $servicePhoto = [
+        'social-media-management' => 'social', 'backend-operations' => 'tools', 'crm-management' => 'results',
+        'cold-calling' => 'headset', 'mls-listing-management' => 'listing', 'transaction-coordination' => 'plans',
+        'video-editing' => 'editing', 'email-marketing' => 'inbox', 'website-management' => 'website',
+        'seo' => 'seo', 'google-business-profile' => 'maps', 'lead-capture' => 'growth',
+    ][$slug] ?? 'desk';
+@endphp
+
 @section('title', $seoName . ' Services for Agents')
 @section('meta_description', $service['short'] . ' ' . config('company.legal_name') . ' provides virtual assistants for US real estate agents.')
 
 @section('content')
-<div class="relative bg-slate-950 text-slate-300 overflow-hidden pb-24">
+<div class="relative bg-slate-950 text-slate-300 overflow-hidden" style="overflow: clip">
     <div aria-hidden="true" class="pointer-events-none absolute inset-0">
         <div class="absolute inset-0 opacity-[0.07] [background-image:linear-gradient(to_right,#94a3b8_1px,transparent_1px),linear-gradient(to_bottom,#94a3b8_1px,transparent_1px)] [background-size:56px_56px] [mask-image:radial-gradient(ellipse_at_top,black_30%,transparent_75%)]"></div>
         <div class="absolute -top-40 right-0 w-[700px] h-[500px] rounded-full bg-blue-600/25 blur-[140px]"></div>
@@ -44,9 +54,10 @@
     </section>
 
     <!-- What's included -->
-    <section class="relative border-y border-slate-800/80 bg-slate-900/40 py-24 mb-24">
+    <section class="cd-photo relative border-y border-slate-800/80 bg-slate-900/40 py-24">
+        @include('partials.section-bg', ['photo' => $servicePhoto, 'tone' => 'dark'])
         <div class="max-w-7xl mx-auto px-6">
-            <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">What's Included</h2>
+            <h2 class="cd-panel cd-fit reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">What's Included</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach ($service['includes'] as $item)
                     <div class="reveal rounded-2xl border border-slate-800 bg-slate-900/70 p-6 flex items-start gap-3 hover:border-blue-500/50 transition" style="--reveal-delay:{{ $loop->index * 80 }}ms">
@@ -61,13 +72,14 @@
     </section>
 
     @if ($slug === 'crm-management')
-        <div class="mb-24">@include('partials.crm-showcase')</div>
+        <div>@include('partials.crm-showcase')</div>
     @endif
     <!-- How it works -->
     @if (! empty($service['process']))
-        <section class="relative max-w-7xl mx-auto px-6 mb-24">
-            <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-4 text-center">How It Works</h2>
-            <p class="reveal text-slate-400 text-center max-w-2xl mx-auto mb-12">Every step is agreed with you on your strategy call, and your account manager keeps you updated along the way.</p>
+        <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'plans', 'tone' => 'dark'])
+            <h2 class="cd-panel cd-fit reveal text-3xl md:text-5xl font-extrabold text-white mb-4 text-center">How It Works</h2>
+            <p class="cd-panel reveal text-slate-400 text-center max-w-2xl mx-auto mb-12">Every step is agreed with you on your strategy call, and your account manager keeps you updated along the way.</p>
             <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 @foreach ($service['process'] as [$stepTitle, $stepText])
                     <li class="reveal rounded-2xl border border-slate-800 bg-slate-900/70 p-6" style="--reveal-delay:{{ $loop->index * 80 }}ms">
@@ -82,8 +94,9 @@
 
     <!-- Client videos (Video Editing page) -->
     @if (! empty($service['videos']))
-        <section class="relative max-w-7xl mx-auto px-6 mb-24">
-            <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">Videos We Have Edited</h2>
+        <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'editing', 'tone' => 'dark'])
+            <h2 class="cd-panel cd-fit reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">Videos We Have Edited</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                 @foreach ($service['videos'] as $video)
                     <figure class="reveal rounded-2xl overflow-hidden border border-slate-800 bg-slate-900/70 shadow-lg">
@@ -102,14 +115,15 @@
     @endif
 
     @if ($slug === 'video-editing')
-        <div class="relative text-center mb-24 px-6">
+        <div class="relative text-center py-12 px-6">
             <a href="{{ route('video-portfolio') }}" class="inline-block px-8 py-4 rounded-xl border border-cyan-400/60 text-cyan-300 font-bold hover:bg-cyan-400 hover:text-slate-950 transition">See Our Video Editing Portfolio</a>
         </div>
     @endif
 
     <!-- How it works -->
-    <section class="relative max-w-7xl mx-auto px-6 mb-24">
-        <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">How It Works</h2>
+    <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'process', 'tone' => 'dark'])
+        <h2 class="cd-panel cd-fit reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">How It Works</h2>
         <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
             @foreach ([
                 ['Free strategy call', 'We learn your business, your tools and what you want to hand off.'],
@@ -127,8 +141,9 @@
     </section>
 
     <!-- Other services -->
-    <section class="relative max-w-7xl mx-auto px-6 mb-24 reveal">
-        <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-8 text-center">Other Services</h2>
+    <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'team', 'tone' => 'dark'])
+        <h2 class="cd-panel cd-fit text-2xl md:text-3xl font-extrabold text-white mb-8 text-center">Other Services</h2>
         <div class="flex flex-wrap justify-center gap-2">
             @foreach (config('real-estate-services') as $otherSlug => $other)
                 @continue($otherSlug === $slug)
@@ -138,7 +153,8 @@
     </section>
 
     <!-- CTA -->
-    <section class="relative max-w-5xl mx-auto px-6">
+    <section class="cd-photo cd-wide relative max-w-5xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'start', 'tone' => 'dark'])
         <div class="reveal rounded-3xl bg-gradient-to-r from-blue-600 to-cyan-500 p-10 md:p-14 text-center text-white shadow-2xl shadow-blue-900/50">
             <h2 class="text-3xl md:text-4xl font-extrabold mb-4">Ready to Hand Off {{ $service['title'] }}?</h2>
             <p class="text-blue-50 text-lg mb-8">Book a free strategy call and get a clear plan for your business.</p>

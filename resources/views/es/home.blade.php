@@ -35,9 +35,10 @@
         </div>
     </section>
 
-    <section id="servicios" class="bg-white py-24 scroll-mt-24">
+    <section id="servicios" class="cd-photo bg-white py-24 scroll-mt-24">
+        @include('partials.section-bg', ['photo' => 'services'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="reveal text-center max-w-3xl mx-auto mb-12">
+            <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
                 <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Servicios</p>
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Lo que Hacemos por Usted</h2>
             </div>
@@ -52,9 +53,10 @@
         </div>
     </section>
 
-    <section class="bg-slate-50 py-24 border-t border-slate-100">
+    <section class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
+        @include('partials.section-bg', ['photo' => 'growth'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="reveal text-center max-w-3xl mx-auto mb-12">
+            <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
                 <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Cómo hacemos crecer a nuestros clientes</p>
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Un Sistema Conectado</h2>
             </div>
@@ -70,9 +72,10 @@
         </div>
     </section>
 
-    <section class="bg-white py-24 border-t border-slate-100">
+    <section class="cd-photo bg-white py-24 border-t border-slate-100">
+        @include('partials.section-bg', ['photo' => 'meetings'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="reveal text-center max-w-3xl mx-auto mb-12">
+            <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Cómo Trabajamos con Usted</h2>
             </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -83,18 +86,21 @@
                     </div>
                 @endforeach
             </div>
-            <p class="mt-10 text-center text-slate-600">{{ config('company.legal_name') }} es una empresa registrada en Nuevo México, EE. UU. Nuestro equipo trabaja desde nuestra oficina en Islamabad durante su horario de EE. UU.</p>
+            <p class="cd-panel mt-10 text-center text-slate-600">{{ config('company.legal_name') }} es una empresa registrada en Nuevo México, EE. UU. Nuestro equipo trabaja desde nuestra oficina en Islamabad durante su horario de EE. UU.</p>
         </div>
     </section>
 
-    <section class="bg-slate-900">
-        <div class="max-w-4xl mx-auto px-6 py-20 text-center">
+    <section class="cd-photo bg-slate-900">
+        @include('partials.section-bg', ['photo' => 'start', 'tone' => 'dark'])
+        <div class="max-w-4xl mx-auto px-6 py-20">
+        <div class="cd-panel text-center">
             <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-4 tracking-tight">¿Listo para Recuperar su Tiempo?</h2>
             <p class="text-slate-300 text-lg mb-8">Pruebe un asistente dedicado gratis por 1 semana, más un video cinematográfico de una propiedad, sin costo.</p>
             <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
                 <a href="{{ route('es.contact') }}?offer=free-trial" class="w-full sm:w-auto px-8 py-4 rounded-full bg-cyan-400 text-slate-900 font-bold hover:bg-cyan-300">Empiece su Prueba Gratis</a>
                 <a href="{{ config('company.whatsapp.link') }}" target="_blank" rel="noopener" class="w-full sm:w-auto px-8 py-4 rounded-full border border-slate-600 text-white font-bold hover:border-cyan-400">Escríbanos por WhatsApp</a>
             </div>
+        </div>
         </div>
     </section>
 @endsection

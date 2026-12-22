@@ -1,7 +1,8 @@
 {{-- Who works on your account + data safety --}}
-<div class="bg-white py-24 border-t border-slate-100">
+<div class="cd-photo bg-white py-24 border-t border-slate-100">
+    @include('partials.section-bg', ['photo' => 'team'])
     <div class="max-w-6xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-12">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Our team</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">Who Works on Your Account</h2>
             <p class="text-slate-600 leading-relaxed">Cloud Dextra LLC is a US company registered in New Mexico. Your assistant works from our Islamabad office during your US business hours.</p>

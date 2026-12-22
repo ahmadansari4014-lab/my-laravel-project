@@ -11,9 +11,10 @@
         'text' => 'What changed when real estate teams and business owners handed their back-office work to a Cloud Dextra assistant.',
     ])
 
-    <section class="bg-white py-20">
+    <section class="cd-photo bg-white py-20">
+        @include('partials.section-bg', ['photo' => 'results'])
         <div class="max-w-5xl mx-auto px-6">
-            <article class="rounded-3xl border border-slate-200 overflow-hidden">
+            <article class="rounded-3xl bg-white border border-slate-200 overflow-hidden">
                 <div class="bg-slate-900 text-white p-8 md:p-12">
                     <span class="text-xs font-bold text-cyan-300 uppercase tracking-widest">CRM and lead follow-up</span>
                     <h2 class="text-3xl md:text-4xl font-extrabold mt-3 mb-4 tracking-tight">A Local Real Estate Team Cut Lead Response From 5 Hours to 18 Minutes</h2>
@@ -57,7 +58,7 @@
                 </article>
             @endforeach
 
-            <h2 class="text-2xl font-extrabold text-slate-900 mt-16 mb-6">More Client Results</h2>
+            <h2 class="cd-panel cd-fit text-2xl font-extrabold text-slate-900 mt-16 mb-6">More Client Results</h2>
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                 @foreach (array_filter(config('testimonials'), fn ($t) => ! empty($t['result'])) as $t)
                     @include('partials.testimonial-card', ['t' => $t])

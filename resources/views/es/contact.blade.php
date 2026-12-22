@@ -6,7 +6,8 @@
 
 @section('content')
     @include('partials.page-hero', ['image' => 'Images/bg/contact.jpg', 'eyebrow' => 'Contacto', 'title' => 'Reserve una Llamada Estratégica Gratis', 'text' => 'Cuéntenos en qué se le va el tiempo. Le mostraremos qué delegar primero y cuántas horas necesita.'])
-    <section class="max-w-3xl mx-auto px-6 py-16">
+    <section class="cd-photo cd-wide max-w-3xl mx-auto px-6 py-16">
+        @include('partials.section-bg', ['photo' => 'headset'])
         <div class="rounded-3xl bg-white border border-slate-200 shadow-xl p-8 md:p-12">
             @if (session('success') || session('error'))
                 <div class="mb-6 rounded-xl bg-emerald-50 border border-emerald-200 p-4 text-emerald-800 font-semibold">¡Gracias! Recibimos su mensaje y le responderemos en 1 día hábil.</div>

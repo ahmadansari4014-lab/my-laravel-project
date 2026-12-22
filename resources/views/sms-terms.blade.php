@@ -4,7 +4,8 @@
 @section('meta_description', 'Terms for text messages sent by Cloud Dextra LLC, including message types, frequency, rates and how to opt out.')
 
 @section('content')
-<div class="bg-slate-50 py-20">
+<div class="cd-photo bg-slate-50 py-20">
+        @include('partials.section-bg', ['photo' => 'plans'])
     <div class="max-w-4xl mx-auto px-6">
         <div class="bg-white rounded-3xl shadow-xl shadow-slate-200/50 p-10 md:p-16 border border-slate-100">
             <h1 class="text-4xl font-extrabold text-slate-900 mb-6">SMS Terms</h1>

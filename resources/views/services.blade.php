@@ -26,7 +26,7 @@
 @endphp
 
 @section('content')
-<div x-data="{ openFaq: null }" class="relative bg-slate-950 text-slate-300 overflow-hidden">
+<div x-data="{ openFaq: null }" class="relative bg-slate-950 text-slate-300 overflow-hidden" style="overflow: clip">
 
     {{-- Background decoration --}}
     <div aria-hidden="true" class="pointer-events-none absolute inset-0">
@@ -62,8 +62,9 @@
     </div>
 
     <!-- Core services -->
-    <section class="relative max-w-7xl mx-auto px-6 pb-24">
-        <div class="text-center max-w-3xl mx-auto mb-10 reveal">
+    <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'desk', 'tone' => 'dark'])
+        <div class="cd-panel text-center max-w-3xl mx-auto mb-10 reveal">
             <span class="text-cyan-400 font-bold uppercase tracking-widest text-xs">What we handle</span>
             <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-3 mb-4">Core Real Estate VA Services</h2>
             <p class="text-slate-400 text-lg">Pick one service or combine several. Click any service to see exactly what is included.</p>
@@ -83,9 +84,10 @@
     </section>
 
     <!-- More services -->
-    <section class="relative border-y border-slate-800/80 bg-slate-900/40 py-24">
+    <section class="cd-photo relative border-y border-slate-800/80 bg-slate-900/40 py-24">
+        @include('partials.section-bg', ['photo' => 'website', 'tone' => 'dark'])
         <div class="max-w-7xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-12 reveal">
+            <div class="cd-panel text-center max-w-3xl mx-auto mb-12 reveal">
                 <span class="text-cyan-400 font-bold uppercase tracking-widest text-xs">And much more</span>
                 <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-3 mb-4">More Ways We Can Help</h2>
                 <p class="text-slate-400 text-lg">Websites, search visibility and anything else your business needs. If it can be done remotely, your assistant can help.</p>
@@ -106,8 +108,9 @@
     </section>
 
     <!-- How it works -->
-    <section class="relative max-w-7xl mx-auto px-6 py-24">
-        <div class="text-center max-w-3xl mx-auto mb-14 reveal">
+    <section class="cd-photo cd-wide relative max-w-7xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'process', 'tone' => 'dark'])
+        <div class="cd-panel text-center max-w-3xl mx-auto mb-14 reveal">
             <span class="text-cyan-400 font-bold uppercase tracking-widest text-xs">Simple start</span>
             <h2 class="text-3xl md:text-5xl font-extrabold text-white mt-3">How It Works</h2>
         </div>
@@ -123,8 +126,9 @@
     </section>
 
     <!-- FAQ -->
-    <section class="relative max-w-4xl mx-auto px-6 pb-24">
-        <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">Real Estate VA Questions</h2>
+    <section class="cd-photo cd-wide relative max-w-4xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'headset', 'tone' => 'dark'])
+        <h2 class="cd-panel cd-fit reveal text-3xl md:text-5xl font-extrabold text-white mb-12 text-center">Real Estate VA Questions</h2>
         <div class="space-y-4">
             @foreach ($faqs as $i => $faq)
                 <div class="reveal rounded-2xl border border-slate-800 bg-slate-900/60" style="--reveal-delay:{{ $i * 60 }}ms">
@@ -140,7 +144,8 @@
     </section>
 
     <!-- Final CTA -->
-    <section class="relative max-w-5xl mx-auto px-6 pb-24">
+    <section class="cd-photo cd-wide relative max-w-5xl mx-auto px-6 py-24">
+        @include('partials.section-bg', ['photo' => 'start', 'tone' => 'dark'])
         <div class="reveal relative overflow-hidden rounded-3xl bg-gradient-to-r from-blue-600 to-cyan-500 p-10 md:p-14 text-center text-white shadow-2xl shadow-blue-900/50">
             <div aria-hidden="true" class="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-white/10 blur-2xl"></div>
             <h2 class="relative text-3xl md:text-4xl font-extrabold mb-4">Get Your Time Back This Month</h2>

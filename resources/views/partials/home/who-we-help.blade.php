@@ -1,7 +1,8 @@
 {{-- Who we help --}}
-<div class="bg-white py-20">
+<div class="cd-photo bg-white py-20">
+    @include('partials.section-bg', ['photo' => 'who-we-help'])
     <div class="max-w-6xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-12">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Who we help</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Built for Busy Real Estate Professionals</h2>
         </div>
