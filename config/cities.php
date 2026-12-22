@@ -19,7 +19,7 @@ return [
         'area' => 'Dallas and North Texas',
         'zone' => 'Central Time',
         'mls' => 'NTREIS',
-        // Texas: calls to find out who wants to buy or sell need a license (see config/states.php)
+        // Calls to find buyers or sellers need a license in Texas, Arizona and North Carolina (see config/states.php)
         'hide_services' => ['cold-calling'],
         'photo' => 'Images/bg/cities/dallas.webp',
         'intro' => 'Remote support for agents in Dallas and North Texas, built around NTREIS listings, Texas contract dates and your Central Time day.',
@@ -41,6 +41,7 @@ return [
         'area' => 'Phoenix and the Valley',
         'zone' => 'Arizona time',
         'mls' => 'ARMLS',
+        'hide_services' => ['cold-calling'],
         'photo' => 'Images/bg/cities/phoenix.webp',
         'intro' => 'Remote support for agents in Phoenix, Scottsdale, Mesa and across the Valley, on Arizona time all year round.',
         'dates_title' => 'Arizona inspection dates your assistant tracks',
@@ -81,6 +82,7 @@ return [
         'area' => 'Charlotte and nearby towns',
         'zone' => 'Eastern Time',
         'mls' => 'Canopy MLS',
+        'hide_services' => ['cold-calling'],
         'photo' => 'Images/bg/cities/charlotte.webp',
         'intro' => 'Remote support for agents in Charlotte and nearby towns, organized around North Carolina\'s due diligence period.',
         'dates_title' => 'North Carolina due diligence, kept on track',

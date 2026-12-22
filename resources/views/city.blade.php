@@ -55,7 +55,7 @@
                         </div>
                     @endforeach
                 </div>
-                <p class="text-sm text-slate-600 border-t border-slate-300 pt-5">Source: <a href="{{ $city['rules']['source'][1] }}" target="_blank" rel="noopener" class="text-blue-700 underline">{{ $city['rules']['source'][0] }}</a>. General information, not legal advice. Your broker decides what your assistant may do. <a href="{{ route('blog.show', 'what-can-an-unlicensed-real-estate-assistant-do') }}" class="text-blue-700 underline">Compare Texas, Florida and California</a>.</p>
+                <p class="text-sm text-slate-600 border-t border-slate-300 pt-5">Source: <a href="{{ $city['rules']['source'][1] }}" target="_blank" rel="noopener" class="text-blue-700 underline">{{ $city['rules']['source'][0] }}</a>. General information, not legal advice. Your broker decides what your assistant may do. @if (in_array($slugName, ['texas', 'florida', 'california']))<a href="{{ route('blog.show', 'what-can-an-unlicensed-real-estate-assistant-do') }}" class="text-blue-700 underline">Compare Texas, Florida and California</a>.@endif</p>
             </div>
         </div>
     </section>

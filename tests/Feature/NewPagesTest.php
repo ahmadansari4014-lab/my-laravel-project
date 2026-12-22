@@ -43,8 +43,8 @@ class NewPagesTest extends TestCase
             $this->get('/')->assertSee("/real-estate-virtual-assistant/$slug", false);
         }
 
-        // Prospecting calls need a license in Texas, so they are not offered there.
-        foreach (['texas', 'dallas'] as $slug) {
+        // Prospecting calls need a license in these states, so they are not offered there.
+        foreach (['texas', 'dallas', 'arizona', 'phoenix', 'north-carolina', 'charlotte', 'georgia'] as $slug) {
             $this->get("/real-estate-virtual-assistant/$slug")->assertDontSee('/services/cold-calling', false);
         }
     }
