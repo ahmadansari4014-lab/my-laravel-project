@@ -2,18 +2,20 @@
 
 @section('content')
 
+{{-- The quiz posts back to this page, so reopen it to show the result --}}
+@php($quizResult = session('success') ?: session('error'))
 <!-- Global Alpine State Wrap for Entire Homepage -->
 <div x-data="{
     // Modal State
-    isModalOpen: false,
-    currentStep: 1,
+    isModalOpen: {{ $quizResult || $errors->any() ? 'true' : 'false' }},
+    currentStep: {{ $quizResult ? 5 : ($errors->any() ? 4 : 1) }},
     formData: {
-        industry: 'Real Estate',
-        bottleneck: 'CRM & Lead Follow-ups',
-        teamSize: 'Solo / Independent',
-        name: '',
-        email: '',
-        phone: ''
+        industry: @js(old('industry', '')),
+        bottleneck: @js(old('bottleneck', '')),
+        teamSize: @js(old('team_size', '')),
+        name: @js(old('name', '')),
+        email: @js(old('email', '')),
+        phone: @js(old('phone', ''))
     },
     selectStepOption(field, value) {
         this.formData[field] = value;
@@ -174,7 +176,6 @@
             </a>
         </div>
     </div>
-</div>
 
     @include('partials.crm-showcase')
 
@@ -395,9 +396,12 @@
     </div>
 
     <!-- FEATURE B: MULTI-STEP AUDIT WIZARD MODAL -->
-    <div x-show="isModalOpen" 
-         x-cloak 
-         class="fixed inset-0 z-50 flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
+    <div x-show="isModalOpen"
+         x-cloak
+         role="dialog" aria-modal="true" aria-label="Four quick questions"
+         x-effect="document.body.toggleAttribute('data-quiz-open', isModalOpen)"
+         @keydown.escape.window="isModalOpen = false"
+         class="fixed inset-0 z-[100] flex items-center justify-center p-4 sm:p-6 overflow-y-auto"
          x-transition:enter="transition ease-out duration-300"
          x-transition:enter-start="opacity-0"
          x-transition:enter-end="opacity-100"
@@ -407,13 +411,13 @@
         
         <div class="fixed inset-0 bg-slate-950/80 backdrop-blur-sm" @click="isModalOpen = false"></div>
 
-        <div class="relative bg-slate-900 border border-slate-800 rounded-3xl w-full max-w-2xl p-6 sm:p-10 shadow-2xl z-10 text-left overflow-hidden">
-            <button @click="isModalOpen = false" class="absolute top-6 right-6 text-slate-400 hover:text-white transition-colors p-2 rounded-full hover:bg-slate-800">
+        <div style="margin: auto" class="relative bg-slate-900 border border-slate-800 rounded-3xl w-full max-w-2xl p-6 sm:p-10 shadow-2xl z-10 text-left overflow-hidden">
+            <button type="button" aria-label="Close" @click="isModalOpen = false" style="top: .75rem; right: .75rem" class="absolute text-slate-400 hover:text-white transition-colors p-2 rounded-full hover:bg-slate-800">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
             </button>
 
-            <div class="mb-8">
-                <div class="flex justify-between items-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-2">
+            <div class="mb-8" x-show="currentStep < 5">
+                <div class="flex justify-between items-center text-xs font-bold text-slate-400 uppercase tracking-widest mb-2" style="padding-right: 2.5rem">
                     <span>Free Strategy Call</span>
                     <span x-text="'Step ' + currentStep + ' of 4'"></span>
                 </div>
@@ -486,7 +490,7 @@
                         <span class="block font-extrabold text-xl mb-1">2 - 5</span>
                         <span class="text-xs text-slate-400">Growing Team</span>
                     </button>
-                    <button @click="selectStepOption('teamSize', '6+ Team Members')" class="p-6 rounded-2xl border text-center transition-all hover:-translate-y-0.5" :class="formData.teamSize === '6+ Team Members' ? 'bg-cyan-950/40 border-cyan-500 text-white' : 'bg-slate-950 border-slate-800 text-slate-700'">
+                    <button @click="selectStepOption('teamSize', '6+ Team Members')" class="p-6 rounded-2xl border text-center transition-all hover:-translate-y-0.5" :class="formData.teamSize === '6+ Team Members' ? 'bg-cyan-950/40 border-cyan-500 text-white' : 'bg-slate-950 border-slate-800 text-slate-300 hover:border-slate-700'">
                         <span class="block font-extrabold text-xl mb-1">6+</span>
                         <span class="text-xs text-slate-400">Established Agency</span>
                     </button>
@@ -497,6 +501,10 @@
             <div x-show="currentStep === 4">
                 <h3 class="text-2xl font-bold text-white mb-2">Where should we send your customized audit plan?</h3>
                 <p class="text-sm text-slate-400 mb-6">We will prepare a 48-hour workflow action plan based on your selections.</p>
+
+                @if ($errors->any())
+                    <p role="alert" class="text-sm font-semibold text-amber-300 mb-4">{{ $errors->first() }}</p>
+                @endif
 
                 <form action="{{ route('contact.send') }}" method="POST" class="space-y-4">
                     @csrf
@@ -531,6 +539,15 @@
                     <span>No Credit Card Required</span>
                 </div>
             </div>
+
+            <!-- RESULT -->
+            @if ($quizResult)
+                <div x-show="currentStep === 5" role="status" class="text-center py-6">
+                    <h3 class="text-2xl font-bold text-white mb-2">{{ session('success') ? 'Thank you!' : 'We could not send that' }}</h3>
+                    <p class="text-slate-300 mb-6">{{ session('success') ? 'We got your answers. We will reply by email with your action plan.' : 'Please call us on ' . config('company.phone.display') . ' or email ' . config('company.email') . '.' }}</p>
+                    <button type="button" @click="isModalOpen = false" class="font-semibold text-cyan-300 underline underline-offset-4 hover:text-cyan-200">Back to the site</button>
+                </div>
+            @endif
 
             <!-- Back Step Navigation -->
             <div class="mt-8 pt-4 border-t border-slate-800/80 flex justify-between items-center" x-show="currentStep > 1 && currentStep < 4">

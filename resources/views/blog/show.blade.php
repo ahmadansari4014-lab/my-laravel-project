@@ -4,7 +4,7 @@
 @section('meta_description', $post['excerpt'])
 
 @section('content')
-    <script type="application/ld+json">{!! json_encode(['@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['title'], 'description' => $post['excerpt'], 'datePublished' => $post['date'], 'image' => asset($post['image']), 'author' => ['@type' => 'Organization', 'name' => config('company.legal_name')], 'publisher' => ['@type' => 'Organization', 'name' => config('company.legal_name')]], JSON_UNESCAPED_SLASHES) !!}</script>
+    <script type="application/ld+json">{!! json_encode(['@@context' => 'https://schema.org', '@type' => 'BlogPosting', 'headline' => $post['title'], 'description' => $post['excerpt'], 'datePublished' => $post['date'], 'image' => asset($post['image']), 'author' => ['@type' => 'Organization', 'name' => config('company.legal_name')], 'publisher' => ['@type' => 'Organization', 'name' => config('company.legal_name')]], JSON_UNESCAPED_SLASHES) !!}</script>
     <section class="relative bg-slate-950 overflow-hidden">
         <img src="{{ asset($post['image']) }}" alt="" class="absolute inset-0 w-full h-full object-cover opacity-40">
         <div class="absolute inset-0 bg-gradient-to-b from-slate-950/70 to-slate-950"></div>
