@@ -58,12 +58,15 @@
 
     @if ($videos)
         <!-- Filterable gallery -->
-        <section id="work" x-data="{ cat: 'all' }" class="bg-slate-900 border-y border-slate-800 py-20 scroll-mt-20">
+        <section id="work" x-data="{ cat: 'all' }" class="cd-photo bg-slate-900 border-y border-slate-800 py-20 scroll-mt-20">
+            @include('partials.section-bg', ['photo' => 'video', 'tone' => 'dark'])
             <div class="max-w-7xl mx-auto px-6">
-                <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-3 text-center">Our Work</h2>
-                <p class="text-slate-400 text-center mb-10">Pick a category. Every video plays right on the page.</p>
+                <div class="cd-panel max-w-3xl mx-auto mb-10">
+                    <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-3 text-center">Our Work</h2>
+                    <p class="text-slate-400 text-center">Pick a category. Every video plays right on the page.</p>
+                </div>
                 @if (count($categories) > 1)
-                    <div class="flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter videos by category">
+                    <div class="cd-panel cd-fit flex flex-wrap justify-center gap-3 mb-10" role="group" aria-label="Filter videos by category">
                         <button type="button" @click="cat = 'all'" :aria-pressed="cat === 'all'" :class="cat === 'all' ? 'bg-cyan-400 text-slate-950 border-cyan-400' : 'text-slate-300 border-slate-600 hover:border-cyan-400'" class="px-5 py-2.5 rounded-full border text-sm font-bold transition bg-cyan-400 text-slate-950 border-cyan-400">All</button>
                         @foreach ($categories as $key => $label)
                             <button type="button" @click="cat = '{{ $key }}'" :aria-pressed="cat === '{{ $key }}'" :class="cat === '{{ $key }}' ? 'bg-cyan-400 text-slate-950 border-cyan-400' : 'text-slate-300 border-slate-600 hover:border-cyan-400'" class="px-5 py-2.5 rounded-full border text-sm font-bold transition text-slate-300 border-slate-600">{{ $label }}</button>
@@ -95,7 +98,8 @@
     @endif
 
     @unless ($hasWork)
-        <section class="bg-slate-900 border-y border-slate-800 py-16">
+        <section class="cd-photo bg-slate-900 border-y border-slate-800 py-16">
+        @include('partials.section-bg', ['photo' => 'video', 'tone' => 'dark'])
             <div class="max-w-3xl mx-auto px-6 text-center">
                 <h2 class="text-2xl md:text-3xl font-extrabold text-white mb-3">Want to See Samples?</h2>
                 <p class="text-slate-400 mb-6">We are adding our latest edits here. Ask us and we will send you sample videos that match your market.</p>
@@ -106,10 +110,13 @@
 
     @if ($hasBeforeAfter)
         <!-- Before / after -->
-        <section class="bg-slate-900 border-y border-slate-800 py-20">
+        <section class="cd-photo bg-slate-900 border-y border-slate-800 py-20">
+        @include('partials.section-bg', ['photo' => 'free-video', 'tone' => 'dark'])
             <div class="max-w-7xl mx-auto px-6">
-                <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-3 text-center">Raw Footage vs. Our Edit</h2>
-                <p class="text-slate-400 text-center mb-10">The same clip, before and after color grading, stabilizing, music and titles.</p>
+                <div class="cd-panel max-w-3xl mx-auto mb-10">
+                    <h2 class="reveal text-3xl md:text-5xl font-extrabold text-white mb-3 text-center">Raw Footage vs. Our Edit</h2>
+                    <p class="text-slate-400 text-center">The same clip, before and after color grading, stabilizing, music and titles.</p>
+                </div>
                 <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
                     <figure>
                         <div class="aspect-video rounded-2xl overflow-hidden bg-slate-800">@include('partials.video-player', ['video' => ['url' => $beforeAfter['before'], 'title' => 'Before: raw footage']])</div>
@@ -125,8 +132,9 @@
     @endif
 
     <!-- Included + how it works -->
-    <section class="max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 lg:grid-cols-2 gap-12">
-        <div class="reveal">
+    <section class="cd-photo cd-wide max-w-7xl mx-auto px-6 py-20 grid grid-cols-1 lg:grid-cols-2 gap-12">
+        @include('partials.section-bg', ['photo' => 'editing', 'tone' => 'dark'])
+        <div class="cd-panel reveal">
             <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-8">What Every Edit Includes</h2>
             <ul class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 @foreach (['Color grading', 'Stabilizing shaky clips', 'Licensed music', 'Captions and titles', 'Your logo, intro and outro', 'Smooth transitions', '16:9, 9:16 and 1:1 exports', 'Revisions included'] as $item)
@@ -137,7 +145,7 @@
                 @endforeach
             </ul>
         </div>
-        <div class="reveal" style="--reveal-delay:150ms">
+        <div class="cd-panel reveal" style="--reveal-delay:150ms">
             <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-8">How It Works</h2>
             <ol class="space-y-5">
                 @foreach ([
@@ -159,7 +167,8 @@
     </section>
 
     @if (! empty($vp['testimonial']['quote']))
-        <section class="max-w-4xl mx-auto px-6 pb-20">
+        <section class="cd-photo cd-wide max-w-4xl mx-auto px-6 py-20">
+        @include('partials.section-bg', ['photo' => 'reviews', 'tone' => 'dark'])
             <blockquote class="rounded-2xl border border-slate-700 bg-slate-900 p-8 md:p-10 text-center">
                 <p class="text-xl text-white leading-relaxed mb-4">&ldquo;{{ $vp['testimonial']['quote'] }}&rdquo;</p>
                 <footer class="text-sm text-slate-400">{{ $vp['testimonial']['name'] }}@if (! empty($vp['testimonial']['company'])), {{ $vp['testimonial']['company'] }}@endif</footer>
@@ -168,11 +177,14 @@
     @endif
 
     <!-- CTA -->
-    <section class="bg-blue-600">
-        <div class="max-w-4xl mx-auto px-6 py-16 text-center">
+    <section class="cd-photo bg-blue-600">
+        @include('partials.section-bg', ['photo' => 'free-video', 'tone' => 'dark'])
+        <div class="max-w-4xl mx-auto px-6 py-16">
+        <div class="cd-panel text-center">
             <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-3 tracking-tight">Have Footage Sitting on Your Phone?</h2>
             <p class="text-lg text-blue-100 mb-8">Send one listing's clips and we will edit a free sample so you can see the quality first.</p>
             <a href="{{ $contact }}" class="inline-block px-8 py-4 rounded-xl bg-white hover:bg-slate-100 text-slate-950 font-bold transition">Get My Free Sample Edit</a>
+        </div>
         </div>
     </section>
 </div>

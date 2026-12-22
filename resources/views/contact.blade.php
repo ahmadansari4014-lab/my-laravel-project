@@ -8,7 +8,7 @@
 @endphp
 
 @section('content')
-<div class="relative pb-20">
+<div class="relative">
 
     <!-- Cinematic Hero Section -->
     <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-0 group">
@@ -28,6 +28,8 @@
         </div>
     </div>
 
+    <div class="cd-photo pb-24" style="display: flow-root">
+    @include('partials.section-bg', ['photo' => 'headset'])
     @include('partials.contact-next-steps')
 
     <!-- Contact Container -->
@@ -163,5 +165,6 @@
             </div>
         </div>
     </div>
+</div>
 </div>
 @endsection

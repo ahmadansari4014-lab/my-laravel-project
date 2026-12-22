@@ -1,9 +1,9 @@
 {{-- Interactive CRM showcase. Sample data only. --}}
-<section class="{{ isset($photo) ? 'cd-photo ' : '' }}relative bg-slate-950 py-24 overflow-hidden"@isset($photo) style="overflow: clip"@endisset>
-    @isset($photo)@include('partials.home.section-bg', ['tone' => 'dark'])@endisset
+<section class="cd-photo relative bg-slate-950 py-24 overflow-hidden" style="overflow: clip">
+    @include('partials.section-bg', ['photo' => 'crm', 'tone' => 'dark'])
     <div class="absolute -top-40 left-1/2 -translate-x-1/2 w-[900px] h-[500px] rounded-full bg-blue-600/20 blur-[140px]" aria-hidden="true"></div>
     <div class="relative max-w-6xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-10">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-10">
             <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">CRM management</p>
             <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight mb-5">Thousands of Leads. Nurtured Every Day.</h2>
             <p class="text-slate-300 text-lg leading-relaxed">Your CRM is full of people who could buy or sell this year. We clean it, follow up, send your newsletters and book the appointments. Click through to see how.</p>

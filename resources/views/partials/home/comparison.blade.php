@@ -1,8 +1,8 @@
 {{-- Cloud Dextra vs hiring locally vs freelancer --}}
 <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
-    @include('partials.home.section-bg', ['photo' => 'compare'])
+    @include('partials.section-bg', ['photo' => 'compare'])
     <div class="max-w-5xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-12">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Compare your options</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight">Cloud Dextra vs. Hiring Locally vs. a Freelancer</h2>
         </div>

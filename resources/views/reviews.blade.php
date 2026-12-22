@@ -11,10 +11,11 @@
         'text' => 'Real estate agents and business owners on working with a Cloud Dextra assistant.',
     ])
 
-    <section class="bg-white py-20">
+    <section class="cd-photo bg-white py-20">
+        @include('partials.section-bg', ['photo' => 'reviews'])
         <div class="max-w-6xl mx-auto px-6">
             @if (count(config('site.review_profiles')))
-                <div class="text-center mb-12">
+                <div class="cd-panel text-center mb-12">
                     <p class="text-slate-600">Read and check our reviews on these sites:</p>
                     @include('partials.review-badges')
                 </div>

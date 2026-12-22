@@ -1,8 +1,8 @@
 {{-- How we grow social media and rank websites --}}
 <div class="cd-photo bg-white py-24 border-t border-slate-100">
-    @include('partials.home.section-bg', ['photo' => 'growth'])
+    @include('partials.section-bg', ['photo' => 'growth'])
     <div class="max-w-6xl mx-auto px-6">
-        <div class="reveal text-center max-w-3xl mx-auto mb-12">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-12">
             <p class="text-sm font-bold text-blue-600 uppercase tracking-widest mb-3">Digital growth</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 tracking-tight mb-4">How We Grow Your Social Media and Rank Your Website</h2>
             <p class="text-slate-600 leading-relaxed">A clear monthly process, so buyers and sellers in your area keep finding you online.</p>

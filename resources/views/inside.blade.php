@@ -56,7 +56,8 @@
 
     {{-- Real office and team photos. Hidden until config/site.php has them. --}}
     @if (count($office['gallery']))
-        <section class="bg-white py-16 md:py-24">
+        <section class="cd-photo bg-white py-16 md:py-24">
+            @include('partials.section-bg', ['photo' => 'office'])
             <div class="max-w-7xl mx-auto px-6">
                 <h2 class="reveal {{ $h2 }} text-slate-900 mb-4">One office, one team</h2>
                 <p class="text-lg text-slate-600 max-w-2xl leading-relaxed mb-10">Not scattered home desks. Working side by side makes it easier to train, check quality and keep your data secure.</p>
@@ -75,17 +76,20 @@
     @endif
 
     {{-- The desk --}}
-    <section class="bg-slate-950 py-16 md:py-24">
+    <section class="cd-photo bg-slate-950 py-16 md:py-24">
+        @include('partials.section-bg', ['photo' => 'laptop', 'tone' => 'dark'])
         <div class="max-w-7xl mx-auto px-6">
+            <div class="cd-panel max-w-3xl mb-10">
             <h2 class="reveal {{ $h2 }} text-white mb-4">What is on your VA's desk</h2>
-            <p class="text-lg text-slate-300 max-w-2xl leading-relaxed mb-10">Everything needed to run your back office, and nothing they should not have access to.</p>
+            <p class="text-lg text-slate-300 leading-relaxed">Everything needed to run your back office, and nothing they should not have access to.</p>
+            </div>
             <div class="relative rounded-2xl overflow-hidden mb-10">
                 @include('partials.va-desk-illustration')
                 @foreach ($pins as $i => [$left, $top])
                     <span aria-hidden="true" style="left: {{ $left }}%; top: {{ $top }}%" class="absolute -translate-x-1/2 -translate-y-1/2 flex items-center justify-center w-6 h-6 sm:w-8 sm:h-8 rounded-full bg-cyan-400 text-slate-950 text-sm font-bold ring-4 ring-slate-950/50">{{ $i + 1 }}</span>
                 @endforeach
             </div>
-            <ol class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+            <ol class="cd-panel grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
                 @foreach ($desk as [$title, $text])
                     <li class="flex gap-4">
                         <span aria-hidden="true" class="shrink-0 flex items-center justify-center w-8 h-8 rounded-full bg-cyan-400 text-slate-950 text-sm font-bold">{{ $loop->iteration }}</span>
@@ -100,10 +104,11 @@
     </section>
 
     {{-- Example day --}}
-    <section id="day" class="bg-slate-100 py-16 md:py-24 scroll-mt-20">
+    <section id="day" class="cd-photo bg-slate-100 py-16 md:py-24 scroll-mt-20">
+        @include('partials.section-bg', ['photo' => 'floor'])
         <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-3 gap-10 lg:gap-16">
             <div>
-                <div class="lg:sticky lg:top-32">
+                <div class="cd-panel lg:sticky lg:top-32">
                     <h2 class="reveal {{ $h2 }} text-slate-900 mb-4">A day in the life of your VA</h2>
                     <p class="text-lg text-slate-600 leading-relaxed">One example day in your time zone, covering all {{ count($services) }} real estate services we offer. Your own plan decides the real mix.</p>
                     @if ($office['day'])
@@ -111,7 +116,7 @@
                     @endif
                 </div>
             </div>
-            <ol class="lg:col-span-2 border-b border-slate-300">
+            <ol class="cd-panel lg:col-span-2">
                 @foreach ($day as [$time, $half, $title, $text, $slugs])
                     <li class="flex flex-col sm:flex-row gap-2 sm:gap-8 py-6 border-t border-slate-300">
                         <div class="sm:w-32 shrink-0 text-3xl font-bold tracking-tight text-blue-700">{{ $time }} <span class="text-sm tracking-normal text-slate-600">{{ $half }}</span></div>
@@ -131,10 +136,13 @@
     </section>
 
     {{-- How we manage --}}
-    <section class="bg-white py-16 md:py-24">
+    <section class="cd-photo bg-white py-16 md:py-24">
+        @include('partials.section-bg', ['photo' => 'consult'])
         <div class="max-w-7xl mx-auto px-6">
+            <div class="cd-panel max-w-3xl mb-10">
             <h2 class="reveal {{ $h2 }} text-slate-900 mb-4">How we manage your VA</h2>
-            <p class="text-lg text-slate-600 max-w-2xl leading-relaxed mb-10">You get a dedicated assistant, and an account manager who makes sure the work is right.</p>
+            <p class="text-lg text-slate-600 leading-relaxed">You get a dedicated assistant, and an account manager who makes sure the work is right.</p>
+            </div>
             <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-14">
                 @foreach ($roles as [$title, $text, $card, $sub])
                     <div class="rounded-2xl p-7 {{ $card }}">
@@ -143,6 +151,7 @@
                     </div>
                 @endforeach
             </div>
+            <div class="cd-panel">
             <h3 class="text-2xl md:text-3xl font-extrabold text-slate-900 tracking-tight mb-8">What you receive</h3>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 mb-10">
                 @foreach ($receive as [$when, $title, $text])
@@ -154,6 +163,7 @@
                 @endforeach
             </div>
             <p class="text-lg text-slate-700 leading-relaxed">Every account is covered by an NDA, and your assistant only gets the access your tasks need. <a href="{{ route('security') }}" class="font-semibold text-blue-700 underline hover:text-blue-900">Read about trust and security</a></p>
+            </div>
         </div>
     </section>
 

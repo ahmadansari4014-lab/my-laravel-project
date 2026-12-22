@@ -14,8 +14,11 @@
             <h1 class="mt-3 text-3xl sm:text-5xl font-extrabold text-white tracking-tight">{{ $post['title'] }}</h1>
         </div>
     </section>
-    <article class="max-w-3xl mx-auto px-6 py-16 text-lg text-slate-700 leading-relaxed space-y-5 [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:text-slate-900 [&_h2]:pt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_a]:text-blue-600 [&_a]:font-bold [&_a]:underline">
+    <div class="cd-photo px-6 py-16">
+    @include('partials.section-bg', ['photo' => 'desk'])
+    <article class="cd-panel max-w-3xl mx-auto text-lg text-slate-700 leading-relaxed space-y-5 [&_h2]:text-2xl [&_h2]:font-extrabold [&_h2]:text-slate-900 [&_h2]:pt-4 [&_ul]:list-disc [&_ul]:pl-6 [&_ul]:space-y-2 [&_a]:text-blue-600 [&_a]:font-bold [&_a]:underline">
         {!! $post['body'] !!}
     </article>
+    </div>
     @include('partials.cta-band')
 @endsection

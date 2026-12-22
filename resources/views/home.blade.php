@@ -112,8 +112,8 @@
 
     <!-- 2. TRUST BAR: Software Logos -->
     <div class="cd-photo bg-white py-12 border-b border-slate-100">
-        @include('partials.home.section-bg', ['photo' => 'tools'])
-        <div class="max-w-6xl mx-auto px-6 text-center">
+        @include('partials.section-bg', ['photo' => 'tools'])
+        <div class="cd-panel max-w-6xl mx-auto px-6 text-center">
             <p class="text-xs font-bold text-slate-400 uppercase tracking-widest mb-8">Experienced with the tools your business already uses</p>
             <div class="flex flex-wrap justify-center items-center gap-8 md:gap-14 opacity-75">                <span class="text-lg font-bold text-slate-700">BoldTrail</span>
                 <span class="text-lg font-bold text-slate-700">SkySlope</span>
@@ -144,9 +144,9 @@
 
     <!-- 3. CORE SERVICES PILLARS -->
     <div class="cd-photo bg-slate-50 py-24">
-        @include('partials.home.section-bg', ['photo' => 'services'])
+        @include('partials.section-bg', ['photo' => 'services'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-16">
+            <div class="cd-panel text-center max-w-3xl mx-auto mb-16">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Your Best Hours Should Not Be Spent on Repetitive Tasks</h2>
                 <p class="text-base md:text-lg text-slate-600 font-normal">Cloud Dextra builds a support system around your business so essential work gets completed consistently, allowing you to focus on growth.</p>
             </div>
@@ -168,7 +168,7 @@
             </div>
         </div>
 
-        <div class="text-center mt-12 relative z-10">
+        <div class="cd-panel cd-fit text-center mt-12 relative z-10">
             <a href="{{ route('services') }}" class="text-blue-600 font-bold hover:text-blue-800 transition-colors inline-flex items-center gap-2">
                 See all {{ count(config('real-estate-services')) }} services <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
             </a>
@@ -176,16 +176,16 @@
     </div>
 </div>
 
-    @include('partials.crm-showcase', ['photo' => 'crm'])
+    @include('partials.crm-showcase')
 
     @include('partials.home.day-timeline')
 
 <!-- 5. CASE STUDY -->
 <div class="cd-photo bg-slate-900 py-24">
-    @include('partials.home.section-bg', ['photo' => 'results', 'tone' => 'dark'])
+    @include('partials.section-bg', ['photo' => 'results', 'tone' => 'dark'])
     <div class="max-w-6xl mx-auto px-6 relative z-10">
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div>
+            <div class="cd-panel">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Real Results. <br><span class="text-cyan-400">Measured in Time Saved.</span></h2>
                 <p class="text-slate-300 mb-8 leading-relaxed">
                     We don't just complete tasks; we fix broken systems. Here is an example of what happens when a growing business delegates their CRM and lead routing to our team.
@@ -226,9 +226,9 @@
 
     <!-- 3.5. TESTIMONIALS (each client shown once) -->
     <div class="cd-photo bg-white py-24 border-t border-slate-100">
-        @include('partials.home.section-bg', ['photo' => 'reviews'])
+        @include('partials.section-bg', ['photo' => 'reviews'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center mb-14">
+            <div class="cd-panel max-w-3xl mx-auto text-center mb-14">
                 <span class="text-xs font-bold text-cyan-700 uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-100/80">Client Success Stories</span>
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-4 mb-3 tracking-tight">Agents and Business Owners Who Got Their Time Back</h2>
                 <p class="text-slate-600 text-base md:text-lg">Here is what happened when they handed their back-office work to us.</p>
@@ -241,7 +241,7 @@
                 @endforeach
             </div>
 
-            <div class="mt-10 flex flex-wrap justify-center gap-6 text-base">
+            <div class="cd-panel cd-fit mt-10 flex flex-wrap justify-center gap-6 text-base">
                 <a href="{{ route('case-studies') }}" class="text-blue-600 font-bold hover:text-blue-800">Read the case study →</a>
                 <a href="{{ route('reviews') }}" class="text-blue-600 font-bold hover:text-blue-800">See all reviews →</a>
             </div>
@@ -250,12 +250,12 @@
 
     @include('partials.home.comparison')
 
-    @include('partials.savings-calculator', ['photo' => 'savings'])
+    @include('partials.savings-calculator')
 
     <!-- 4. HOW IT WORKS -->
 <div class="cd-photo bg-white py-24 border-t border-slate-100">
-    @include('partials.home.section-bg', ['photo' => 'process'])
-    <div class="max-w-6xl mx-auto px-6">
+    @include('partials.section-bg', ['photo' => 'process'])
+    <div class="cd-panel max-w-6xl mx-auto px-6">
         <h2 class="text-3xl font-extrabold text-slate-900 mb-16 text-center">A Simple Process to Reclaim Your Time</h2>
         
         <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative">
@@ -293,14 +293,14 @@
 
     <!-- 4.5. PRICING -->
     <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
-        @include('partials.home.section-bg', ['photo' => 'plans'])
+        @include('partials.section-bg', ['photo' => 'plans'])
         <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center max-w-3xl mx-auto mb-14">
+            <div class="cd-panel text-center max-w-3xl mx-auto mb-14">
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Simple Monthly Plans. No Long Contracts.</h2>
                 <p class="text-base md:text-lg text-slate-600">Pick the hours you need. Change or cancel with 14 days' notice.</p>
             </div>
             @include('partials.pricing-plans')
-            <div class="text-center mt-10">
+            <div class="cd-panel cd-fit text-center mt-10">
                 <a href="{{ route('pricing') }}" class="text-blue-600 font-bold hover:text-blue-800">Compare plans and what's included →</a>
             </div>
         </div>
@@ -309,9 +309,9 @@
 <div x-data="{ active: null }" class="flex flex-col gap-4">
     <!-- 4. FREQUENTLY ASKED QUESTIONS -->
     <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
-        @include('partials.home.section-bg', ['photo' => 'faq'])
+        @include('partials.section-bg', ['photo' => 'faq'])
         <div class="max-w-4xl mx-auto px-6">
-            <div class="text-center mb-16">
+            <div class="cd-panel text-center mb-16">
                 <span class="text-xs font-bold text-cyan-600 uppercase tracking-widest bg-cyan-50 px-3.5 py-1.5 rounded-full border border-cyan-100/80">Got Questions?</span>
                 <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mt-4 mb-3 tracking-tight">Frequently Asked Questions</h2>
                 <p class="text-base md:text-lg text-slate-600 max-w-2xl mx-auto">Everything you need to know about how we work, security, and getting started.</p>
@@ -385,7 +385,7 @@
 
         </div>
             
-            <div class="mt-12 text-center">
+            <div class="cd-panel cd-fit mt-12 text-center">
                 <p class="text-slate-600 mb-3 font-medium">Still have questions?</p>
                 <a href="{{ route('contact') }}" class="text-blue-600 font-bold hover:text-blue-800 transition-colors inline-flex items-center gap-2 group text-base">
                     Ask our team <svg class="w-4 h-4 transform group-hover:translate-x-1 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
@@ -543,7 +543,7 @@
 
 </div>
 
-    @include('partials.cta-band', ['title' => 'Ready to Get Your Time Back?', 'photo' => 'start'])
+    @include('partials.cta-band', ['title' => 'Ready to Get Your Time Back?'])
 </div>
 <!-- /Global Alpine State Wrap -->
 

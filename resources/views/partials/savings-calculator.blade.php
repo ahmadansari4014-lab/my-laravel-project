@@ -1,8 +1,8 @@
 {{-- Time and cost calculator. All figures are estimates. --}}
-<section class="{{ isset($photo) ? 'cd-photo ' : '' }}bg-slate-950 py-24">
-    @isset($photo)@include('partials.home.section-bg', ['tone' => 'dark'])@endisset
+<section class="cd-photo bg-slate-950 py-24">
+    @include('partials.section-bg', ['photo' => 'savings', 'tone' => 'dark'])
     <div class="max-w-5xl mx-auto px-6" x-data="{ hours: 15, rate: 100, wage: 20 }">
-        <div class="reveal text-center max-w-3xl mx-auto mb-10">
+        <div class="cd-panel reveal text-center max-w-3xl mx-auto mb-10">
             <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">Savings calculator</p>
             <h2 class="text-3xl md:text-4xl font-extrabold text-white tracking-tight mb-4">What Is Your Admin Time Really Costing You?</h2>
             <p class="text-slate-300">Move the sliders to see an estimate.</p>

@@ -1,5 +1,5 @@
 {{-- Pricing plans from config/site.php. A plan with no price shows "Custom quote". --}}
-<div class="mb-8 flex justify-center"><span class="inline-flex items-center gap-2 rounded-full bg-cyan-400/15 border border-cyan-400/40 px-5 py-2 text-sm font-bold text-blue-700">🎁 Every plan starts with a 1-week free trial and a free cinematic listing video</span></div>
+<div class="mb-8 flex justify-center"><span class="inline-flex items-center gap-2 rounded-full bg-white border border-cyan-400 px-5 py-2 text-sm font-bold text-blue-700">🎁 Every plan starts with a 1-week free trial and a free cinematic listing video</span></div>
 @php($bookUrl = config('site.booking_url') ?: route('contact'))
 <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
     @foreach (config('site.pricing.plans') as $plan)

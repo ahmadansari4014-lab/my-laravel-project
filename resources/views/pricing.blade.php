@@ -21,7 +21,8 @@
         'text' => 'Choose the hours you need. Every plan includes a dedicated assistant and an account manager, and you can change or cancel with 14 days\' notice.',
     ])
 
-    <section class="bg-slate-50 py-20">
+    <section class="cd-photo bg-slate-50 py-20">
+        @include('partials.section-bg', ['photo' => 'plans'])
         <div class="max-w-6xl mx-auto px-6">
             @include('partials.pricing-plans')
 
@@ -40,9 +41,10 @@
         </div>
     </section>
 
-    <section class="bg-white py-20 border-t border-slate-100">
+    <section class="cd-photo bg-white py-20 border-t border-slate-100">
+        @include('partials.section-bg', ['photo' => 'tools'])
         <div class="max-w-6xl mx-auto px-6">
-            <h2 class="text-3xl font-extrabold text-slate-900 mb-10 text-center tracking-tight">Included in Every Plan</h2>
+            <h2 class="cd-panel cd-fit text-3xl font-extrabold text-slate-900 mb-10 text-center tracking-tight">Included in Every Plan</h2>
             <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                 @foreach ([
                     ['One dedicated assistant', 'The same person every day, trained on your tools and your way of working.'],
@@ -50,7 +52,7 @@
                     ['Secure access', 'Password managers and least-privilege access. You can remove access at any time.'],
                     ['US business hours', 'Your assistant is online when you and your clients are.'],
                 ] as [$h, $p])
-                    <div class="rounded-2xl border border-slate-200 p-6">
+                    <div class="rounded-2xl bg-white border border-slate-200 p-6">
                         <h3 class="font-bold text-slate-900 mb-2">{{ $h }}</h3>
                         <p class="text-sm text-slate-600">{{ $p }}</p>
                     </div>
@@ -59,9 +61,10 @@
         </div>
     </section>
 
-    <section x-data="{ open: null }" class="bg-slate-50 py-20 border-t border-slate-100">
+    <section x-data="{ open: null }" class="cd-photo bg-slate-50 py-20 border-t border-slate-100">
+        @include('partials.section-bg', ['photo' => 'faq'])
         <div class="max-w-3xl mx-auto px-6">
-            <h2 class="text-3xl font-extrabold text-slate-900 mb-10 text-center tracking-tight">Pricing Questions</h2>
+            <h2 class="cd-panel cd-fit text-3xl font-extrabold text-slate-900 mb-10 text-center tracking-tight">Pricing Questions</h2>
             <div class="space-y-4">
                 @foreach ($faqs as $i => $faq)
                     <div class="bg-white border border-slate-200 rounded-2xl">

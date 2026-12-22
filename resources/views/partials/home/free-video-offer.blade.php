@@ -1,9 +1,9 @@
 {{-- Free cinematic video for every new client --}}
 <div class="cd-photo relative bg-slate-900 py-24" style="overflow: clip">
-    @include('partials.home.section-bg', ['photo' => 'free-video', 'tone' => 'dark'])
+    @include('partials.section-bg', ['photo' => 'free-video', 'tone' => 'dark'])
     <div class="absolute -top-32 right-0 w-[28rem] h-[28rem] rounded-full bg-cyan-400/20 blur-3xl animate-pulse" aria-hidden="true"></div>
     <div class="relative max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-        <div class="reveal">
+        <div class="reveal cd-panel">
             <p class="text-sm font-bold text-cyan-400 uppercase tracking-widest mb-3">Free for every new client</p>
             <h2 class="text-3xl md:text-5xl font-extrabold text-white tracking-tight mb-5">Get a Free Cinematic Listing Video</h2>
             <p class="text-slate-300 text-lg leading-relaxed mb-6">Send us footage of one listing. Our editors turn it into a cinematic video with smooth motion, music, color and captions, ready for Reels, TikTok and YouTube. It is yours to keep, free, so you can see our quality before you pay anything.</p>
