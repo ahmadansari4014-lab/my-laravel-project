@@ -16,6 +16,7 @@ class SitemapController extends Controller
             ['loc' => route('es.contact'), 'priority' => '0.5'],
             ['loc' => route('free-plan'), 'priority' => '0.7'],
             ['loc' => route('pricing'), 'priority' => '0.8'],
+            ['loc' => route('inside'), 'priority' => '0.7'],
             ['loc' => route('case-studies'), 'priority' => '0.7'],
             ['loc' => route('video-portfolio'), 'priority' => '0.8'],
         ];

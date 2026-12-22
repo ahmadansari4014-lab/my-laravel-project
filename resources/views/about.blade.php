@@ -220,6 +220,7 @@
                 <h3 class="text-sm font-bold text-blue-600 uppercase tracking-wider mb-3">Where your assistant works</h3>
                 <p class="text-2xl font-extrabold text-slate-900 mb-3">Our office in Islamabad, Pakistan</p>
                 <p class="text-slate-600 leading-relaxed">Our assistants work together from one office, not from scattered home desks, which lets us control quality and data security. Shifts are set to cover US business hours.</p>
+                <a href="{{ route('inside') }}" class="inline-block mt-5 font-bold text-blue-600 hover:text-blue-800">See inside Cloud Dextra &rarr;</a>
             </div>
         </div>
     </div>

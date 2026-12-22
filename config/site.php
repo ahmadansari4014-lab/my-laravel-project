@@ -44,6 +44,19 @@ return [
     'team' => [],
 
     /*
+    | Real office photos for the "Inside Cloud Dextra" page (/inside-clouddextra).
+    | Put files in public/Images/office/. Real photos only: visitors take these as
+    | our own office and team, so never add stock photos here. No client names on
+    | screens. The gallery stays hidden while its list is empty.
+    | Gallery example: ['photo' => 'Images/office/team.jpg', 'caption' => 'The team together']
+    */
+    'office' => [
+        'hero' => null,   // wide photo behind the page title
+        'gallery' => [],  // 4 photos look best: wide team, desk, training, meeting room
+        'day' => null,    // photo beside "A day in the life"
+    ],
+
+    /*
     | Tracking and verification. Leave null until you have them.
     | ga4_id looks like 'G-XXXXXXXXXX'. search_console is the content of the
     | google-site-verification meta tag Search Console gives you.

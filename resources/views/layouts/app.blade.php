@@ -213,6 +213,7 @@
                         <a href="{{ route('services') }}" class="hover:text-cyan-400 transition-colors">SERVICES</a>
                         <a href="{{ route('pricing') }}" class="hover:text-cyan-400 transition-colors">PRICING</a>
                         <a href="{{ route('how-we-grow') }}" class="hover:text-cyan-400 transition-colors">HOW WE GROW</a>
+                        <a href="{{ route('inside') }}" class="hover:text-cyan-400 transition-colors">INSIDE CLOUD DEXTRA</a>
                         <a href="{{ route('case-studies') }}" class="hover:text-cyan-400 transition-colors">CASE STUDIES</a>
                         <a href="{{ route('video-portfolio') }}" class="hover:text-cyan-400 transition-colors">VIDEO PORTFOLIO</a>
                         <a href="{{ route('blog') }}" class="hover:text-cyan-400 transition-colors">BLOG</a>
