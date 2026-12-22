@@ -35,12 +35,13 @@
 
     <section class="cd-photo bg-slate-950 py-16 md:py-24">
         @include('partials.section-bg', ['photo' => 'inbox', 'tone' => 'dark'])
-        <div class="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-6">
-            <div class="cd-panel">
+        <div class="max-w-7xl mx-auto px-6">
+        <div class="cd-panel grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16">
+            <div>
                 <h2 class="text-3xl md:text-4xl font-extrabold tracking-tight text-white mb-4">{{ $city['local_title'] }}</h2>
                 <p class="text-lg text-slate-300 leading-relaxed">{{ $city['local'] }}</p>
             </div>
-            <dl class="cd-panel">
+            <dl>
                 @foreach ([
                     ['Working hours', '9:00 AM to 6:00 PM, '.$city['zone']],
                     ['Local MLS', $city['mls']],
@@ -53,6 +54,7 @@
                     </div>
                 @endforeach
             </dl>
+        </div>
         </div>
     </section>
 
