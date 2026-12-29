@@ -43,6 +43,9 @@
                 <a href="{{ route('contact') }}" class="px-8 py-4 rounded-xl bg-gradient-to-r from-blue-600 to-cyan-500 hover:from-blue-500 hover:to-cyan-400 text-white font-bold transition text-center shadow-lg shadow-blue-600/30">Book a Free Strategy Call</a>
                 <a href="tel:{{ config('company.phone.tel') }}" class="px-8 py-4 rounded-xl border border-slate-700 bg-slate-900/60 text-white font-bold hover:border-cyan-400 hover:text-cyan-300 transition text-center">Call {{ config('company.phone.display') }}</a>
             </div>
+            @if ($slug === 'cold-calling')
+                <p class="mt-6 text-sm text-slate-400">Not available in every state. <a href="#state-rules" class="text-cyan-300 font-bold underline">Check your state</a></p>
+            @endif
         </div>
         @if ($service['mock'] === 'video')
             <div class="reveal" style="--reveal-delay:150ms">@include('partials.video-editor-demo')</div>
@@ -52,6 +55,8 @@
             </div>
         @endif
     </section>
+
+    @includeWhen($slug === 'cold-calling', 'partials.cold-calling-states')
 
     <!-- What's included -->
     <section class="cd-photo relative border-y border-slate-800/80 bg-slate-900/40 py-24">
