@@ -29,6 +29,7 @@ class SitemapController extends Controller
             $urls[] = ['loc' => route('for', $slug), 'priority' => '0.8'];
         }
 
+        $urls[] = ['loc' => route('all-states'), 'priority' => '0.9'];
         foreach (array_keys(config('states')) as $slug) {
             $urls[] = ['loc' => route('city', $slug), 'priority' => '0.8'];
         }

@@ -219,7 +219,7 @@
 
             @php($footerLinks = [
                 'Who we help' => collect(config('client-types'))->mapWithKeys(fn ($t, $slug) => [$t['name'] => route('for', $slug)]),
-                'States we support remotely' => collect(config('states'))->mapWithKeys(fn ($s, $slug) => [$s['city'] => route('city', $slug)]),
+                'States we support remotely' => collect(config('states'))->mapWithKeys(fn ($s, $slug) => [$s['city'] => route('city', $slug)])->put('All 50 states', route('all-states')),
                 'Cities we support remotely' => collect(config('cities'))->mapWithKeys(fn ($c, $slug) => [$c['city'] => route('city', $slug)]),
                 'More' => collect(['Sample work' => route('sample-work'), 'Join our team' => route('join')])
                     ->when(config('site.referral.reward'), fn ($links) => $links->put('Refer an agent', route('referral'))),
