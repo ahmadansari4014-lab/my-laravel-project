@@ -52,6 +52,7 @@ Route::get('/for/{slug}', function (string $slug) {
 
     return view('client-type', ['type' => $type, 'slugName' => $slug]);
 })->where('slug', '[a-z-]+')->name('for');
+Route::view('/real-estate-virtual-assistant', 'all-states')->name('all-states');
 Route::get('/real-estate-virtual-assistant/{slug}', function (string $slug) {
     $city = config("states.$slug") ?? config("cities.$slug");
     abort_unless(is_array($city), 404);
