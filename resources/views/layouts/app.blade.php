@@ -44,6 +44,16 @@
         @keyframes cdFloat { 0%,100% { transform: translateY(0) } 50% { transform: translateY(-10px) } }
         .cd-float { animation: cdFloat 6s ease-in-out infinite; }
         .cd-float-alt { animation: cdFloat 5s ease-in-out infinite reverse; }
+        /* Phones: WhatsApp and Call share one bar at the bottom, so they never cover page buttons */
+        .cd-quick-label { display: none; }
+        @media (max-width: 767px) {
+            body { padding-bottom: calc(61px + env(safe-area-inset-bottom, 0px)); }
+            .cd-quick-bar { position: fixed; left: 0; right: 0; bottom: 0; z-index: 50; display: flex; gap: 10px; padding: 8px 14px calc(8px + env(safe-area-inset-bottom, 0px)); background: rgba(2, 6, 23, .96); border-top: 1px solid #1e293b; }
+            .cd-quick-bar > a { position: static; flex: 1; width: auto; height: 44px; gap: 8px; border-radius: 12px; font-weight: 700; font-size: 15px; color: #020617; transform: none; box-shadow: none; }
+            .cd-quick-bar svg { width: 20px; height: 20px; }
+            .cd-quick-label { display: inline; }
+            .cd-hero-tight { padding-top: var(--hero-top); }
+        }
         @media (prefers-reduced-motion: reduce) { .cd-float, .cd-float-alt { animation: none; } }
         @media (prefers-reduced-motion: reduce) { .js .reveal { opacity: 1; transform: none; transition: none; } }
     </style>
@@ -260,12 +270,16 @@
 
         </div>
 
-        <a href="{{ config('company.whatsapp.link') }}?text={{ rawurlencode('Hi Cloud Dextra, I would like to know more about your virtual assistant services.') }}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" class="fixed bottom-20 right-6 w-12 h-12 rounded-full bg-[#25D366] hover:scale-110 transition-transform shadow-lg flex items-center justify-center z-50">
-            <svg class="w-7 h-7" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
-        </a>
-        <a href="tel:{{ config('company.phone.tel') }}" aria-label="Call {{ config('company.legal_name') }}" class="fixed bottom-6 right-6 w-12 h-12 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-full shadow-lg shadow-cyan-500/20 flex items-center justify-center transition-all hover:scale-110 z-50">
-            <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
-        </a>
+        <div class="cd-quick-bar">
+            <a href="{{ config('company.whatsapp.link') }}?text={{ rawurlencode('Hi Cloud Dextra, I would like to know more about your virtual assistant services.') }}" target="_blank" rel="noopener" aria-label="Chat with us on WhatsApp" class="fixed bottom-20 right-6 w-12 h-12 rounded-full bg-[#25D366] text-white hover:scale-110 transition-transform shadow-lg flex items-center justify-center z-50">
+                <svg class="w-7 h-7" viewBox="0 0 32 32" fill="currentColor" aria-hidden="true"><path d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2 7L3 29l6.4-2c2 1.1 4.3 1.7 6.6 1.7 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.4c-2.1 0-4.1-.6-5.8-1.7l-.4-.2-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5.1 10 10 5.2 16 5.2S26.9 10 26.9 15.9 22 26.4 16 26.4zm6-7.8c-.3-.2-1.9-1-2.2-1.1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.1 1.4 3.4c.2.2 2.4 3.6 5.7 5 .8.3 1.4.5 1.9.7.8.3 1.6.2 2.2.1.7-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg>
+                <span class="cd-quick-label">WhatsApp</span>
+            </a>
+            <a href="tel:{{ config('company.phone.tel') }}" aria-label="Call {{ config('company.legal_name') }}" class="fixed bottom-6 right-6 w-12 h-12 bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-bold rounded-full shadow-lg shadow-cyan-500/20 flex items-center justify-center transition-all hover:scale-110 z-50">
+                <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"></path></svg>
+                <span class="cd-quick-label">{{ request()->is('es', 'es/*') ? 'Llámenos' : 'Call us' }}</span>
+            </a>
+        </div>
     </footer>
 
     @include('partials.offer-popup')

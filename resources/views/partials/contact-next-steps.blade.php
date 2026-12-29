@@ -1,5 +1,5 @@
 {{-- What happens after you contact us --}}
-<div class="max-w-6xl mx-auto px-6 -mt-12 mb-20 relative z-10">
+<div class="cd-contact-steps max-w-6xl mx-auto px-6 -mt-12 mb-20 relative z-10">
     <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
         @foreach ([
             ['You send the form', 'Tell us your business and the tasks you want off your plate. It takes 2 minutes.'],

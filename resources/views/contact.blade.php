@@ -11,7 +11,7 @@
 <div class="relative">
 
     <!-- Cinematic Hero Section -->
-    <div class="relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-0 group">
+    <div style="--hero-top: 2.25rem" class="cd-hero-tight relative w-full py-20 sm:py-32 md:py-48 flex items-center justify-center overflow-hidden mb-0 group">
         <div class="absolute inset-0">
             <img src="{{ asset('Images/bg/contact.jpg') }}" class="w-full h-full object-cover transition-transform duration-[20s] group-hover:scale-110" alt="">
             <div class="absolute inset-0 bg-gradient-to-br from-slate-950/85 via-blue-950/60 to-slate-950/90"></div>
@@ -28,12 +28,20 @@
         </div>
     </div>
 
-    <div class="cd-photo pb-24" style="display: flow-root">
+    <style>
+        /* Phones: the form comes first, the three steps follow it */
+        @media (max-width: 767px) {
+            .cd-contact-flow { display: flex !important; flex-direction: column; }
+            .cd-contact-flow > .cd-contact-form { width: 100%; margin-top: -3rem; position: relative; z-index: 10; }
+            .cd-contact-flow > .cd-contact-steps { order: 1; width: 100%; margin-top: 2rem; margin-bottom: 0; }
+        }
+    </style>
+    <div class="cd-photo cd-contact-flow pb-24" style="display: flow-root">
     @include('partials.section-bg', ['photo' => 'headset'])
     @include('partials.contact-next-steps')
 
     <!-- Contact Container -->
-    <div class="max-w-6xl mx-auto px-6">
+    <div class="cd-contact-form max-w-6xl mx-auto px-6">
         <div class="bg-white rounded-3xl sm:rounded-[3rem] shadow-2xl overflow-hidden border border-slate-100 flex flex-col lg:flex-row">
             
             <!-- Form Section -->
