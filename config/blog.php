@@ -6,6 +6,39 @@
 
 return [
 
+    'how-to-hire-a-real-estate-virtual-assistant' => [
+        'title' => 'How to Hire a Real Estate Virtual Assistant: 7 Steps',
+        'excerpt' => 'A simple plan for agents: what to hand off first, who to hire, what to ask, and how to test someone before you commit.',
+        'date' => '2026-12-30',
+        'image' => 'Images/bg/sections/consult.webp',
+        'tag' => 'Hiring',
+        'body' => <<<'HTML'
+<p class="post-lead">A hire can go wrong before the first interview, when you know you need help but not with what. Fix that first, and the rest gets much easier.</p>
+<h2>1. Track your week before you write a job post</h2>
+<p>For five working days, write down every task that takes more than ten minutes. Mark each one: does it need my license, my relationship, or neither? The "neither" list is your job description.</p>
+<h2>2. Choose three tasks to start</h2>
+<p>Pick tasks that repeat every week and have a clear right answer. Good first choices are updating the CRM, preparing listing details, booking appointments and chasing missing documents. Leave anything that needs judgment for later.</p>
+<h2>3. Decide who should manage them</h2>
+<ul><li><strong>A freelancer</strong> suits a small, clear job. You find, train and check them yourself.</li><li><strong>An assistant company</strong> suits ongoing work. They should handle hiring and cover, and give you someone to call when there is a problem.</li><li><strong>An employee</strong> suits full-time work that must be done in person. You also take on payroll and an office seat.</li></ul>
+<p>Not sure about the budget? See <a href="/blog/how-much-does-a-real-estate-virtual-assistant-cost">what a real estate virtual assistant costs</a>.</p>
+<h2>4. Check your state's rules</h2>
+<p>An unlicensed assistant can do most admin work, but not everything. Some states do not let them call people to find new clients. Read <a href="/blog/what-can-an-unlicensed-real-estate-assistant-do">what an assistant can do in Texas, Florida and California</a>, and ask your broker before you hand off any calls.</p>
+<h2>5. Ask questions that show how they work</h2>
+<ul><li>Which CRM did you use last, and what did you do in it every day?</li><li>A lead replies at 4:55 PM on a Friday. What do you do?</li><li>You notice a mistake in a listing that is already live. What happens next?</li><li>What do you need from me in the first week?</li></ul>
+<p>Listen for people who ask questions back. Someone who says yes to everything will not tell you when they are stuck.</p>
+<h2>6. Test with real work</h2>
+<p>Give a small paid task, or use a trial week. Try something like this: "Here are 20 contacts. Remove the duplicates, add a follow-up date to each, and list anything that looks wrong." You will learn more from that than from an hour of talking.</p>
+<div class="post-tip"><strong>What to look for</strong>Did they follow the instructions? Did they ask about unclear parts? Did they finish when they said they would? Those three matter more than speed.</div>
+<h2>7. Give access safely</h2>
+<ul><li>Create a separate login for your assistant wherever the tool allows it.</li><li>Share passwords through a password manager, never by text or email.</li><li>Start with the least access that lets them do the job.</li><li>Ask your MLS and your broker which access an assistant may have.</li><li>Write down every login you give, so you can switch it off in one go.</li></ul>
+<h2>Warning signs</h2>
+<ul><li>A long contract with no way out in the first month.</li><li>No clear answer about who does the work when your assistant is away.</li><li>Promises of a set number of leads or sales.</li><li>No questions about your state, your broker or your tools.</li></ul>
+<h2>After you hire</h2>
+<p>The first five days decide how well it goes. Follow our <a href="/blog/first-week-with-a-virtual-assistant">day-by-day plan for the first week</a>, and add new tasks only when the first three run without you.</p>
+<p>Want to skip the search? We match you with one dedicated assistant, wherever you work in <a href="/real-estate-virtual-assistant">the US</a>. <a href="/contact?offer=free-trial">Try it free for one week</a>, then decide.</p>
+HTML,
+    ],
+
     'how-much-does-a-real-estate-virtual-assistant-cost' => [
         'title' => 'How Much Does a Real Estate Virtual Assistant Cost?',
         'excerpt' => 'What agents pay in 2026, the fees that hide in the small print, and how to work out if an assistant pays for itself.',
