@@ -34,6 +34,15 @@ class NewPagesTest extends TestCase
         $this->get('/real-estate-virtual-assistant/nowhere')->assertNotFound();
     }
 
+    public function test_nationwide_page_links_every_state(): void
+    {
+        $page = $this->get('/real-estate-virtual-assistant')->assertOk();
+        foreach (array_keys(config('states') + config('cities')) as $slug) {
+            $page->assertSee("/real-estate-virtual-assistant/$slug", false);
+        }
+        $this->get('/sitemap.xml')->assertSee(route('all-states') . '</loc>', false);
+    }
+
     public function test_state_pages_show_the_state_rules(): void
     {
         foreach (config('states') as $slug => $state) {
