@@ -12,7 +12,7 @@
             </div>
             <a href="{{ route('video-portfolio') }}" class="inline-flex items-center justify-center px-6 py-3 rounded-full border border-cyan-400 text-cyan-300 font-bold hover:bg-cyan-400 hover:text-slate-900 transition-colors shrink-0">See All Videos</a>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
+        <div class="cd-home-swipe grid grid-cols-1 sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
             @foreach ($previewVideos as $video)
                 <article class="rounded-2xl overflow-hidden border border-slate-800 bg-slate-900">
                     <div class="{{ ! empty($video['vertical']) ? 'aspect-[9/16]' : 'aspect-video' }} bg-slate-800">

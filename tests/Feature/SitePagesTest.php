@@ -39,12 +39,14 @@ class SitePagesTest extends TestCase
         $this->get('/inside-clouddextra')->assertSee('One office, one team')->assertSee('Images/office/team.jpg', false);
     }
 
-    public function test_homepage_shows_each_testimonial_once(): void
+    public function test_homepage_shows_two_testimonials_and_reviews_page_shows_all(): void
     {
-        $html = $this->get('/')->assertOk()->getContent();
+        $home = $this->get('/')->assertOk()->getContent();
+        $reviews = $this->get('/reviews')->assertOk()->getContent();
 
-        foreach (config('testimonials') as $t) {
-            $this->assertSame(1, substr_count($html, $t['quote']), $t['name'] . ' should appear once');
+        foreach (config('testimonials') as $i => $t) {
+            $this->assertSame($i < 2 ? 1 : 0, substr_count($home, $t['quote']), $t['name'] . ' on the homepage');
+            $this->assertSame(1, substr_count($reviews, $t['quote']), $t['name'] . ' on the reviews page');
         }
     }
 
