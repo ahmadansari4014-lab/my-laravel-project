@@ -30,6 +30,17 @@
 
 }">
 
+    <style>
+        /* Phones: tighter sections, short service cards and a swipe row for videos */
+        @media (max-width: 767px) {
+            main .cd-photo.py-24, main .cd-photo.py-20 { padding-top: 3.5rem; padding-bottom: 3.5rem; }
+            main .cd-photo .mb-14, main .cd-photo .mb-16 { margin-bottom: 2rem; }
+            .cd-home-details { display: none; }
+            main .cd-photo a.p-8, .cd-home-who { padding: 1.5rem; }
+            .cd-home-swipe { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; gap: 1rem; padding-bottom: .75rem; }
+            .cd-home-swipe > * { flex: 0 0 72%; scroll-snap-align: center; }
+        }
+    </style>
     <!-- 1. HOMEPAGE HERO SECTION -->
     @php($bookUrl = config('site.booking_url') ?: route('contact'))
     @php($bookExternal = (bool) config('site.booking_url'))
@@ -159,7 +170,7 @@
                     <a href="{{ route('services.show', $slug) }}" class="group block bg-slate-900 rounded-3xl p-8 border border-slate-800 shadow-xl hover:-translate-y-1 hover:border-cyan-400 transition-all duration-300">
                         <h3 class="text-xl font-bold text-white mb-3 group-hover:text-cyan-300">{{ $service['title'] }}</h3>
                         <p class="text-slate-300 mb-5 leading-relaxed">{{ $service['short'] }}</p>
-                        <ul class="space-y-2 mb-6">
+                        <ul class="cd-home-details space-y-2 mb-6">
                             @foreach (array_slice($service['includes'], 0, 3) as $item)
                                 <li class="flex items-start text-sm font-medium text-slate-300"><svg class="w-5 h-5 text-cyan-400 mr-2 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path></svg> {{ $item }}</li>
                             @endforeach
@@ -179,51 +190,9 @@
 
     @include('partials.crm-showcase')
 
-    @include('partials.home.day-timeline')
-
-<!-- 5. CASE STUDY -->
-<div class="cd-photo bg-slate-900 py-24">
-    @include('partials.section-bg', ['photo' => 'results', 'tone' => 'dark'])
-    <div class="max-w-6xl mx-auto px-6 relative z-10">
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
-            <div class="cd-panel">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-white mb-6">Real Results. <br><span class="text-cyan-400">Measured in Time Saved.</span></h2>
-                <p class="text-slate-300 mb-8 leading-relaxed">
-                    We don't just complete tasks; we fix broken systems. Here is an example of what happens when a growing business delegates their CRM and lead routing to our team.
-                </p>
-                <a href="{{ route('case-studies') }}" class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-bold rounded-full text-slate-900 bg-cyan-400 hover:bg-cyan-300 transition-colors shadow-lg shadow-cyan-500/30">
-                    Read the Full Case Study
-                </a>
-            </div>
-            
-            <div class="bg-white/10 backdrop-blur-md rounded-3xl p-8 border border-white/20">
-                <div class="mb-6">
-                    <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest">Case Study Example</span>
-                </div>
-                <p class="text-white italic text-lg mb-8">
-                    "A local real estate team had 6,500 unorganized CRM contacts and an average lead-response time of five hours. Cloud Dextra cleaned the database, created routing rules, and implemented daily follow-up workflows."
-                </p>
-                <div class="grid grid-cols-2 gap-6 border-t border-white/20 pt-6">
-                    <div>
-                        <div class="text-3xl font-extrabold text-white mb-1">5 Hrs <span class="text-cyan-400">→</span> 18 Min</div>
-                        <div class="text-sm text-slate-400 font-medium">Lead Response Time</div>
-                    </div>
-                    <div>
-                        <div class="text-3xl font-extrabold text-white mb-1">42</div>
-                        <div class="text-sm text-slate-400 font-medium">Dormant Leads Reactivated</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</div>
-
-
     @include('partials.home.video-preview')
 
     @include('partials.home.free-video-offer')
-
-    @include('partials.home.growth')
 
     <!-- 3.5. TESTIMONIALS (each client shown once) -->
     <div class="cd-photo bg-white py-24 border-t border-slate-100">
@@ -237,7 +206,7 @@
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                @foreach (config('testimonials') as $t)
+                @foreach (array_slice(config('testimonials'), 0, 2) as $t)
                     @include('partials.testimonial-card', ['t' => $t])
                 @endforeach
             </div>
@@ -250,8 +219,6 @@
     </div>
 
     @include('partials.home.comparison')
-
-    @include('partials.savings-calculator')
 
     <!-- 4. HOW IT WORKS -->
 <div class="cd-photo bg-white py-24 border-t border-slate-100">
@@ -288,24 +255,9 @@
         </div>
     </div>
 </div>
-    @include('partials.home.how-we-work')
+    @include('partials.home.data-safety')
 
-    @include('partials.home.team-trust')
-
-    <!-- 4.5. PRICING -->
-    <div class="cd-photo bg-slate-50 py-24 border-t border-slate-100">
-        @include('partials.section-bg', ['photo' => 'plans'])
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="cd-panel text-center max-w-3xl mx-auto mb-14">
-                <h2 class="text-3xl md:text-4xl font-extrabold text-slate-900 mb-4 tracking-tight">Simple Monthly Plans. No Long Contracts.</h2>
-                <p class="text-base md:text-lg text-slate-600">Pick the hours you need. Change or cancel with 14 days' notice.</p>
-            </div>
-            @include('partials.pricing-plans')
-            <div class="cd-panel cd-fit text-center mt-10">
-                <a href="{{ route('pricing') }}" class="text-blue-600 font-bold hover:text-blue-800">Compare plans and what's included →</a>
-            </div>
-        </div>
-    </div>
+    @include('partials.home.explore')
 
 <div x-data="{ active: null }" class="flex flex-col gap-4">
     <!-- 4. FREQUENTLY ASKED QUESTIONS -->
